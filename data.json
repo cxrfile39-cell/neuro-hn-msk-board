@@ -1,0 +1,3132 @@
+{
+ "latest": "2026-12-31",
+ "updated": "2026-12-31 07:00",
+ "groups": [
+  [
+   "nbr",
+   "腦部影像 Brain"
+  ],
+  [
+   "nsp",
+   "脊椎與神經 Spine & Nerve"
+  ],
+  [
+   "nir",
+   "神經介入 Neurointervention"
+  ],
+  [
+   "hca",
+   "頭頸腫瘤 Head & Neck Oncology"
+  ],
+  [
+   "hto",
+   "顳骨鼻竇眼眶 Temporal Bone, Sinus & Orbit"
+  ],
+  [
+   "hth",
+   "甲狀腺 Thyroid & Parathyroid"
+  ],
+  [
+   "mjt",
+   "關節與肌肉 Joints & Muscle"
+  ],
+  [
+   "mtb",
+   "腫瘤感染代謝 Tumor, Infection & Bone"
+  ],
+  [
+   "mtr",
+   "外傷術後介入 Trauma, Post-op & Intervention"
+  ]
+ ],
+ "gen": [
+  "Radiology",
+  "AJR Am J Roentgenol",
+  "Eur Radiol",
+  "Radiographics",
+  "Korean J Radiol",
+  "Insights Imaging"
+ ],
+ "panels": [
+  {
+   "id": "stroke",
+   "grp": "nbr",
+   "name": "Acute ischemic stroke 急性缺血性中風",
+   "par": "",
+   "sub": "",
+   "q": "((stroke[ti] OR \"cerebral ischemia\"[ti] OR \"large vessel occlusion\"[tiab] OR ASPECTS[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Stroke",
+    "Clin Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Statement",
+     "o": "Brain Attack Coalition · AJNR Am J Neuroradiol",
+     "t": "The Evolving Role of Neuroimaging in Stroke Care - A September 2026 Update from the Brain Attack Coalition",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43161039/",
+     "p": "小型醫院與衛星醫院以快速 CT 加 CTA 為必備，用來分流到可取栓的中心；多數專家認為灌注影像屬選用，但有設備時建議使用。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Review",
+     "o": "AJNR Am J Neuroradiol",
+     "t": "The 2026 American Heart Association/American Stroke Association Guideline Updates to Management of Patients with Acute Ischemic Stroke: A Guide for Radiologists",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42242731/",
+     "p": "從放射科角度整理 2026 年 AHA/ASA 中風指引，重點為中型血管阻塞與兒童中風的新建議，以及對影像流程的影響。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "RCT",
+     "o": "OPTION · JAMA",
+     "t": "Tenecteplase for Acute Non-Large Vessel Occlusion 4.5 to 24 Hours After Ischemic Stroke: The OPTION Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41642827/",
+     "p": "非大血管阻塞、發病 4.5–24 小時且有可救腦組織者，tenecteplase 組 90 天極佳功能預後 43.6%，標準治療 34.2%；症狀性腦出血 2.8% 對 0%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Guideline",
+     "o": "ACR–ASNR–SPR · AJNR Am J Neuroradiol",
+     "t": "ACR-ASNR-SPR Practice Parameter for the Performance of Computed Tomography (CT) of the Head",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41748436/",
+     "p": "頭部 CT 執行參數更新：外傷、急性神經缺損、腦室評估與術後追蹤為主要適應症，並納入光子計數 CT 與劑量最小化。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Guideline",
+     "o": "AHA/ASA · Stroke",
+     "t": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41582814/",
+     "p": "取代 2018 年版與 2019 年更新：納入血栓溶解藥物選擇與適應症、取栓條件的新證據，並首次加入兒童族群的重點說明。"
+    }
+   ]
+  },
+  {
+   "id": "hem",
+   "grp": "nbr",
+   "name": "Hemorrhage and vessel disease 出血與血管病灶",
+   "par": "",
+   "sub": "",
+   "q": "((\"intracerebral hemorrhage\"[tiab] OR \"subarachnoid hemorrhage\"[tiab] OR \"cerebral venous thrombosis\"[tiab] OR \"cerebral amyloid angiopathy\"[tiab] OR \"cavernous malformation\"[tiab] OR \"vessel wall\"[tiab] OR moyamoya[tiab] OR RCVS[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Stroke"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "AHA/ASA · Stroke",
+     "t": "2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43202381/",
+     "p": "取代 2022 年版自發性腦出血指引：新增「Code ICH」整合流程（影像、抗凝血逆轉、神經外科會診、血壓控制）與腦葉出血微創手術的適用判斷。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "ESMRMB · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: susceptibility-weighted imaging-practice recommendations by the European Society for Magnetic Resonance in Medicine and Biology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42965692/",
+     "p": "SWI 實務建議：以高解析 3D GRE 擷取，判讀時同時看強度、相位與 minIP 影像；懷疑出血、CAA、抗類澱粉治療監測、腦外傷時應納入腦部 MRI。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Guideline",
+     "o": "ESO/EANS · Eur Stroke J",
+     "t": "European Stroke Organisation (ESO), European Association of Neurosurgical Societies (EANS) and European Society for Minimally Invasive Neurological Therapy (ESMINT) guideline on aneurysmal subarachnoid haemorrhage",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42095754/",
+     "p": "動脈瘤性蛛網膜下腔出血：兩種治療都適合且臨床狀況良好者，建議線圈栓塞優於夾閉，並建議口服 nimodipine；專家共識建議 24 小時內處理破裂動脈瘤。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "Statement",
+     "o": "International CAA Association/WSO · Int J Stroke",
+     "t": "Diagnosis and management of cerebral amyloid angiopathy: a scientific statement from the International CAA Association and the World Stroke Organization",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40721902/",
+     "p": "腦類澱粉血管病變的診斷與處置聲明，涵蓋診斷檢查、出血風險、抗血栓用藥，以及 CAA 相關發炎與血管炎。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "Alliance to Cure CCM · Neurosurgery",
+     "t": "Guidelines for the Diagnosis and Clinical Management of Cavernous Malformations of the Brain and Spinal Cord: Consensus Recommendations Based on a Systematic Literature Review by the Alliance to Cure Cavernous Malformation Clinical Advisory Board Experts Panel",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40396744/",
+     "p": "腦與脊髓海綿狀血管瘤診斷與處置更新，共 53 項建議，僅 3 項為 A 級證據。"
+    }
+   ]
+  },
+  {
+   "id": "tumor",
+   "grp": "nbr",
+   "name": "Brain tumors and post-treatment 腦腫瘤與治療後",
+   "par": "",
+   "sub": "",
+   "q": "((glioma*[tiab] OR glioblastoma[tiab] OR meningioma*[tiab] OR \"brain metastases\"[tiab] OR \"brain metastasis\"[tiab] OR \"brain tumor\"[tiab] OR \"brain tumors\"[tiab] OR \"radiation necrosis\"[tiab] OR RANO[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Neuro Oncol",
+    "J Neurooncol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "NCCN · J Natl Compr Canc Netw",
+     "t": "Central Nervous System Cancers, Version 4.2026, NCCN Clinical Practice Guidelines In Oncology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43165961/",
+     "p": "NCCN 中樞神經腫瘤 2026 第 4 版，說明 IDH 突變神經膠質瘤、腦轉移與 NF2 相關神經鞘瘤病的檢查、治療與追蹤依據。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "EANO · Neuro Oncol",
+     "t": "The European Association of Neuro-Oncology consensus statement on radiation necrosis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42423280/",
+     "p": "放射性壞死共識：發生率 4–30%，多在放療後 6–24 個月出現；區分腫瘤復發以灌注 MRI 與胺基酸 PET 最合適，組織病理仍是黃金標準。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Meta-analysis",
+     "o": "AJNR Am J Neuroradiol",
+     "t": "Volumetric Postcontrast T1 Turbo Spin-Echo vs Gradient-Recalled Echo MR Sequences for Detecting Brain Metastases: A Systematic Review and Meta-Analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41819794/",
+     "p": "偵測腦轉移：顯影後 3D T1 TSE 的敏感度高於 GRE，小病灶差異最大，但偽陽性略多。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Consensus",
+     "o": "Neurooncol Pract",
+     "t": "Multidisciplinary recommendations for routine follow-up of isocitrate dehydrogenase‑mutant glioma in 2026: Adapting clinical practice to the molecular era",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42750913/",
+     "p": "IDH 突變膠質瘤的追蹤建議：間隔依進展風險決定，寡樹突膠質瘤可較長；目前沒有證據支持使用 IDH 抑制劑者需比觀察者更密集追蹤。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Brain Tumors",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40409872/",
+     "p": "腦腫瘤影像適當性準則，涵蓋遺傳風險與癌症病人篩檢、治療前評估、治療後追蹤，以及懷疑影像惡化時的檢查。"
+    }
+   ]
+  },
+  {
+   "id": "dem",
+   "grp": "nbr",
+   "name": "Dementia and ARIA 失智與 ARIA",
+   "par": "",
+   "sub": "",
+   "q": "((dementia[tiab] OR Alzheimer*[tiab] OR \"amyloid-related imaging\"[tiab] OR ARIA[ti] OR \"amyloid PET\"[tiab] OR \"tau PET\"[tiab] OR \"small vessel disease\"[tiab] OR parkinsonism[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Alzheimers Dement",
+    "J Nucl Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Consensus",
+     "o": "Alzheimers Dement (Amst)",
+     "t": "Delphi consensus guidelines for the use of striatal dopaminergic imaging and cardiac metaiodobenzylguanidine (MIBG) scintigraphy for the diagnosis of dementia and mild cognitive impairment with Lewy bodies",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41797866/",
+     "p": "路易氏體失智的 Delphi 共識，說明紋狀體多巴胺影像與心臟 MIBG 檢查何時該做、何時不該做，以及共病與藥物的干擾。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Guideline",
+     "o": "ACR–ACNM–ASNR–SNMMI · AJNR Am J Neuroradiol",
+     "t": "ACR-ACNM-ASNR-SNMMI Practice Parameter for the Performance of Brain PET/CT Imaging in Dementia",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41506843/",
+     "p": "失智症腦部 PET/CT 執行參數更新，納入所有 FDA 核准的失智症 PET 藥物。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Dementia: 2024 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40409878/",
+     "p": "失智症影像準則 2024 更新，新增抗類澱粉單株抗體治療前後的影像選擇，以及輕度認知障礙與快速進展失智的初始檢查。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-04",
+     "k": "Guideline",
+     "o": "JRS/JSNR/JSMRM · Magn Reson Med Sci",
+     "t": "Practical Brain MRI Guidelines for Anti-Aβ Antibody Treatment in Early Symptomatic Alzheimer's Disease",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40189284/",
+     "p": "日本抗 Aβ 抗體治療的腦部 MRI 指引：列出治療前與追蹤的必要序列、ARIA-E 與 ARIA-H 的鑑別診斷與設備條件。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-01",
+     "k": "Review",
+     "o": "ASNR · AJNR Am J Neuroradiol",
+     "t": "Alzheimer Disease Anti-Amyloid Immunotherapies: Imaging Recommendations and Practice Considerations for Monitoring of Amyloid-Related Imaging Abnormalities",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39179297/",
+     "p": "抗類澱粉治療的 ARIA 監測以 T2* GRE、T2 FLAIR 與 DWI 三個序列為核心，追蹤時應維持相同掃描參數。"
+    }
+   ]
+  },
+  {
+   "id": "ms",
+   "grp": "nbr",
+   "name": "Demyelination 脫髓鞘疾病",
+   "par": "",
+   "sub": "",
+   "q": "((\"multiple sclerosis\"[tiab] OR neuromyelitis[tiab] OR NMOSD[tiab] OR MOGAD[tiab] OR demyelinat*[tiab] OR leukodystroph*[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Mult Scler",
+    "J Neurol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Guideline",
+     "o": "MAGNIMS · Nat Rev Neurol",
+     "t": "Use of MRI in neuromyelitis optica spectrum disorder and myelin oligodendrocyte glycoprotein antibody-associated disease - MAGNIMS consensus recommendations",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42806097/",
+     "p": "NMOSD 與 MOGAD 的 MRI 建議：訂出核心與選用序列、各病程的檢查時機，以及如何分辨真正復發與假性復發。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Guideline",
+     "o": "OFSEP/SFNR · J Neuroradiol",
+     "t": "Updated French OFSEP recommendations for multiple sclerosis MRI: alignment with the 2024 McDonald criteria",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42250869/",
+     "p": "法國 MS MRI 建議更新：核心為 3D FLAIR、DWI 與 3D 磁敏感序列，追蹤時顯影劑只用於特定情況。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Demyelinating Diseases",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41762178/",
+     "p": "脫髓鞘疾病影像準則：MRI 為主，脊髓病灶在 MS 多為短而周邊，在 NMOSD 則為長節段。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Consensus",
+     "o": "MAGNIMS–CMSC–NAIMS · Lancet Neurol",
+     "t": "2024 MAGNIMS-CMSC-NAIMS consensus recommendations on the use of MRI for the diagnosis of multiple sclerosis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40975102/",
+     "p": "2024 McDonald 準則的 MRI 建議：視神經列為第五個部位，五個部位中至少四個有典型病灶即可確診；診斷影像應含腦與脊髓，並加做磁敏感序列。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Consensus",
+     "o": "J Neuroimmunol",
+     "t": "Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD): Practical recommendations for diagnosis and management",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41167090/",
+     "p": "MOGAD 診斷與治療實務建議：須有相符的臨床與 MRI 表現，並以細胞法驗出 MOG 抗體；40–80% 會復發。"
+    }
+   ]
+  },
+  {
+   "id": "epi",
+   "grp": "nbr",
+   "name": "Epilepsy and pediatric brain 癲癇與兒童腦部",
+   "par": "",
+   "sub": "",
+   "q": "((epilep*[tiab] OR seizure*[tiab] OR \"cortical dysplasia\"[tiab] OR \"hippocampal sclerosis\"[tiab] OR \"pediatric neuroimaging\"[tiab] OR \"hypoxic-ischemic encephalopathy\"[tiab] OR \"fetal brain\"[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Epilepsia",
+    "Pediatr Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ORITEL · Dev Med Child Neurol",
+     "t": "Clinical practice guideline for early detection of cerebral palsy: GRADE-based recommendations for Latin American health systems",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43155042/",
+     "p": "腦性麻痺早期偵測：高風險嬰兒以腦部 MRI 為首選，5 個月以下配合全身動作評估，5–24 個月使用 HINE 檢查。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "ESNR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: \"Gadolinium-free\" pediatric neuroimaging-practice recommendations by the European Society of Neuroradiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42944874/",
+     "p": "兒童神經影像的釓顯影劑應逐案評估，部分情況可用無顯影的替代方式。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "ILAE · Epilepsia",
+     "t": "Recommendations for structural magnetic resonance imaging in infants with first afebrile seizure or new onset epilepsy: Evidence-based recommendations from the ILAE Neuroimaging Task Force",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41894169/",
+     "p": "嬰兒首次無熱發作或新發癲癇的 MRI 建議：納入研究中 58.2% 的嬰兒 MRI 有異常，支持常規以 MRI 找病因。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "ESNR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: neuroimaging of pediatric headaches in the emergent and non-emergent setting-practice recommendations by the European Society of Neuroradiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41817704/",
+     "p": "兒童頭痛影像建議：原發性頭痛與低風險輕度頭部外傷應避免影像；需要時優先選擇無輻射、免鎮靜的方式。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-12",
+     "k": "Guideline",
+     "o": "ESNR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: Image evaluation of patients with seizures and epilepsy-practice recommendations by the European Society of Neuroradiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39699677/",
+     "p": "癲癇影像建議：首次發作、病因不明且 CT 陰性者應做 MRI；局灶性癲癇應使用專用流程，術前病灶須與腦波及症狀相符。"
+    }
+   ]
+  },
+  {
+   "id": "inf",
+   "grp": "nbr",
+   "name": "Infection and inflammation 感染與發炎",
+   "par": "",
+   "sub": "",
+   "q": "((encephalitis[tiab] OR \"brain abscess\"[tiab] OR meningitis[tiab] OR neurosarcoidosis[tiab] OR neurocysticercosis[tiab] OR \"CNS vasculitis\"[tiab] OR ventriculitis[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "RDCN/ABN · J Neurol Neurosurg Psychiatry",
+     "t": "Clinical guidance for the diagnosis and management of neurosarcoidosis: recommendations from the UK Neurosarcoidosis Rare Disease Collaborative Network and the Association of British Neurologists",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43098727/",
+     "p": "英國神經類肉瘤病指引：說明診斷、排除類似疾病、評估全身侵犯與依嚴重度分級治療。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "UK Joint Societies · J Infect",
+     "t": "Management of suspected infectious and autoimmune encephalitis in children - National Guidelines from the United Kingdom Joint Societies",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43025661/",
+     "p": "英國兒童疑似感染性與自體免疫腦炎指引更新。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "UK Joint Societies · J Infect",
+     "t": "Management of suspected infectious and autoimmune encephalitis in adults - National Guidelines from the United Kingdom Joint Societies",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42863638/",
+     "p": "英國成人疑似感染性與自體免疫腦炎指引，取代 2012 年病毒性腦炎版本，整合分子檢驗、抗體與神經影像。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-08",
+     "k": "Guideline",
+     "o": "Lancet Infect Dis",
+     "t": "A clinical practice guideline for tuberculous meningitis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40840485/",
+     "p": "結核性腦膜炎臨床指引，刊於 Lancet Infectious Diseases。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-08",
+     "k": "Guideline",
+     "o": "ESCMID · Clin Microbiol Infect",
+     "t": "European society of Clinical Microbiology and Infectious Diseases guidelines on diagnosis and treatment of brain abscess in children and adults",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37648062/",
+     "p": "腦膿瘍：強烈建議以 MRI 診斷；病情不嚴重且可在 24 小時內抽吸或切除者，抗生素可等取得檢體後再給。"
+    }
+   ]
+  },
+  {
+   "id": "csf",
+   "grp": "nbr",
+   "name": "CSF disorders 水腦與顱內壓",
+   "par": "",
+   "sub": "",
+   "q": "((hydrocephalus[tiab] OR \"intracranial hypotension\"[tiab] OR \"intracranial hypertension\"[tiab] OR \"cerebrospinal fluid leak\"[tiab] OR \"CSF-venous fistula\"[tiab] OR \"CSF leak\"[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "J Neurosurg"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "加拿大共識 · Can J Neurol Sci",
+     "t": "Canadian Consensus Guidelines for the Diagnosis and Management of Spontaneous Intracranial Hypotension",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42578343/",
+     "p": "加拿大自發性低顱壓診斷與處置指引，由神經內科、神經放射、麻醉、神經外科與病友共同訂定。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Consensus",
+     "o": "中國專家共識 · Zhonghua Yi Xue Za Zhi",
+     "t": "Expert consensus for the diagnosis and treatment of idiopathic normal pressure hydrocephalus (2026 edition)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42503918/",
+     "p": "特發性常壓性水腦共識（2026 年版）共 39 項建議，肯定分流手術為目前有效治療，並說明術式、分流系統選擇與共病處置。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Hydrocephalus-Child",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41973891/",
+     "p": "兒童水腦：囟門未閉的嬰兒可先做頭部超音波；MRI 一般優先，快速 MRI 可縮短時間並可能免鎮靜；緊急或無法做 MRI 時用無顯影 CT。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Consensus",
+     "o": "北美工作小組 · AJNR Am J Neuroradiol",
+     "t": "Consensus Guidelines on Diagnostic Brain and Spine Imaging of Spontaneous Intracranial Hypotension",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41266257/",
+     "p": "自發性低顱壓的腦與脊椎影像建議，以修正 Delphi 訂定，重點在選擇檢查與定位脊髓液滲漏。"
+    }
+   ]
+  },
+  {
+   "id": "tbi",
+   "grp": "nbr",
+   "name": "Head trauma 頭部外傷",
+   "par": "",
+   "sub": "",
+   "q": "((\"traumatic brain injury\"[tiab] OR \"head injury\"[tiab] OR \"head trauma\"[tiab] OR \"subdural hematoma\"[tiab] OR \"epidural hematoma\"[tiab] OR \"axonal injury\"[tiab] OR concussion[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Emerg Radiol",
+    "J Neurotrauma"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "Scandinavian Neurotrauma Committee · Lancet Reg Health Eur",
+     "t": "The Scandinavian Neurotrauma Committee 2026 guidelines for initial management of minimal, mild and moderate head injuries in adults: a systematic review, meta-analysis and modified Delphi consensus study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43034829/",
+     "p": "輕中度頭部外傷指引更新：服用直接口服抗凝血劑者不再強調常規 CT，並納入 GFAP、UCH-L1 生物標記與結構化觀察作為替代。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "EANS/WSES · World J Emerg Surg",
+     "t": "Executive summary of the joint consensus statement from the European association of neurosurgical societies (EANS) and the world society of emergency surgery (WSES) on the management of the pregnant women with severe isolated traumatic brain injury",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43145426/",
+     "p": "懷孕婦女嚴重單純腦外傷共識：急性或危及生命時不應延遲腦部 CT；非急性期可考慮無顯影 MRI。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Suspected Physical Abuse-Child: Update 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41860516/",
+     "p": "疑似兒童虐待：24 個月以下即使外觀無傷，全身骨骼攝影加無顯影頭部 CT 通常是合適的第一線檢查。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Statement",
+     "o": "NIH-NINDS · J Neurotrauma",
+     "t": "Neuroimaging Characterization of Acute Traumatic Brain Injury with Focus on Frontline Clinicians: Recommendations from the 2024 National Institute of Neurological Disorders and Stroke Traumatic Brain Injury Classification and Nomenclature Initiative Imaging Working Group",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40393517/",
+     "p": "腦外傷影像工作小組建議：更新關鍵影像徵象的定義並採結構化報告，作為新分類架構的一部分，以取代僅依 GCS 分級。"
+    }
+   ]
+  },
+  {
+   "id": "degen",
+   "grp": "nsp",
+   "name": "Degenerative spine and back pain 退化與背痛",
+   "par": "",
+   "sub": "",
+   "q": "((\"low back pain\"[tiab] OR \"disc herniation\"[tiab] OR \"spinal stenosis\"[tiab] OR radiculopathy[tiab] OR \"disc degeneration\"[tiab] OR \"Modic changes\"[tiab] OR \"neck pain\"[tiab] OR spondylolisthesis[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Skeletal Radiol",
+    "Spine (Phila Pa 1976)",
+    "Eur Spine J"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Review",
+     "o": "ASSR · AJNR Am J Neuroradiol",
+     "t": "Advanced Spine Imaging: Technical Updates and Practice Recommendations",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41887744/",
+     "p": "進階脊椎影像技術與建議：一般下背痛的常規照護可能不需要，複雜問題時則能協助診斷與介入規劃。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Consensus",
+     "o": "多學會工作小組 · Pain Med",
+     "t": "Consensus practice guidelines on sacroiliac joint complex pain from a multispecialty, international working group",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41318933/",
+     "p": "薦髂關節複合體疼痛指引：影像的診斷證據不明確或為陰性；關節內注射可診斷關節內疼痛，但不能診斷關節外疼痛。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Guideline",
+     "o": "德國指引 · Dtsch Arztebl Int",
+     "t": "Clinical Practice Guideline: Nonspecific Neck Pain",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40665902/",
+     "p": "非特異性頸痛：沒有警訊時一般不應做影像檢查；治療以活動與自我管理為核心，慢性頸痛（超過 12 週）另建議運動治療。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Cervical Pain or Cervical Radiculopathy: 2024 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40409873/",
+     "p": "頸部疼痛與頸神經根病變影像準則 2024 更新，依不同臨床情境比較各種檢查。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-11",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Thoracic Back Pain",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39488357/",
+     "p": "胸背痛：單純急性疼痛通常不需影像；保守治療 6 週仍痛，或有癌症、感染、外傷、脊髓病變等警訊時再做。"
+    }
+   ]
+  },
+  {
+   "id": "strauma",
+   "grp": "nsp",
+   "name": "Spine trauma 脊椎外傷",
+   "par": "",
+   "sub": "",
+   "q": "((\"spinal trauma\"[tiab] OR \"spine trauma\"[tiab] OR \"cervical spine injury\"[tiab] OR \"vertebral fracture\"[tiab] OR \"vertebral fractures\"[tiab] OR \"spinal cord injury\"[tiab] OR \"ligamentous complex\"[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Emerg Radiol",
+    "Global Spine J"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Consensus",
+     "o": "DGOU · Eur J Trauma Emerg Surg",
+     "t": "Cervical spine clearance in pediatric trauma patients - Consensus algorithm of the Pediatric Spinal Trauma Group of the Spine Section of the German Society for Orthopedic and Trauma Surgery (DGOU)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42301328/",
+     "p": "兒童頸椎外傷排除流程：先依兒童昏迷指數分三條路徑，再依年齡、受傷機轉與臨床檢查決定影像。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Guideline",
+     "o": "AO Spine · Global Spine J",
+     "t": "AO Spine Clinical Practice Recommendations for the Management of Subaxial Spine Fractures",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41580985/",
+     "p": "下頸椎骨折：強烈建議以 CT／MRI 作為頸椎外傷影像檢查的黃金標準；浮動側塊與較大骨折塊有條件建議手術。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Acute Spinal Trauma: 2024 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40409895/",
+     "p": "急性脊椎外傷：CT 快速、準確且容易取得，通常是第一線檢查。"
+    }
+   ]
+  },
+  {
+   "id": "cord",
+   "grp": "nsp",
+   "name": "Myelopathy and cord 脊髓病變",
+   "par": "",
+   "sub": "",
+   "q": "((myelopath*[tiab] OR myelitis[tiab] OR \"spinal cord\"[ti] OR \"cauda equina\"[tiab] OR syringomyelia[tiab] OR Chiari[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Global Spine J"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Consensus",
+     "o": "World Neurosurg",
+     "t": "Developing Consensus on the Diagnosis and Management of Cauda Equina Syndrome: A Modified Delphi Study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42933725/",
+     "p": "馬尾症候群共識：須有下肢無力、膀胱直腸功能異常或鞍區麻木任一症狀，並以 MRI 確認。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Guideline",
+     "o": "AO Spine · Global Spine J",
+     "t": "AO Spine Clinical Practice Recommendations for Mild Degenerative Cervical Myelopathy: Contemporary Concepts",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42784504/",
+     "p": "輕度退化性頸髓病變：以 mJOA 分級（輕度 15–17、中度 12–14、重度 ≤11）；目前證據不足以常規用 MRI 參數預測惡化或決定手術時機。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Myelopathy: 2026 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42340276/",
+     "p": "脊髓病變影像準則 2026 更新，分急性、慢性與血管性原因說明檢查選擇。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-04",
+     "k": "Guideline",
+     "o": "AO Spine · Global Spine J",
+     "t": "AO Spine Clinical Practice Recommendations for Diagnosis and Management of Degenerative Cervical Myelopathy: Evidence Based Decision Making - A Review of Cutting Edge Recent Literature Related to Degenerative Cervical Myelopathy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40257837/",
+     "p": "退化性頸髓病變：有條件建議用擴散 MRI 訊號變化評估術後預後；前路與後路都適用時，預後相當。"
+    }
+   ]
+  },
+  {
+   "id": "spinf",
+   "grp": "nsp",
+   "name": "Spinal infection 脊椎感染",
+   "par": "",
+   "sub": "",
+   "q": "((spondylodiscitis[tiab] OR \"vertebral osteomyelitis\"[tiab] OR \"spinal infection\"[tiab] OR \"spinal infections\"[tiab] OR \"spinal tuberculosis\"[tiab] OR \"epidural abscess\"[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Skeletal Radiol",
+    "Global Spine J"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "ICM 2025 · Global Spine J",
+     "t": "Recommendations of the International Consensus Meeting (ICM) 2025 on Spinal Infections: Part A Pyogenic Spondylodiscitis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42678285/",
+     "p": "化膿性脊椎炎：MRI 是初始診斷的黃金標準，但追蹤價值有限；臨床穩定者僅影像惡化不需手術，也不應在未取得組織診斷前就經驗性用藥。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "ICM 2025 · Global Spine J",
+     "t": "Recommendations of the International Consensus Meeting (ICM) 2025 on Spinal Infections: Part B Tubercular Spondylodiscitis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42678288/",
+     "p": "結核性脊椎炎：MRI 為主要檢查，但無法專一區分病因；臨床有反應者 6 個月含 rifampicin 療程即足夠。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "AO Spine · Global Spine J",
+     "t": "AO Spine Clinical Practice Recommendations for the Management of Spinal Tuberculosis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42533326/",
+     "p": "脊椎結核：MRI 無法判定、不能做或受假影限制時，有條件建議加做 FDG PET/CT；治療終點不確定時也可輔助判斷。"
+    }
+   ]
+  },
+  {
+   "id": "smet",
+   "grp": "nsp",
+   "name": "Spine tumors and cord compression 脊椎腫瘤與壓迫",
+   "par": "",
+   "sub": "",
+   "q": "((\"spinal metastases\"[tiab] OR \"spine metastases\"[tiab] OR \"spinal cord compression\"[tiab] OR \"vertebral metastases\"[tiab] OR chordoma[tiab] OR \"spinal tumor\"[tiab] OR \"spinal tumors\"[tiab] OR \"intramedullary tumor\"[tiab] OR ependymoma[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Skeletal Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "JAMA Oncol",
+     "t": "Global Consensus on the Management of Primary Localized Chordoma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42424068/",
+     "p": "原發局限性脊索瘤全球共識：在有經驗的中心先做最大安全切除，再給高劑量順形放療；追蹤依風險調整。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Consensus",
+     "o": "Clin Transl Oncol",
+     "t": "Evidence-based management of metastatic spinal cord compression (MSCC): expert recommendations for standardizing care in Spain",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42228280/",
+     "p": "轉移性脊髓壓迫：懷疑時應在 24 小時內完成 MRI；有神經症狀者立即給類固醇，需手術者最好在 8–24 小時內進行。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Consensus",
+     "o": "Pract Radiat Oncol",
+     "t": "Practical Guidelines for Spinal Stereotactic Body Radiation Therapy Posttreatment Follow-Up: Empirical Consensus From Quebec Oncology Centers",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42009281/",
+     "p": "脊椎 SBRT 後追蹤：不採固定時程，改依風險調整；只有在可做救援治療時才優先安排早期 MRI。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Consensus",
+     "o": "SENR/SERAU/SERME · Radiologia (Engl Ed)",
+     "t": "Radiological diagnosis of malignant spinal cord compression syndrome: Consensus document from SENR, SERAU, SERME, SERAM",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40412852/",
+     "p": "西班牙惡性脊髓壓迫影像共識：訂出適應症、掃描方式與時限，並建議使用壓迫與不穩定度分級及結構化報告。"
+    }
+   ]
+  },
+  {
+   "id": "pnerve",
+   "grp": "nsp",
+   "name": "Peripheral nerves 周邊神經",
+   "par": "",
+   "sub": "",
+   "q": "((neurography[tiab] OR \"nerve ultrasound\"[tiab] OR \"brachial plexus\"[tiab] OR \"carpal tunnel\"[tiab] OR \"peripheral nerve\"[tiab] OR \"nerve entrapment\"[tiab] OR \"lumbosacral plexus\"[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Skeletal Radiol",
+    "Muscle Nerve"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Guideline",
+     "o": "AAOS · J Gen Intern Med",
+     "t": "AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice Implications",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42970225/",
+     "p": "腕隧道症候群屬臨床診斷：典型病人用 CTS-6 等工具即可，不需常規超音波或電生理檢查，兩者留給診斷不確定或可能復發者。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "Neuro Oncol",
+     "t": "Defining and managing NF1-related peripheral nerve sheath tumors at risk for malignant transformation: Consensus from the Atypical Neurofibroma Symposium",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43021633/",
+     "p": "NF1 相關周邊神經鞘瘤惡性轉化共識：以組織、分子與影像特徵共同定義高風險病灶，並將病人分高風險與一般風險。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Systematic Review",
+     "o": "Muscle Nerve",
+     "t": "High-Resolution Ultrasound for Diagnosing Severity of Traumatic Peripheral Nerve Injuries-in-Continuity: A Systematic Review, Meta-Analysis of Individual Participants' Data, and Illustrative Patient Series",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42706744/",
+     "p": "外傷性周邊神經損傷的高解析超音波：神經束紋理中斷見於 73.8% 的高度損傷與 9.4% 的低度損傷。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Systematic Review",
+     "o": "Eur Radiol",
+     "t": "Ultrasound-guided versus landmark-guided corticosteroid injections for carpal tunnel syndrome: an overview and cross-sectional analysis of overlapping meta-analyses of randomized controlled trials",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42803940/",
+     "p": "腕隧道類固醇注射：超音波導引的功能與症狀分數優於體表定位，不良事件也較少。"
+    }
+   ]
+  },
+  {
+   "id": "evt",
+   "grp": "nir",
+   "name": "Thrombectomy 取栓",
+   "par": "",
+   "sub": "",
+   "q": "((thrombectomy[tiab] OR \"endovascular treatment\"[ti] OR \"endovascular therapy\"[ti]) AND (stroke[tiab] OR occlusion[tiab]))",
+   "j": [
+    "J Neurointerv Surg",
+    "Stroke",
+    "Interv Neuroradiol",
+    "AJNR Am J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "RCT",
+     "o": "LATE-MT · N Engl J Med",
+     "t": "Mechanical Thrombectomy 24 to 72 Hours after Large-Vessel Ischemic Stroke",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42929656/",
+     "p": "前循環大血管阻塞、發病 24–72 小時且影像有可救組織：取栓改善 90 天功能（共同勝算比 1.74），但症狀性腦出血 4.8% 對 0%，死亡 6.0% 對 1.8%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "RCT",
+     "o": "MILD-MT · N Engl J Med",
+     "t": "Trial of Endovascular Therapy for Mild Stroke with Large-Vessel Occlusion",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42929671/",
+     "p": "輕度中風合併大血管阻塞且灌注影像有大範圍風險組織：取栓組 mRS 0–1 為 69.4%，藥物組 50.0%；嚴重手術併發症 13.2%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "RCT",
+     "o": "DISCOUNT · JAMA",
+     "t": "Mechanical Thrombectomy in Ischemic Stroke With a Medium or Distal Arterial Occlusion: The DISCOUNT Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42485024/",
+     "p": "中遠端血管阻塞：取栓未提高 3 個月良好預後（62% 對 68%），接受取栓者症狀性腦出血較多（11% 對 3%）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Guideline",
+     "o": "SVIN · Stroke Vasc Interv Neurol",
+     "t": "Endovascular Thrombectomy in Medium and Distal Vessel Occlusions: A Focused Guideline From the Society of Vascular and Interventional Neurology Guidelines and Practice Standards Committee",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42404835/",
+     "p": "中遠端血管阻塞取栓指引：不支持常規取栓；急性優勢側 M2 阻塞且有失能症狀者仍屬合理。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "RCT",
+     "o": "ORIENTAL-MeVO · N Engl J Med",
+     "t": "Endovascular Treatment of Medium-Vessel-Occlusion Strokes",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42127389/",
+     "p": "中型血管阻塞且中重度缺損：取栓組 90 天功能獨立 58.6%，藥物組 46.6%；症狀性腦出血 4.7% 對 2.2%。"
+    }
+   ]
+  },
+  {
+   "id": "aneu",
+   "grp": "nir",
+   "name": "Intracranial aneurysm 腦動脈瘤",
+   "par": "",
+   "sub": "",
+   "q": "((\"intracranial aneurysm\"[tiab] OR \"intracranial aneurysms\"[tiab] OR \"cerebral aneurysm\"[tiab] OR \"cerebral aneurysms\"[tiab] OR \"flow diverter\"[tiab] OR \"flow diversion\"[tiab]))",
+   "j": [
+    "J Neurointerv Surg",
+    "Interv Neuroradiol",
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "SNIS · J Neurointerv Surg",
+     "t": "Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines committee, endorsed by ANZSNR and ESMINT",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43212077/",
+     "p": "未破裂動脈瘤：兩位以上一等親患病或有多囊腎者應做非侵入性影像篩檢；大小、形狀不規則、增大與管壁顯影可提示較高破裂風險。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-05",
+     "k": "Guideline",
+     "o": "AHA/ASA · Stroke",
+     "t": "2023 Guideline for the Management of Patients With Aneurysmal Subarachnoid Hemorrhage: A Guideline From the American Heart Association/American Stroke Association",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37212182/",
+     "p": "動脈瘤性蛛網膜下腔出血指引，取代 2012 年版。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2022-06",
+     "k": "Guideline",
+     "o": "ESO · Eur Stroke J",
+     "t": "European Stroke Organisation (ESO) guidelines on management of unruptured intracranial aneurysms",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/36082246/",
+     "p": "未破裂動脈瘤：估計 5 年破裂風險高於治療風險時建議預防性處理；觀察者建議影像追蹤、戒菸與控制高血壓。所有建議證據等級都很低。"
+    }
+   ]
+  },
+  {
+   "id": "avm",
+   "grp": "nir",
+   "name": "AVM and dural fistula 動靜脈畸形與瘻管",
+   "par": "",
+   "sub": "",
+   "q": "((\"arteriovenous malformation\"[tiab] OR \"arteriovenous malformations\"[tiab] OR \"dural arteriovenous\"[tiab] OR \"carotid cavernous fistula\"[tiab]) AND (brain[tiab] OR cerebral[tiab] OR dural[tiab] OR spinal[tiab]))",
+   "j": [
+    "J Neurointerv Surg",
+    "Interv Neuroradiol",
+    "AJNR Am J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Consensus",
+     "o": "IPSO · J Neurointerv Surg",
+     "t": "Recommendations from the International Paediatric Stroke Organization on pediatric neurointerventional best practices based on Delphi consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40500125/",
+     "p": "兒童神經介入最佳做法：擇期治療應集中在有完整團隊的高量中心，定義為每年至少 20 例兒童血管內治療。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-02",
+     "k": "Meta-analysis",
+     "o": "J Neurosurg",
+     "t": "Outcomes following stereotactic radiosurgery for high-grade brain arteriovenous malformations: a systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39919274/",
+     "p": "高級別腦動靜脈畸形的立體定位放射手術：追蹤中位數 50 個月時完全閉塞率 34.2%，治療後合併出血率 12.2%，放射不良反應 9.3%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-01",
+     "k": "Meta-analysis",
+     "o": "Spine (Phila Pa 1976)",
+     "t": "Comparative Efficacy and Safety of Endovascular Versus Surgical Treatment in Spinal Dural Arteriovenous Fistulas : A Systematic Review and Meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39835409/",
+     "p": "脊髓硬膜動靜脈瘻：手術的完全閉塞率較高、復發與再治療較少；神經改善與術中併發症兩者相近。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-10",
+     "k": "Original",
+     "o": "TOBAS · J Neurosurg",
+     "t": "Conservative management of brain arteriovenous malformations: results of the prospective observation registry of a pragmatic trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39393100/",
+     "p": "保守處理腦動靜脈畸形的前瞻登錄：不良結果每 100 人年 1.7 件，未破裂者 1.1 件；曾破裂者風險較高（HR 5.6）。"
+    }
+   ]
+  },
+  {
+   "id": "mma",
+   "grp": "nir",
+   "name": "Middle meningeal artery embolization 慢性硬膜下血腫栓塞",
+   "par": "",
+   "sub": "",
+   "q": "((\"middle meningeal artery\"[tiab] OR \"chronic subdural\"[tiab]))",
+   "j": [
+    "J Neurointerv Surg",
+    "Interv Neuroradiol",
+    "AJNR Am J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "RCT",
+     "o": "MEMBRANE · JAMA Neurol",
+     "t": "Middle Meningeal Artery Embolization With n-Butyl Cyanoacrylate in Patients With Chronic Subdural Hematoma: A Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42295790/",
+     "p": "以 n-BCA 栓塞加標準治療，復發或再手術等事件 11.6%，標準治療 22.1%；不良事件未顯著增加。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "RCT",
+     "o": "EMMA-Can · JAMA",
+     "t": "Management of Chronic Subdural Hematoma With Adjunctive Embolization of Middle Meningeal Artery: The EMMA-Can Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42060283/",
+     "p": "手術引流加中腦膜動脈栓塞，90 天症狀性復發 4.3%，單純手術 28%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Consensus",
+     "o": "ARISE III · J Neurointerv Surg",
+     "t": "Middle meningeal artery as a pathway to innovative treatments: ARISE III consensus recommendations",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42097871/",
+     "p": "中腦膜動脈治療共識：支持用於有症狀的非急性硬膜下血腫，急性或無症狀血腫證據不足；腦膜瘤與頑固頭痛仍屬研究階段。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Guideline",
+     "o": "SNIS · J Neurointerv Surg",
+     "t": "Current state of the field and recommendations for middle meningeal artery embolization in chronic subdural hematoma: A Report of the SNIS Standards and Guidelines Committee, Endorsed by ANZSNR and ESMINT",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42055825/",
+     "p": "慢性硬膜下血腫：建議以中腦膜動脈栓塞輔助手術引流以減少復發（第 I 級）；單獨栓塞用於高手術風險、出血傾向或高齡者屬合理，術前須評估危險側枝。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "RCT",
+     "o": "EMPROTECT · JAMA",
+     "t": "Meningeal Embolization for Preventing Chronic Subdural Hematoma Recurrence After Surgery: The EMPROTECT Randomized Clinical Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40471557/",
+     "p": "術後栓塞未顯著降低 6 個月復發（14.8% 對 21.0%），但效果大小與其他試驗一致。"
+    }
+   ]
+  },
+  {
+   "id": "icas",
+   "grp": "nir",
+   "name": "Intracranial and carotid stenosis 顱內與頸動脈狹窄",
+   "par": "",
+   "sub": "",
+   "q": "((\"intracranial atherosclerotic\"[tiab] OR \"intracranial stenosis\"[tiab] OR \"carotid stenosis\"[tiab] OR \"carotid stenting\"[tiab] OR \"carotid artery stenting\"[tiab] OR \"carotid plaque\"[tiab] OR \"intracranial atherosclerosis\"[tiab]))",
+   "j": [
+    "J Neurointerv Surg",
+    "Stroke",
+    "AJNR Am J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Statement",
+     "o": "SVIN · Stroke Vasc Interv Neurol",
+     "t": "Endovascular Therapy in Intracranial Atherosclerotic Stenosis-Related Large Vessel Occlusion Stroke: A Brief Practice Update and Consensus Statement From the SVIN",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42974351/",
+     "p": "顱內狹窄造成的大血管阻塞：再阻塞率較高、常需輔助介入，本文整理辨識方式與取栓時的處置。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "WSO 等 · Cerebrovasc Dis",
+     "t": "Intracranial Atherosclerotic Stenosis: Asian Recommendations on Standardized Definitions, Diagnosis, and Imaging - A Joint WSO, APSO, and PAVIN Consensus Statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42758665/",
+     "p": "顱內動脈粥狀硬化狹窄的亞洲建議：定義為管腔狹窄 ≥50%，共 23 項建議，涵蓋診斷、狹窄量測與都卜勒篩檢。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "ACR–ASNR–SPR · AJNR Am J Neuroradiol",
+     "t": "ACR-ASNR-SPR Practice Parameter for the Performance of Computed Tomography Angiography (CTA) of the Head and Neck",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41748437/",
+     "p": "頭頸部 CT 血管攝影執行參數更新。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "RCT",
+     "o": "Radiology",
+     "t": "Drug-coated Balloon for Endovascular Treatment of Symptomatic Intracranial Stenotic Disease: A Multicenter Randomized Controlled Trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41557900/",
+     "p": "症狀性顱內狹窄：藥物塗層氣球 6 個月再狹窄率 11%，裸金屬支架 29%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "RCT",
+     "o": "ECST-2 · Lancet Neurol",
+     "t": "Optimised medical therapy alone versus optimised medical therapy plus revascularisation for asymptomatic or low-to-intermediate risk symptomatic carotid stenosis (ECST-2): 2-year interim results of a multicentre randomised trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40252662/",
+     "p": "無症狀或低中風險症狀性頸動脈狹窄：最佳藥物治療加血管重建，2 年結果未優於單純藥物治療。"
+    }
+   ]
+  },
+  {
+   "id": "spint",
+   "grp": "nir",
+   "name": "Spine intervention 脊椎介入與止痛",
+   "par": "",
+   "sub": "",
+   "q": "((vertebroplasty[tiab] OR kyphoplasty[tiab] OR \"vertebral augmentation\"[tiab] OR \"epidural steroid\"[tiab] OR \"facet joint\"[tiab] OR \"blood patch\"[tiab] OR \"nerve root block\"[tiab] OR basivertebral[tiab] OR \"radiofrequency denervation\"[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Pain Med",
+    "Reg Anesth Pain Med",
+    "Cardiovasc Intervent Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Guideline",
+     "o": "ASRA 等 · Reg Anesth Pain Med",
+     "t": "Use of corticosteroids for adult chronic pain interventions: sympathetic and peripheral nerve blocks, trigger point injections - guidelines from the American Society of Regional Anesthesia and Pain Medicine, the American Academy of Pain Medicine, the American Society of Interventional Pain Physicians, and the International Pain and Spine Intervention Society",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39019502/",
+     "p": "成人慢性疼痛使用類固醇：局部麻醉劑加類固醇對叢發性頭痛有益，對其他頭痛無益；激痛點注射加類固醇的好處很少。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Consensus",
+     "o": "Arch Osteoporos",
+     "t": "Multidisciplinary management of acute osteoporotic vertebral fracture: results of a national Delphi consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41699302/",
+     "p": "急性骨質疏鬆性椎體骨折：先照 X 光，有症狀者加做 MRI；專家對椎體成形術與氣球撐開術是否等效未達共識。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Guideline",
+     "o": "CIRSE · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: Vertebral augmentation for osteoporotic fractures-practice recommendations by the Cardiovascular and Interventional Radiological Society of Europe",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41184540/",
+     "p": "骨質疏鬆性椎體骨折：椎體強化在骨折後 3–6 週效果最佳；椎體成形術較易取得，氣球撐開術較能恢復高度。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Consensus",
+     "o": "ESSR/ESNR · Eur Radiol",
+     "t": "Image-guided injections for facet joint pain: evidence-based Delphi conjoined consensus paper from the European Society of Musculoskeletal Radiology and European Society of Neuroradiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40338342/",
+     "p": "影像導引小面關節注射共識：各種導引方式都安全有效，最高等級證據集中在腰椎；關節內注射與內側枝阻斷結果相近。"
+    }
+   ]
+  },
+  {
+   "id": "npc",
+   "grp": "hca",
+   "name": "Nasopharyngeal carcinoma 鼻咽癌",
+   "par": "",
+   "sub": "",
+   "q": "((nasopharyngeal[tiab]))",
+   "j": [
+    "Head Neck",
+    "Oral Oncol",
+    "AJNR Am J Neuroradiol",
+    "Radiother Oncol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Systematic Review",
+     "o": "Cancer",
+     "t": "A systematic review of international/national guidelines for the management of nasopharyngeal carcinoma: Convergence and divergence of recommendations",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42726913/",
+     "p": "鼻咽癌各國與國際處置指引的系統性比較，整理一致與分歧之處。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Review",
+     "o": "J Korean Soc Radiol",
+     "t": "Recent AJCC Version 9 Staging of Nasopharyngeal Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41669725/",
+     "p": "韓國放射學會整理鼻咽癌第 9 版分期，附各 T、N 分類影像；咽後淋巴結的進階外侵犯不列入 N3。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Guideline",
+     "o": "CSTRO/ESTRO/ASTRO 等 · Lancet Oncol",
+     "t": "Target volume delineation of the neck for radiotherapy in nasopharyngeal carcinoma: CSTRO, CACA, CSCO, HNCIG, ESTRO, and ASTRO guidelines and contouring atlas",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40907527/",
+     "p": "鼻咽癌頸部放療靶區勾畫國際指引，由 17 個國家與地區的 50 位專家訂定。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-04",
+     "k": "Review",
+     "o": "AJR Am J Roentgenol",
+     "t": "The 9th Version of the AJCC Staging System for Nasopharyngeal Carcinoma: A Guide for Radiologists",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40304669/",
+     "p": "鼻咽癌 AJCC 第 9 版放射重點：T3 須有明確骨侵犯，N3 納入進階影像淋巴結外侵犯，M1 分為 M1a（≤3 個病灶）與 M1b（>3 個）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-04",
+     "k": "Original",
+     "o": "Radiol Med",
+     "t": "Interrater reliability of MRI Neck Imaging Reporting and Data System (NI-RADS) in the follow-up of nasopharyngeal carcinoma after radiation therapy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40167934/",
+     "p": "MRI NI-RADS 用於鼻咽癌放療後追蹤：整體判讀一致性中等（κ 0.41），擴散影像的一致性最高。"
+    }
+   ]
+  },
+  {
+   "id": "opc",
+   "grp": "hca",
+   "name": "Oropharynx and HPV 口咽癌與 HPV",
+   "par": "",
+   "sub": "",
+   "q": "((oropharyngeal[tiab] OR oropharynx[tiab] OR \"HPV-positive\"[tiab] OR \"HPV-associated\"[tiab]) AND (cancer[tiab] OR carcinoma[tiab]))",
+   "j": [
+    "Head Neck",
+    "Oral Oncol",
+    "AJNR Am J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "EHNS · Oral Oncol",
+     "t": "Surgical margins in oropharyngeal squamous cell carcinoma: A European Head and Neck Society (EHNS) multidisciplinary modified Delphi consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43068514/",
+     "p": "口咽癌手術切緣共識：腫瘤碰到墨水即為陽性；HPV 陰性維持 5 mm 黏膜切緣，HPV 陽性 3 mm 接近共識。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Review",
+     "o": "Radiol Imaging Cancer",
+     "t": "HPV-associated Oropharyngeal Squamous Cell Carcinoma: An Imaging Framework for AJCC Version 9 TNM Staging",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42599168/",
+     "p": "HPV 相關口咽癌第 9 版分期：明確的影像淋巴結外侵犯納入臨床 N 分期；因判讀者差異大，應謹慎判定。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "RCT",
+     "o": "PATHOS · Br J Cancer",
+     "t": "Correlation between imaging-detected and pathological extranodal extension in a randomised trial in Human Papillomavirus-positive oropharyngeal cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41310164/",
+     "p": "影像與病理淋巴結外侵犯比較：影像敏感度偏低（最高 56.4%），特異度較高；重新訓練後判讀一致性明顯改善。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-06",
+     "k": "Guideline",
+     "o": "德國指引 · Ger Med Sci",
+     "t": "Evidence-based guideline diagnosis, treatment, prevention and aftercare of oropharyngeal and hypopharyngeal carcinoma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40655928/",
+     "p": "口咽與下咽癌診斷、治療、預防與追蹤指引。"
+    }
+   ]
+  },
+  {
+   "id": "oral",
+   "grp": "hca",
+   "name": "Oral cavity 口腔癌",
+   "par": "",
+   "sub": "",
+   "q": "((\"oral cavity\"[tiab] OR \"oral cancer\"[tiab] OR \"tongue cancer\"[tiab] OR \"oral tongue\"[tiab] OR \"depth of invasion\"[tiab] OR \"mandibular invasion\"[tiab]) AND (cancer[tiab] OR carcinoma[tiab]))",
+   "j": [
+    "Oral Oncol",
+    "Head Neck",
+    "AJNR Am J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Systematic Review",
+     "o": "Med Sci (Basel)",
+     "t": "MRI-Based Radiomics and Artificial Intelligence for Prediction of Recurrence and Prognostic Outcomes in Oral Tongue Squamous Cell Carcinoma: A Systematic Review with Functional Meta-Synthesis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42346871/",
+     "p": "以 MRI 影像體學與 AI 預測舌癌復發：多數研究偏誤風險高，結果尚不足以直接用於臨床。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Systematic Review",
+     "o": "Cancers (Basel)",
+     "t": "Elective Neck Dissection Strategies Guided by AJCC-8 Depth-of-Invasion (DOI) in cT1-T2N0 Oral Cavity Cancer-A Systematic Review",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41749951/",
+     "p": "cT1–T2N0 口腔癌以侵犯深度決定選擇性頸部廓清：實務門檻多落在約 4 mm，高風險部位約 3 mm。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Review",
+     "o": "J Korean Soc Radiol",
+     "t": "AJCC 8th Edition Staging of Oral Cavity Cancer: Radiologic Evaluation",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41669739/",
+     "p": "口腔癌 AJCC 第 8 版影像評估：重點為侵犯深度與骨侵犯；舌與口底以顯影 MRI 為佳，皮質骨以 CT 為佳。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Original",
+     "o": "Radiol Med",
+     "t": "Early post-operative NI-RADS predicts recurrence and survival in high-risk oral cavity squamous cell carcinoma undergoing adjuvant radiotherapy",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41145898/",
+     "p": "高風險口腔癌術後早期影像套用 NI-RADS：原發部位分數可獨立預測整體存活。"
+    }
+   ]
+  },
+  {
+   "id": "lar",
+   "grp": "hca",
+   "name": "Larynx and hypopharynx 喉癌與下咽癌",
+   "par": "",
+   "sub": "",
+   "q": "((laryngeal[tiab] OR hypopharyngeal[tiab] OR larynx[tiab] OR hypopharynx[tiab] OR glottic[tiab]) AND (cancer[tiab] OR carcinoma[tiab]))",
+   "j": [
+    "Head Neck",
+    "Oral Oncol",
+    "AJNR Am J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Guideline",
+     "o": "法國 2025 更新 · Cancer Radiother",
+     "t": "Radiotherapy for laryngeal cancers: 2025 update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40939264/",
+     "p": "喉癌放射治療更新：因呼吸與吞嚥使喉部移動，須納入計畫；以三維容積影像每日確認擺位。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "Original",
+     "o": "Ear Nose Throat J",
+     "t": "Systemic Imaging for Early Laryngeal Cancer: A Single-Centre Review of Guideline Application in Contemporary Clinical Practice",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40709667/",
+     "p": "早期喉癌的全身影像：單一中心 30 位 T1–T2N0 病人未發現轉移，但找到 2 個第二原發腫瘤與 1 例肺部感染。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Consensus",
+     "o": "Lancet Oncol",
+     "t": "International consensus on laryngeal preservation strategies in laryngeal and hypopharyngeal cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40318658/",
+     "p": "喉癌與下咽癌保喉治療國際共識，共 137 項聲明，涵蓋 T2–T4a 適應症、救援手術與治療後追蹤。"
+    }
+   ]
+  },
+  {
+   "id": "sal",
+   "grp": "hca",
+   "name": "Salivary glands 唾液腺",
+   "par": "",
+   "sub": "",
+   "q": "((salivary[tiab] OR parotid[tiab] OR submandibular[tiab] OR \"Warthin tumor\"[tiab] OR \"adenoid cystic\"[tiab]))",
+   "j": [
+    "Head Neck",
+    "Oral Oncol",
+    "AJNR Am J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Original",
+     "o": "JAMA Otolaryngol Head Neck Surg",
+     "t": "Proposed Version Nine of the AJCC and UICC TNM Classification for Salivary Gland Carcinoma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41678147/",
+     "p": "唾液腺癌第 9 版 N 分類的依據：以 8409 位病人推導，淋巴結數目與淋巴結外侵犯都是獨立預後因子。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Review",
+     "o": "AJCC/UICC · Ann Surg Oncol",
+     "t": "Key Updates on the Version 9 AJCC/UICC Staging System for Salivary Gland Carcinoma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41787039/",
+     "p": "唾液腺癌第 9 版分期：大、小唾液腺首次共用一套系統；N 分類改依淋巴結數目與淋巴結外侵犯，IV 期只限遠端轉移。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Meta-analysis",
+     "o": "Otolaryngol Head Neck Surg",
+     "t": "Classification of Salivary Gland Tumors on Ultrasound Using Artificial Intelligence: A Systematic Review and Meta-Analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41485242/",
+     "p": "AI 判讀唾液腺超音波：分辨良惡性敏感度 0.91、特異度 0.86；分辨多形性腺瘤與 Warthin 瘤為 0.81 與 0.88。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-12",
+     "k": "Guideline",
+     "o": "REFCOR · Eur Ann Otorhinolaryngol Head Neck Dis",
+     "t": "Salivary gland cancer: Recommendations by formal consensus, for the French Network of Rare Head and Neck Tumors (REFCOR)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38092570/",
+     "p": "PubMed 未提供摘要，內容請看原文。"
+    }
+   ]
+  },
+  {
+   "id": "node",
+   "grp": "hca",
+   "name": "Nodes and unknown primary 頸部淋巴結與原發不明",
+   "par": "",
+   "sub": "",
+   "q": "((\"cervical lymph node\"[tiab] OR \"cervical lymph nodes\"[tiab] OR \"extranodal extension\"[tiab] OR \"unknown primary\"[tiab] OR \"neck metastasis\"[tiab] OR \"nodal metastasis\"[tiab]) AND (\"head and neck\"[tiab] OR neck[tiab] OR cervical[tiab]))",
+   "j": [
+    "Head Neck",
+    "Oral Oncol",
+    "AJNR Am J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "Systematic Review",
+     "o": "Eur J Radiol",
+     "t": "Role of FAPI PET/CT in cancer of unknown primary (CUP): A systematic review",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40714678/",
+     "p": "FAPI PET/CT 用於原發不明癌：對原發部位的偵測優於 FDG PET/CT，其中一篇研究找到原發部位者占 68%（30/44）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-02",
+     "k": "Consensus",
+     "o": "Head Neck Pathol",
+     "t": "International Consensus Recommendations of Diagnostic Criteria and Terminologies for Extranodal Extension in Head and Neck Squamous Cell Carcinoma: An HN CLEAR Initiative (Update 1)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39918634/",
+     "p": "頭頸鱗狀細胞癌淋巴結外侵犯的病理診斷準則：腫瘤須穿出包膜並與外圍組織直接接觸；腫瘤造成的淋巴結融合屬重度外侵犯。"
+    }
+   ]
+  },
+  {
+   "id": "nirads",
+   "grp": "hca",
+   "name": "Post-treatment surveillance 治療後追蹤",
+   "par": "",
+   "sub": "",
+   "q": "((\"NI-RADS\"[tiab] OR ((\"head and neck\"[tiab]) AND (surveillance[tiab] OR recurrence[tiab] OR \"post-treatment\"[tiab] OR posttreatment[tiab]))))",
+   "j": [
+    "Head Neck",
+    "Oral Oncol",
+    "AJNR Am J Neuroradiol",
+    "Clin Nucl Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Consensus",
+     "o": "Lancet Oncol",
+     "t": "Reirradiation for recurrent head and neck squamous cell carcinoma: international expert consensus recommendations endorsed by the Reirradiation Collaborative Group, the European Society for Radiotherapy and Oncology Reirradiation Focus Group, and the American Society for Radiation Oncology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42372755/",
+     "p": "復發頭頸鱗狀細胞癌再放療國際共識，涵蓋選病人、影像、靶區勾畫與劑量累積。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Original",
+     "o": "Radiol Med",
+     "t": "Inter-rater reliability of MRI Neck Imaging Reporting and Data System (NI-RADS) in the follow-up of oropharyngeal squamous cell carcinoma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41910910/",
+     "p": "口咽癌治療後 MRI NI-RADS 判讀一致性中等（κ 0.53），第一次追蹤 MRI 最難判讀。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Review",
+     "o": "Cancer Imaging",
+     "t": "NI-RADS in posttreatment head and neck cancer surveillance: a framework for standardized imaging with clinical impact",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41519917/",
+     "p": "NI-RADS 架構整理：治療後 8–12 週與再 6 個月的 PET 加顯影 CT 都陰性，可停止影像追蹤。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-08",
+     "k": "RADS",
+     "o": "ACR · J Am Coll Radiol",
+     "t": "ACR Neck Imaging Reporting and Data System for MRI Version 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40754125/",
+     "p": "NI-RADS MRI 2025 年版：新增 MRI 專用的分類描述、影像徵象與處置建議，補足 2018 年 CT 與 PET/CT 版本。"
+    }
+   ]
+  },
+  {
+   "id": "sbase",
+   "grp": "hca",
+   "name": "Skull base and sella 顱底與蝶鞍",
+   "par": "",
+   "sub": "",
+   "q": "((\"skull base\"[tiab] OR \"vestibular schwannoma\"[tiab] OR paraganglioma*[tiab] OR \"pituitary adenoma\"[tiab] OR \"pituitary neuroendocrine\"[tiab] OR \"cavernous sinus\"[tiab] OR \"cerebellopontine angle\"[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Head Neck",
+    "Pituitary"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Guideline",
+     "o": "Int J Radiat Oncol Biol Phys",
+     "t": "International Consensus Guidelines for Radiation Target Volume Delineation for Skull Base Chordoma-A Particle Therapy Co-operative Group Initiative",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42799736/",
+     "p": "顱底脊索瘤放療靶區勾畫國際共識指引。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-06",
+     "k": "Guideline",
+     "o": "CNS · Neurosurgery",
+     "t": "Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Hearing Preservation Outcomes in Patients With Sporadic Vestibular Schwannoma: Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40470934/",
+     "p": "前庭神經鞘瘤聽力保留：10 年仍有實用聽力者，觀察 47%、放射手術 38%、顯微手術 32%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-06",
+     "k": "Consensus",
+     "o": "Pituitary Society · Nat Rev Endocrinol",
+     "t": "Pituitary incidentaloma: a Pituitary Society international consensus guideline statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40555795/",
+     "p": "腦下垂體偶發瘤共識：說明何時需會診、專用垂體影像、荷爾蒙檢查與視力評估，並涵蓋囊性病灶與空蝶鞍。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-11",
+     "k": "Consensus",
+     "o": "British Skull Base Society · J Neurol Surg B Skull Base",
+     "t": "British Skull Base Society Consensus on Vestibular Schwannoma Surveillance",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41140421/",
+     "p": "前庭神經鞘瘤追蹤：間隔應逐漸拉長；未治療者用高解析 MRI，不需顯影，以線性測量即可。"
+    }
+   ]
+  },
+  {
+   "id": "tbone",
+   "grp": "hto",
+   "name": "Temporal bone 顳骨與膽脂瘤",
+   "par": "",
+   "sub": "",
+   "q": "((cholesteatoma[tiab] OR \"temporal bone\"[tiab] OR otosclerosis[tiab] OR \"cochlear implant\"[tiab] OR \"cochlear implantation\"[tiab] OR \"middle ear\"[tiab] OR otomastoiditis[tiab]))",
+   "j": [
+    "Otol Neurotol",
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Consensus",
+     "o": "中國專家共識 · Lin Chuang Er Bi Yan Hou Tou Jing Wai Ke Za Zhi",
+     "t": "Expert consensus on diagnosis and treatment of external auditory canal cholesteatoma（2026）",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41927088/",
+     "p": "外耳道膽脂瘤：依侵犯範圍提出分期，由門診清創到個別化手術分級治療。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Original",
+     "o": "Otolaryngol Head Neck Surg",
+     "t": "Preoperative Imaging for Cochlear Implantation: A Global Consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41696991/",
+     "p": "人工耳蝸術前影像國際調查：所有中心都使用 CT 與 MRI；MRI 較利於診斷與適應症判斷，CT 較利於手術規劃。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-08",
+     "k": "Guideline",
+     "o": "ESHNR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: imaging of middle ear cholesteatoma-practice recommendations by the European Society of Head and Neck Radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39186104/",
+     "p": "中耳膽脂瘤：術前以 CT 為主；殘存病灶以非 EPI 擴散 MRI 偵測，術後追蹤至少 5 年。"
+    }
+   ]
+  },
+  {
+   "id": "hear",
+   "grp": "hto",
+   "name": "Hearing loss and tinnitus 聽力與耳鳴",
+   "par": "",
+   "sub": "",
+   "q": "((tinnitus[tiab] OR \"sensorineural hearing loss\"[tiab] OR \"endolymphatic hydrops\"[tiab] OR \"Meniere disease\"[tiab] OR \"semicircular canal dehiscence\"[tiab] OR \"inner ear malformation\"[tiab] OR vertigo[tiab]))",
+   "j": [
+    "Otol Neurotol",
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "AAO-HNSF · Otolaryngol Head Neck Surg",
+     "t": "Clinical Practice Guideline: Tinnitus Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42861423/",
+     "p": "成人持續且困擾性耳鳴的臨床指引更新（耳鳴持續 6 個月以上）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Consensus",
+     "o": "中國醫院協會 · Eur J Radiol",
+     "t": "Clinical practice guidance for imaging selection in pulsatile tinnitus: an evidence-based expert consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42880154/",
+     "p": "搏動性耳鳴影像選擇指引：經針對性影像檢查，超過 75% 可找到原因。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-01",
+     "k": "Guideline",
+     "o": "ESHNR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: diagnostic strategies in tinnitus-practice recommendations by the European Society of Head and Neck Radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39747584/",
+     "p": "耳鳴影像：單側非搏動性耳鳴做 MRI 排除耳蝸後病變；所有搏動性耳鳴都應做影像。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-11",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Tinnitus: 2023 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38040471/",
+     "p": "耳鳴影像準則 2023 更新：耳鏡見血管性病灶時用顳骨 CT；搏動性耳鳴用 CTA 或 MR 加 MRA／MRV。"
+    }
+   ]
+  },
+  {
+   "id": "sinus",
+   "grp": "hto",
+   "name": "Sinonasal 鼻竇與鼻腔",
+   "par": "",
+   "sub": "",
+   "q": "((sinonasal[tiab] OR paranasal[tiab] OR rhinosinusitis[tiab] OR \"fungal sinusitis\"[tiab] OR epistaxis[tiab] OR \"inverted papilloma\"[tiab]))",
+   "j": [
+    "Int Forum Allergy Rhinol",
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Consensus",
+     "o": "JAMA Otolaryngol Head Neck Surg",
+     "t": "Multidisciplinary Consensus Statement for Appropriate Evaluation and Workup of Sinonasal Masses",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42207510/",
+     "p": "鼻腔鼻竇腫塊評估共識：多學科專家對初步評估、切片、影像與病理檢查達成 22 項聲明。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "REFCOR · Eur Ann Otorhinolaryngol Head Neck Dis",
+     "t": "Sinonasal squamous cell carcinoma: REFCOR guidelines for diagnosis, treatment and follow-up",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42409684/",
+     "p": "鼻竇鱗狀細胞癌：局部範圍以臉部 CT 加 MRI 評估；治療後至少追蹤 5 年，前 2 年每年 4 次。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Consensus",
+     "o": "北美 Delphi · Int Forum Allergy Rhinol",
+     "t": "North American Delphi Consensus Study on Sinonasal Malignancy Survivorship Care",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42390156/",
+     "p": "鼻腔鼻竇惡性腫瘤存活者照護：強調長期追蹤，並評估垂體荷爾蒙、視力、聽力、認知與吞嚥等問題。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Guideline",
+     "o": "ESHNR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: imaging in nasal obstruction and epistaxis-practice recommendations by the European Society of Head and Neck Radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41697295/",
+     "p": "鼻塞與鼻出血影像：先做病史與鼻內視鏡；結構性鼻塞以 CT 為主，嚴重、反覆或後鼻出血才需影像。"
+    }
+   ]
+  },
+  {
+   "id": "orbit",
+   "grp": "hto",
+   "name": "Orbit 眼眶",
+   "par": "",
+   "sub": "",
+   "q": "((orbit[tiab] OR orbital[tiab] OR retinoblastoma[tiab] OR \"thyroid eye disease\"[tiab] OR \"optic neuritis\"[tiab] OR \"optic nerve\"[tiab]) NOT orbitofrontal[tiab])",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Ophthalmology"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Consensus",
+     "o": "中華醫學會 · Zhonghua Yi Xue Za Zhi",
+     "t": "Expert consensus on orbital MRI examination and diagnostic evaluation in thyroid eye disease (2026 edition)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42477941/",
+     "p": "甲狀腺眼疾眼眶 MRI 檢查與診斷專家共識（2026），提出標準掃描流程與七項建議。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Meta-analysis",
+     "o": "BMC Ophthalmol",
+     "t": "Orbital MRI for thyroid eye disease activity staging: a systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41808083/",
+     "p": "眼眶 MRI 判斷甲狀腺眼疾活動性：合併 AUC 0.84，以眼外肌最準；納入研究偏誤風險皆高。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-08",
+     "k": "Guideline",
+     "o": "ERIC/EURbG · Eur Radiol",
+     "t": "Practical guidelines on imaging of retinoblastoma: a 2025 update on behalf of the European Retinoblastoma Imaging Collaboration and the European Retinoblastoma Group",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40770140/",
+     "p": "視網膜母細胞瘤影像指引 2025：治療前以高解析顯影 MRI 分期，診斷後兩週內完成；不再建議用 CT。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "AACR · Clin Cancer Res",
+     "t": "Update on Retinoblastoma Predisposition and Surveillance Recommendations for Children",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39998650/",
+     "p": "視網膜母細胞瘤遺傳易感性與兒童監測建議更新。"
+    }
+   ]
+  },
+  {
+   "id": "jaw",
+   "grp": "hto",
+   "name": "Jaw, TMJ and facial pain 顎骨與顳顎關節",
+   "par": "",
+   "sub": "",
+   "q": "((temporomandibular[tiab] OR osteoradionecrosis[tiab] OR \"osteonecrosis of the jaw\"[tiab] OR odontogenic[tiab] OR \"facial pain\"[tiab] OR \"trigeminal neuralgia\"[tiab] OR \"facial fracture\"[tiab] OR \"facial fractures\"[tiab]))",
+   "j": [
+    "Dentomaxillofac Radiol",
+    "Oral Surg Oral Med Oral Pathol Oral Radiol",
+    "AJNR Am J Neuroradiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2025-10",
+     "k": "Guideline",
+     "o": "ESHNR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: imaging of facial pain-practice recommendations by the European Society of Head and Neck Radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41137919/",
+     "p": "臉部疼痛影像：口腔與牙齒是最常見來源；排除牙源性原因且懷疑結構性問題時，再選擇 CT 或 MRI。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-09",
+     "k": "Statement",
+     "o": "MASCC/ISOO · Support Care Cancer",
+     "t": "MASCC/ISOO Clinical Practice Statement: imaging and clinical laboratory tests in the diagnosis and management of medication-related osteonecrosis of the jaw",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40944737/",
+     "p": "藥物相關顎骨壞死的影像與檢驗：整理 X 光、錐束 CT、CT、MRI 與核醫各自的選擇考量。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-05",
+     "k": "Guideline",
+     "o": "ISOO–MASCC–ASCO · J Clin Oncol",
+     "t": "Prevention and Management of Osteoradionecrosis in Patients With Head and Neck Cancer Treated With Radiation Therapy: ISOO-MASCC-ASCO Guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38691821/",
+     "p": "頭頸放療後顎骨放射性骨壞死的預防與處置；高壓氧的證據有限。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-12",
+     "k": "Guideline",
+     "o": "BMJ · BMJ",
+     "t": "Management of chronic pain associated with temporomandibular disorders: a clinical practice guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38101929/",
+     "p": "顳顎關節障礙慢性疼痛：強烈建議認知行為治療、徒手治療與指導運動等保守治療。"
+    }
+   ]
+  },
+  {
+   "id": "hninf",
+   "grp": "hto",
+   "name": "Neck infection and benign lesions 感染與良性頸部病灶",
+   "par": "",
+   "sub": "",
+   "q": "((\"deep neck\"[tiab] OR \"neck abscess\"[tiab] OR \"retropharyngeal abscess\"[tiab] OR \"branchial cleft\"[tiab] OR \"thyroglossal\"[tiab] OR \"neck mass\"[tiab] OR \"neck infection\"[tiab] OR \"neck infections\"[tiab] OR sialadenitis[tiab]))",
+   "j": [
+    "AJNR Am J Neuroradiol",
+    "Neuroradiology",
+    "Head Neck"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "Guideline",
+     "o": "ESHNR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: acute infections of the head and neck-practice recommendations by the European Society of Head and Neck Radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40702317/",
+     "p": "頭頸急性感染：單純鼻竇炎、中耳炎、扁桃腺或牙源性感染不需影像；疑有併發症時做顯影 CT，眼眶、顱底、顱內併發症加做 MRI。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-03",
+     "k": "Guideline",
+     "o": "ESHNR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: pseudolesions in head and neck-practice recommendations by the European Society of Head and Neck Radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40111491/",
+     "p": "頭頸部假性病灶：異位組織的訊號與原組織相同，懷疑時追蹤是否為血管來源；應寫入報告以免不必要的檢查。"
+    }
+   ]
+  },
+  {
+   "id": "tnod",
+   "grp": "hth",
+   "name": "Thyroid nodule 甲狀腺結節",
+   "par": "",
+   "sub": "",
+   "q": "((\"thyroid nodule\"[tiab] OR \"thyroid nodules\"[tiab] OR \"TI-RADS\"[tiab] OR TIRADS[tiab]))",
+   "j": [
+    "Thyroid",
+    "Ultrasonography",
+    "Endocr Pract"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Meta-analysis",
+     "o": "Endocr Pract",
+     "t": "Diagnostic Performance of ACR TI-RADS versus ATA Sonographic Risk Stratification System in Cytologically Indeterminate Thyroid Nodules (Bethesda III and IV): A Systematic Review and Meta-Analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43234224/",
+     "p": "比較 ACR TI-RADS 與 ATA 分層在細胞學不確定結節的診斷表現。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Guideline",
+     "o": "EFSUMB · Ultraschall Med",
+     "t": "EFSUMB Guidelines on Multiparametric Ultrasound Thyroid Nodule Evaluation: PART I",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41330556/",
+     "p": "甲狀腺結節多參數超音波指引（第一部分），整合微血管、彈性、顯影超音波與 AI。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Guideline",
+     "o": "EFSUMB · Ultraschall Med",
+     "t": "EFSUMB Guidelines on Multiparametric Ultrasound Thyroid Nodule Evaluation: PART II",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41330557/",
+     "p": "甲狀腺結節多參數超音波指引（第二部分）。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Guideline",
+     "o": "ESHNR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: thyroid imaging-practice recommendations by the European Society of Head and Neck Radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41258456/",
+     "p": "偶發甲狀腺結節只在有高風險影像或臨床特徵時進一步檢查，並使用 ACR TI-RADS 或 EU-TIRADS 決定是否細針穿刺。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2017-04",
+     "k": "RADS",
+     "o": "ACR · J Am Coll Radiol",
+     "t": "ACR Thyroid Imaging, Reporting and Data System (TI-RADS): White Paper of the ACR TI-RADS Committee",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/28372962/",
+     "p": "ACR TI-RADS 白皮書：依超音波特徵計分分為 TR1–TR5，再依大小決定細針穿刺或追蹤。"
+    }
+   ]
+  },
+  {
+   "id": "tca",
+   "grp": "hth",
+   "name": "Thyroid cancer 甲狀腺癌",
+   "par": "",
+   "sub": "",
+   "q": "((\"thyroid cancer\"[tiab] OR \"thyroid carcinoma\"[tiab]))",
+   "j": [
+    "Thyroid",
+    "Ultrasonography",
+    "J Nucl Med",
+    "Head Neck"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-01",
+     "k": "Meta-analysis",
+     "o": "Thyroid",
+     "t": "Active Surveillance for Locoregional Recurrent Differentiated Thyroid Cancer: A Systematic Review and Meta-Analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41791888/",
+     "p": "分化型甲狀腺癌局部復發採主動監測：合併進展率 23%，因追蹤流失可能低估，應謹慎採用。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-08",
+     "k": "Guideline",
+     "o": "ATA · Thyroid",
+     "t": "2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40844370/",
+     "p": "成人分化型甲狀腺癌指引 2025，首次與甲狀腺結節指引分開發表。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "Guideline",
+     "o": "ACR–ACNM–ARS–SNMMI–SPR · Am J Clin Oncol",
+     "t": "ACR-ACNM-ARS-SNMMI-SPR Practice Parameter for Treatment of Benign and Malignant Thyroid Disease With I-131 Sodium Iodide",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40694360/",
+     "p": "I-131 治療良性與惡性甲狀腺疾病的執行參數。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-03",
+     "k": "Guideline",
+     "o": "中國指引 · Eur J Nucl Med Mol Imaging",
+     "t": "Chinese management guidelines for radioactive iodine-refractory differentiated thyroid cancer (2025 edition)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40128355/",
+     "p": "放射碘難治分化型甲狀腺癌處置指引（2025 年版）。"
+    }
+   ]
+  },
+  {
+   "id": "abl",
+   "grp": "hth",
+   "name": "Thyroid ablation 甲狀腺消融與栓塞",
+   "par": "",
+   "sub": "",
+   "q": "((thyroid[tiab] AND (\"thermal ablation\"[tiab] OR \"radiofrequency ablation\"[tiab] OR \"microwave ablation\"[tiab] OR \"laser ablation\"[tiab] OR \"artery embolization\"[tiab])))",
+   "j": [
+    "Thyroid",
+    "Ultrasonography",
+    "Int J Hyperthermia"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Meta-analysis",
+     "o": "Korean J Radiol",
+     "t": "Radiofrequency Ablation for Low-Risk T1N0M0 Papillary Thyroid Carcinoma: A Systematic Review and Meta-Analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42849890/",
+     "p": "低風險乳突癌射頻消融：T1b 的完全消失率較 T1a 低（58.8% 對 89.2%），殘存率較高，需加強追蹤。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Statement",
+     "o": "NASIT · Endocr Pract",
+     "t": "North American Society for Interventional Thyroidology (NASIT) Statement on the Use of Embolization for the Management of Thyroid Disease",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42600844/",
+     "p": "甲狀腺動脈栓塞：適合大體積或胸骨下病灶，6 個月體積縮小 32–73%；仍需更多研究。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Consensus",
+     "o": "國際專家共識 · Int J Surg",
+     "t": "International expert consensus on thermal ablation for benign thyroid nodules (2025 Edition)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41661947/",
+     "p": "良性甲狀腺結節熱消融共識（2025 年版），共 26 項建議。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-04",
+     "k": "Consensus",
+     "o": "國際專家共識 · Radiology",
+     "t": "2024 International Expert Consensus on US-guided Thermal Ablation for T1N0M0 Papillary Thyroid Cancer",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40261172/",
+     "p": "T1N0M0 乳突癌超音波導引熱消融共識，共 27 項建議，涵蓋適應症、技術、療效評估與追蹤。"
+    }
+   ]
+  },
+  {
+   "id": "pth",
+   "grp": "hth",
+   "name": "Parathyroid 副甲狀腺",
+   "par": "",
+   "sub": "",
+   "q": "((parathyroid*[tiab] OR hyperparathyroidism[tiab]))",
+   "j": [
+    "Thyroid",
+    "Clin Nucl Med",
+    "Head Neck"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Guideline",
+     "o": "ESES · Br J Surg",
+     "t": "Use of autofluorescence and/or indocyanine green in thyroid surgery: recommendations by the European Society of Endocrine Surgeons (ESES)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42929023/",
+     "p": "甲狀腺手術使用近紅外自體螢光與 ICG：統合分析顯示有助減少術後副甲狀腺低下與誤切，多數建議證據等級中等。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-08",
+     "k": "Consensus",
+     "o": "SFE/AFCE/SFMN · Ann Endocrinol (Paris)",
+     "t": "French expert consensus statement on diagnosis and management of primary hyperparathyroidism",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40889554/",
+     "p": "法國原發性副甲狀腺亢進共識，整合內分泌、外科、放射與核醫，共 15 章。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2021-11",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Parathyroid Adenoma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/34794597/",
+     "p": "副甲狀腺腺瘤：影像不用於診斷，只用於術前定位；建議超音波、頸部無顯影加顯影 CT 與核醫掃描。"
+    }
+   ]
+  },
+  {
+   "id": "shl",
+   "grp": "mjt",
+   "name": "Shoulder 肩關節",
+   "par": "",
+   "sub": "",
+   "q": "((\"rotator cuff\"[tiab] OR shoulder[ti] OR glenohumeral[tiab] OR labrum[ti] OR \"adhesive capsulitis\"[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "J Shoulder Elbow Surg",
+    "Am J Sports Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "SSR · Skeletal Radiol",
+     "t": "Standardized reporting of the rotator cuff (Society of Skeletal Radiology sponsored consensus paper)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43158863/",
+     "p": "旋轉肌袖 MRI 標準化報告：定義正常足印解剖，並統一肌腱退化、撕裂類型、肌肉萎縮與術後的用語。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "ESSKA–ESA · Knee Surg Sports Traumatol Arthrosc",
+     "t": "The 2026 ESSKA-ESA formal consensus on partial-thickness posterosuperior rotator cuff tears (Part 1): Definitions, classifications, etiologies, natural history and diagnosis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42704696/",
+     "p": "部分厚度後上旋轉肌袖撕裂共識：依位置、深度與受累肌腱分類；病程難以預測，現有影像仍有限制。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "Arthroscopy",
+     "t": "Rotator Cuff Tears Part I: Diagnosis, Nonoperative Management, and Repair of Posterosuperior Tears-An International Expert Consensus Statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42770373/",
+     "p": "旋轉肌袖撕裂國際共識第一部分：分類應包含大小、受累肌腱、厚度、脂肪浸潤與回縮。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Consensus",
+     "o": "ESSKA–ESA · Knee Surg Sports Traumatol Arthrosc",
+     "t": "Age- and time-specific management of traumatic anterior shoulder instability: The 2024 ESSKA-ESA formal consensus. Part 1: History taking, physical exam and imaging studies",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41705371/",
+     "p": "創傷性前肩不穩：處置依年齡及首次或反覆脫位而不同，影像需求也不同。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Acute Shoulder Pain: 2024 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40409888/",
+     "p": "急性肩痛 2024 更新：X 光為首選；正常或不確定時，再選超音波、MRI、CT 或關節攝影。"
+    }
+   ]
+  },
+  {
+   "id": "elw",
+   "grp": "mjt",
+   "name": "Elbow, wrist and hand 肘、腕與手",
+   "par": "",
+   "sub": "",
+   "q": "((elbow[ti] OR wrist[ti] OR scaphoid[tiab] OR \"triangular fibrocartilage\"[tiab] OR \"distal radius\"[tiab] OR \"ulnar collateral ligament\"[tiab] OR epicondylitis[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "J Hand Surg Am"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Consensus",
+     "o": "Eur Radiol",
+     "t": "Interdisciplinary consensus statements on imaging of scaphoid fractures",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42277387/",
+     "p": "舟狀骨骨折影像共識：先照 X 光；疑似隱匿性骨折做 MRI 或 CT；癒合評估用 CT，不癒合的血流評估用顯影 MRI。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-11",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Acute Elbow and Forearm Pain",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39488347/",
+     "p": "急性手肘與前臂疼痛影像準則，涵蓋骨骼、韌帶與肌腱病因。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-06",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Chronic Hand and Wrist Pain: 2023 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38823956/",
+     "p": "慢性手與腕部疼痛 2023 更新：通常以 X 光為初始檢查。"
+    }
+   ]
+  },
+  {
+   "id": "hip",
+   "grp": "mjt",
+   "name": "Hip and groin 髖與鼠蹊",
+   "par": "",
+   "sub": "",
+   "q": "((\"femoroacetabular\"[tiab] OR \"hip pain\"[tiab] OR \"hip dysplasia\"[tiab] OR \"groin pain\"[tiab] OR \"acetabular labrum\"[tiab] OR \"gluteal tendinopathy\"[tiab] OR \"hip instability\"[tiab] OR \"hip MRI\"[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "Am J Sports Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "ESSKA–EHPA–ESMA · Knee Surg Sports Traumatol Arthrosc",
+     "t": "Hip and groin pain in physically active adults with a focus on terminology, clinical examination and imaging: A formal ESSKA-EHPA-ESMA Consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42704670/",
+     "p": "運動族群髖與鼠蹊疼痛：分為內收肌、髂腰肌、腹股溝、恥骨與髖關節相關；先做 X 光或超音波，MRI、CT 為第二線。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Consensus",
+     "o": "Clin Orthop Relat Res",
+     "t": "Which Imaging Modalities, Parameters, and Diagnostic Thresholds Best Define Hip Instability? Consensus Statements From a Scoping Review and an International Multidisciplinary Delphi Study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41926199/",
+     "p": "髖關節不穩影像共識：X 光、MRI 與 CT 為基礎；沒有典型影像也不能排除不穩。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Acute Hip Pain: 2024 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40409883/",
+     "p": "急性髖痛 2024 更新：身體檢查無法可靠診斷或排除骨折，X 光為首選，部分情境需加 CT 或 MRI。"
+    }
+   ]
+  },
+  {
+   "id": "knee",
+   "grp": "mjt",
+   "name": "Knee 膝關節",
+   "par": "",
+   "sub": "",
+   "q": "((menisc*[tiab] OR \"anterior cruciate ligament\"[tiab] OR \"knee MRI\"[tiab] OR patellofemoral[tiab] OR \"posterolateral corner\"[tiab] OR \"knee pain\"[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "Am J Sports Med",
+    "Knee Surg Sports Traumatol Arthrosc"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Consensus",
+     "o": "Radiology",
+     "t": "Standardized Knee Meniscus MRI Reporting: An Interdisciplinary Delphi Consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42334355/",
+     "p": "膝半月板 MRI 報告跨科 Delphi 共識，涵蓋 11 個主題，包括可能撕裂、根部、外突與術後評估。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Consensus",
+     "o": "SSR · Skeletal Radiol",
+     "t": "Standardized MRI nomenclature for knee meniscal lesions: SSR consensus panel report",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42283751/",
+     "p": "半月板 MRI 用語共識：以描述性文字取代數字分級；外突以毫米量測並註明切面；不推論外傷或退化、可否修補。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Chronic Knee Pain: Update 2026",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42340275/",
+     "p": "慢性膝痛 2026 更新：X 光為首選；依骨軟骨病灶、軟骨下不全骨折或軟組織問題再選後續檢查。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Meta-analysis",
+     "o": "Radiology",
+     "t": "MRI Diagnosis of Meniscus Tears in the Knee: An Updated Systematic Review and Meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42048590/",
+     "p": "MRI 診斷半月板撕裂：內側敏感度 91.0%、特異度 87.7%；外側 78.5% 與 94.0%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Consensus",
+     "o": "Arthroscopy",
+     "t": "A Contemporary International Expert Consensus Statement on the Evaluation, Diagnosis, Treatment, and Rehabilitation of Injuries to the Posterolateral Corner of the Knee",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40414466/",
+     "p": "膝後外側角損傷國際共識：MRI、內翻壓力 X 光與雙側髖至踝 X 光具診斷價值。"
+    }
+   ]
+  },
+  {
+   "id": "ank",
+   "grp": "mjt",
+   "name": "Ankle and foot 踝與足",
+   "par": "",
+   "sub": "",
+   "q": "((ankle[ti] OR foot[ti] OR talus[tiab] OR Achilles[tiab] OR Lisfranc[tiab] OR syndesmo*[tiab] OR \"plantar fascia\"[tiab]) NOT diabet*[ti])",
+   "j": [
+    "Skeletal Radiol",
+    "Foot Ankle Int"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "ESSKA–AFAS · Knee Surg Sports Traumatol Arthrosc",
+     "t": "The ESSKA-AFAS 2026 Achilles tendon rupture formal consensus: Part 1 terminology, diagnosis and treatment",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43230937/",
+     "p": "阿基里斯腱斷裂共識第一部分：急性完全斷裂多可臨床診斷，診斷、位置或嚴重度不確定時才建議影像。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Review",
+     "o": "Front Surg",
+     "t": "Weight-bearing computed tomography in progressive collapsing foot deformity: from nomenclature consensus to predictive surgical planning",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43169008/",
+     "p": "負重 CT 用於進行性塌陷足變形：非負重影像會低估變形，負重 CT 可量化並協助手術規劃。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "ICCRA · Foot Ankle Spec",
+     "t": "Clinical Work-up, Diagnostic Imaging, and Radiographic Classification Systems for Osteochondral Lesions of the Talus: Proceedings of the International Consensus Meetings on Cartilage Repair of the Ankle",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42711866/",
+     "p": "距骨骨軟骨病灶：第一線為負重 X 光，再以 MRI 與 CT 互補；在三個平面量測，並用九宮格定位。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Chronic Ankle Pain: Update 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41817475/",
+     "p": "慢性踝痛 2025 更新，分骨關節炎、夾擊、骨軟骨病灶、跗骨聯合、不穩定與韌帶肌腱問題。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Chronic Foot Pain: Update 2025",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41701128/",
+     "p": "慢性足部疼痛 2025 更新，依臨床情境建議檢查。"
+    }
+   ]
+  },
+  {
+   "id": "musc",
+   "grp": "mjt",
+   "name": "Muscle and tendon 肌肉與肌腱",
+   "par": "",
+   "sub": "",
+   "q": "((\"muscle injury\"[tiab] OR \"muscle injuries\"[tiab] OR hamstring[tiab] OR tendinopathy[tiab] OR sarcopenia[tiab] OR myositis[tiab] OR \"muscle MRI\"[tiab] OR \"muscle ultrasound\"[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "Br J Sports Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "RADS",
+     "o": "Eur J Radiol",
+     "t": "Muscle-Injury Reporting and Data System (Muscle-RADS): A concept for standardized MR-imaging and reporting of muscle injury",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43198429/",
+     "p": "Muscle-RADS 1.0：依受傷最高層級結構分 0–6 類，再依截面積比例分 a–c；類別不等於臨床嚴重度。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "ICCUS Society · Int J Sports Phys Ther",
+     "t": "Diagnosis, Rehabilitation, and Return to Sport after Athletic Hamstring Injury: An ICCUS Society Consensus Statement",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42974573/",
+     "p": "運動性腿後肌損傷共識：支持統一用語，適當時使用 MRI 與超音波診斷，復健以可量測進展為準。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Diagnosis and Monitoring of Sarcopenia",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41817474/",
+     "p": "肌少症：身體組成評估通常以 DXA 為宜；大腿超音波可能有用；既有 CT 可做次要肌肉量化，但不單獨為此安排。"
+    }
+   ]
+  },
+  {
+   "id": "cart",
+   "grp": "mjt",
+   "name": "Cartilage and osteoarthritis 軟骨與退化性關節炎",
+   "par": "",
+   "sub": "",
+   "q": "((osteoarthritis[tiab] OR \"cartilage imaging\"[tiab] OR \"T2 mapping\"[tiab] OR \"articular cartilage\"[tiab] OR osteochondral[tiab]))",
+   "j": [
+    "Osteoarthritis Cartilage",
+    "Skeletal Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Original",
+     "o": "OAI · Radiology",
+     "t": "Associations of Popliteal Artery Wall Morphology at MRI and Knee Osteoarthritis in the Osteoarthritis Initiative",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42550019/",
+     "p": "膕動脈壁厚度與膝骨關節炎：MRI 上最大壁厚每增加 1 mm，疼痛分數與 KL 分級較高。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-03",
+     "k": "Guideline",
+     "o": "ESSR · ESR Essentials · Eur Radiol",
+     "t": "ESR essentials: MRI of the knee-practice recommendations by ESSR",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38536461/",
+     "p": "膝關節 MRI 實務建議：三個正交平面，至少包含 T2 加權液體敏感與 T1 加權影像。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-06",
+     "k": "Statement",
+     "o": "SSR · Skeletal Radiol",
+     "t": "Society of skeletal radiology position paper - recommendations for contrast use in musculoskeletal MRI: when is non-contrast imaging enough?",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/37300709/",
+     "p": "骨骼肌肉 MRI 顯影劑建議：骨與軟組織腫瘤建議使用；運動傷害、植入物與常規 MR 神經攝影不建議。"
+    }
+   ]
+  },
+  {
+   "id": "rheum",
+   "grp": "mjt",
+   "name": "Inflammatory and crystal arthritis 發炎性與結晶性關節炎",
+   "par": "",
+   "sub": "",
+   "q": "((spondyloarthritis[tiab] OR sacroiliitis[tiab] OR \"rheumatoid arthritis\"[tiab] OR gout[tiab] OR \"calcium pyrophosphate\"[tiab] OR synovitis[tiab] OR \"psoriatic arthritis\"[tiab] OR \"giant cell arteritis\"[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "Ann Rheum Dis",
+    "RMD Open"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "ESSR · Eur Radiol",
+     "t": "Standardized reporting of sacroiliac joints in spondyloarthritis on CT: modified Delphi consensus on lesion definitions from the ESSR-Arthritis Subcommittee",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42809116/",
+     "p": "薦髂關節 CT 標準報告：訂出侵蝕、假性增寬、硬化、回填、狹窄、骨芽與強直七種結構病灶定義。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Consensus",
+     "o": "G-CAN · Ann Rheum Dis",
+     "t": "Gout, Hyperuricemia and Crystal-Associated Disease Network (G-CAN) consensus statement regarding labels and definitions for disease elements in calcium pyrophosphate crystal deposition (CPPD)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42264993/",
+     "p": "CPPD 命名共識：不再使用「假性痛風」；軟骨鈣化一詞僅指 X 光所見。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Guideline",
+     "o": "法國建議 · Joint Bone Spine",
+     "t": "French recommendations for the use of imaging in giant cell arteritis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42107587/",
+     "p": "巨細胞動脈炎：疑似者應儘早影像，第一線為都卜勒超音波；FDG PET、MRI 與 CT 為替代。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-05",
+     "k": "Guideline",
+     "o": "EULAR · Ann Rheum Dis",
+     "t": "2023 EULAR recommendations on imaging in diagnosis and management of crystal-induced arthropathies in clinical practice",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38320811/",
+     "p": "結晶性關節炎影像建議，涵蓋痛風、CPPD 與鹼性磷酸鈣沉積。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-03",
+     "k": "Guideline",
+     "o": "ESSR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: Imaging of sacroiliitis-practice recommendations by ESSR",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38459347/",
+     "p": "薦髂關節炎影像：MRI 為首選，並加做沿關節線的序列以看清侵蝕；無法做 MRI 時可用 X 光或低劑量 CT。"
+    }
+   ]
+  },
+  {
+   "id": "bone",
+   "grp": "mtb",
+   "name": "Bone tumors 骨腫瘤",
+   "par": "",
+   "sub": "",
+   "q": "((\"bone tumor\"[tiab] OR \"bone tumors\"[tiab] OR osteosarcoma[tiab] OR \"Ewing sarcoma\"[tiab] OR chondrosarcoma[tiab] OR \"Bone-RADS\"[tiab] OR \"cartilaginous tumor\"[tiab] OR \"giant cell tumor of bone\"[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "Eur J Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Original",
+     "o": "J Am Coll Radiol",
+     "t": "Structured ACR Bone-RADS Versus Unstructured Assessment of Bone Tumors on Radiographs: A Multicenter, Multireader Study Across Experience Levels",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42575399/",
+     "p": "ACR Bone-RADS 對資淺醫師幫助最大，並提高判讀一致性；第 1–4 類惡性率為 9.4%、25.4%、46.7%、79.7%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "歐洲指引 · Lancet Oncol",
+     "t": "European guideline for imaging of primary paediatric and adult osteosarcoma and Ewing sarcoma: systematic review and joint statement by the FOSTER consortium, Euro Ewing Consortium, European Society of Paediatric Radiology, and the European Association of Nuclear Medicine",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42372754/",
+     "p": "骨肉瘤與 Ewing 肉瘤影像指引：共 32 項共識建議；目前證據無法確定偵測骨轉移的最佳工具與追蹤頻率。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Consensus",
+     "o": "Italian Sarcoma Group · Crit Rev Oncol Hematol",
+     "t": "Management of atypical cartilaginous tumors (ACT): an Italian Sarcoma Group (ISG) consensus document",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42103040/",
+     "p": "非典型軟骨腫瘤：影像侵襲或不明確時才切片；部分病人可主動監測，需治療時以刮除為主。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Review",
+     "o": "Cancer Imaging",
+     "t": "RADS classification systems for bone tumors: current status and where do we go from here?",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41888871/",
+     "p": "整理四套骨腫瘤 RADS：敏感度都高，但並存造成分歧，尚無統一系統。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-05",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Suspected Primary Bone Tumors: 2024 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40409893/",
+     "p": "疑似原發骨腫瘤 2024 更新：X 光為最合適的初始檢查；不確定或侵襲性者下一步多為 MRI 或 CT。"
+    }
+   ]
+  },
+  {
+   "id": "soft",
+   "grp": "mtb",
+   "name": "Soft tissue tumors 軟組織腫瘤",
+   "par": "",
+   "sub": "",
+   "q": "((\"soft tissue sarcoma\"[tiab] OR \"soft tissue tumor\"[tiab] OR \"soft tissue tumors\"[tiab] OR \"soft tissue mass\"[tiab] OR \"soft tissue masses\"[tiab] OR liposarcoma[tiab] OR \"Soft Tissue-RADS\"[tiab] OR \"vascular malformations\"[ti]))",
+   "j": [
+    "Skeletal Radiol",
+    "Eur J Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Original",
+     "o": "Eur Radiol",
+     "t": "Soft Tissue Reporting and Data System (Soft Tissue-RADS): preliminary validation among fellowship-trained musculoskeletal radiologists",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42834164/",
+     "p": "Soft Tissue-RADS 初步驗證：判讀一致性 κ 0.79，準確度 82%，高於質性判讀的 61%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Guideline",
+     "o": "ESTRO（ASTRO 認可） · Radiother Oncol",
+     "t": "ESTRO clinical practice guideline on radiotherapy for adult soft tissue sarcoma of the extremities and trunk wall - Endorsed by ASTRO",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41999923/",
+     "p": "成人四肢與軀幹軟組織肉瘤：局部病灶仍以術前常規分次放療、再手術為優先順序。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "RADS",
+     "o": "ACR（制定中） · AJR Am J Roentgenol",
+     "t": "Soft Tissue-RADS: An ACR Work-in-Progress Framework for Standardized Reporting of Soft-Tissue Lesions on MRI",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41296918/",
+     "p": "Soft Tissue-RADS：軟組織病灶 MRI 分 0–6 類，各附處置建議與流程圖，ACR 目前列為制定中。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-12",
+     "k": "Guideline",
+     "o": "ESSR · Eur Radiol",
+     "t": "Soft tissue tumor imaging in adults: European Society of Musculoskeletal Radiology-Guidelines 2024: imaging immediately after neoadjuvant therapy in soft tissue sarcoma, soft tissue tumor surveillance, and the role of interventional radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39694887/",
+     "p": "軟組織腫瘤影像指引：高惡性度肉瘤第 1–3 年每 3–4 個月追蹤，第 4–5 年每 6 個月，第 6–10 年每年；局部以 MRI 為主。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-07",
+     "k": "Guideline",
+     "o": "ESSR · Eur Radiol",
+     "t": "Soft tissue tumor imaging in adults: whole-body staging in sarcoma, non-malignant entities requiring special algorithms, pitfalls and special imaging aspects. Guidelines 2024 from the European Society of Musculoskeletal Radiology (ESSR)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39030374/",
+     "p": "軟組織肉瘤全身分期：所有高惡性度肉瘤都應做胸部 CT；骨轉移分期以全身 MRI 優先。"
+    }
+   ]
+  },
+  {
+   "id": "marrow",
+   "grp": "mtb",
+   "name": "Metastasis, myeloma and marrow 骨轉移與骨髓",
+   "par": "",
+   "sub": "",
+   "q": "((\"bone metastases\"[tiab] OR \"bone metastasis\"[tiab] OR \"multiple myeloma\"[tiab] OR \"bone marrow\"[ti] OR \"whole-body MRI\"[tiab] OR \"MY-RADS\"[tiab] OR plasmacytoma[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "J Nucl Med",
+    "Eur J Nucl Med Mol Imaging"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "IMWG · J Clin Oncol",
+     "t": "International Myeloma Working Group Recommendations for the Diagnosis and Management of Solitary Plasmacytomas",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42485589/",
+     "p": "孤立性漿細胞瘤建議更新：須用進階影像與敏感骨髓檢查排除多發性骨髓瘤；約 50% 於 5 年內進展。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Guideline",
+     "o": "ESSR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: bone marrow MRI in oncology-practice recommendations by the European Society of Musculoskeletal Radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41663831/",
+     "p": "腫瘤骨髓 MRI：疑似骨轉移或骨髓瘤時優先於 X 光、骨掃描與 CT；以 T2 Dixon 與擴散影像為核心序列。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-07",
+     "k": "Original",
+     "o": "iTIMM · Blood Cancer J",
+     "t": "Whole body MRI by MY-RADS for imaging response assessment in multiple myeloma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40675973/",
+     "p": "MY-RADS 全身 MRI：移植後仍有殘存病灶者，無惡化存活 24 個月對 42 個月，整體存活也較差。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-06",
+     "k": "Consensus",
+     "o": "Asian Myeloma Network · Lancet Reg Health West Pac",
+     "t": "Imaging in plasma cell disorders-consensus recommendations of the Asian myeloma network bone imaging workgroup",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40535453/",
+     "p": "亞洲骨髓瘤影像建議：不再建議傳統骨骼攝影，最低標準為全身低劑量 CT，並列出進階標準。"
+    }
+   ]
+  },
+  {
+   "id": "mskinf",
+   "grp": "mtb",
+   "name": "Musculoskeletal infection 骨與關節感染",
+   "par": "",
+   "sub": "",
+   "q": "((osteomyelitis[tiab] OR \"septic arthritis\"[tiab] OR \"periprosthetic joint infection\"[tiab] OR \"diabetic foot\"[tiab] OR \"necrotizing fasciitis\"[tiab] OR \"necrotizing soft tissue\"[tiab] OR \"Charcot foot\"[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "Clin Nucl Med"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "ICM 2025 · J Shoulder Elbow Surg",
+     "t": "Proceedings from the 2025 international consensus meeting on orthopedic infections: diagnosis of periprosthetic shoulder infection",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42988206/",
+     "p": "肩關節假體感染診斷：肱骨元件鬆動、ESR 與 CRP 可作為診斷條件；術中取 5 個組織檢體。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Consensus",
+     "o": "Autoimmun Rev",
+     "t": "Diagnosis, treatment and monitoring of chronic nonbacterial osteomyelitis (CNO) and chronic recurrent multifocal osteomyelitis (CRMO) - Evidence, practice and consensus-based recommendations from the German pediatric rheumatology society (GKJR)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42155695/",
+     "p": "慢性非細菌性骨髓炎：診斷應包含全身骨骼影像（通常為 MRI），並長期追蹤。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Statement",
+     "o": "Global Alliance · J Trauma Acute Care Surg",
+     "t": "Necrotizing soft-tissue infections survival guide in adult patients: A position statement by the Global Alliance for Infections in Surgery",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41417687/",
+     "p": "成人壞死性軟組織感染處置聲明：及早診斷與早期徹底清創是降低死亡率的關鍵。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Suspected Osteomyelitis of the Foot in Patients With Diabetes Mellitus: 2025 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41193054/",
+     "p": "糖尿病足疑似骨髓炎 2025 更新：先照 X 光；陰性、不確定，或陽性但需規劃治療時，下一步多為 MRI。"
+    }
+   ]
+  },
+  {
+   "id": "osteop",
+   "grp": "mtb",
+   "name": "Osteoporosis and bone density 骨質疏鬆與骨密度",
+   "par": "",
+   "sub": "",
+   "q": "((osteoporosis[tiab] OR \"bone mineral density\"[tiab] OR densitometry[tiab] OR DXA[tiab] OR \"opportunistic screening\"[tiab] OR \"atypical femoral\"[tiab] OR \"osteoporotic\"[ti]))",
+   "j": [
+    "Osteoporos Int",
+    "Arch Osteoporos",
+    "Skeletal Radiol",
+    "J Bone Miner Res"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Original",
+     "o": "NLST · Radiology",
+     "t": "Automated Opportunistic Bone Mineral Density Assessment at Low-Dose CT Lung Cancer Screening: Incident Vertebral Fractures and Mortality",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42937536/",
+     "p": "低劑量 CT 自動骨密度：2 年椎體骨折率在正常、低骨量與骨質疏鬆者為 0.9%、2.0% 與 5.9%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Consensus",
+     "o": "亞太共識 · Osteoporos Int",
+     "t": "Consensus statement on the application of artificial intelligence in osteoporosis screening and management: perspectives from the Asia-Pacific region",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42142131/",
+     "p": "AI 用於骨質疏鬆：定位為機會性篩檢的輔助工具，不能取代標準診斷。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-12",
+     "k": "Consensus",
+     "o": "International Working Group on DXA Best Practices · Mayo Clin Proc",
+     "t": "Making VFA Part of Standard Clinical DXA Assessment for Osteoporosis Care: Recommendations From the International Working Group on DXA Best Practices",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41338753/",
+     "p": "椎體骨折評估（VFA）應在所有需要 DXA 的病人進行；資源有限時優先用於 T 值低於 −1.0 且有其他風險者。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Consensus",
+     "o": "AFOS · Osteoporos Sarcopenia",
+     "t": "Asian Federation of Osteoporosis Societies 2025 consensus on atypical femoral fractures in patients with osteoporosis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41498101/",
+     "p": "非典型股骨骨折亞洲共識：高風險者應做全長股骨影像；不完全骨折可保守治療或預防性固定。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-01",
+     "k": "Guideline",
+     "o": "CAR · Can Assoc Radiol J",
+     "t": "CAR Practice Guideline on Bone Mineral Densitometry Reporting: 2024 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39797534/",
+     "p": "加拿大骨密度報告指引 2024 更新，認可 FRAX 與 CAROC，並說明男性與跨性別者的報告方式。"
+    }
+   ]
+  },
+  {
+   "id": "onec",
+   "grp": "mtb",
+   "name": "Osteonecrosis and stress injury 骨壞死與壓力性骨傷",
+   "par": "",
+   "sub": "",
+   "q": "((osteonecrosis[tiab] OR \"avascular necrosis\"[tiab] OR \"stress fracture\"[tiab] OR \"stress fractures\"[tiab] OR \"insufficiency fracture\"[tiab] OR \"insufficiency fractures\"[tiab] OR \"bone marrow edema\"[tiab] OR \"bone stress\"[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "J Bone Joint Surg Am"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Consensus",
+     "o": "Bone",
+     "t": "International Delphi consensus on unified terminology and diagnostic criteria for bone marrow edema syndrome, transient osteoporosis of the hip, and regional migratory osteoporosis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43228175/",
+     "p": "骨髓水腫症候群、髖部暫時性骨質疏鬆與區域遊走性骨質疏鬆視為同一診斷；須有自發疼痛、MRI 骨髓水腫，且無其他解釋。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Guideline",
+     "o": "ARCO · J Bone Joint Surg Am",
+     "t": "Nontraumatic Osteonecrosis of the Femoral Head: An International Evidence-Based Clinical Practice Guideline",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41961916/",
+     "p": "非創傷性股骨頭壞死國際指引：12 項建議，重點為正確分期與判斷疼痛是否來自骨壞死。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2024-11",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Stress (Fatigue-Insufficiency) Fracture Including Sacrum Excluding Other Vertebrae: 2024 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/39488356/",
+     "p": "壓力性骨折 2024 更新：X 光為基線檢查；MRI 可找出 X 光看不到的骨折，股骨頸需特別注意。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2022-11",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Osteonecrosis: 2022 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/36436966/",
+     "p": "骨壞死影像準則 2022 更新：早期診斷可排除其他病因，並爭取在關節塌陷前處置。"
+    }
+   ]
+  },
+  {
+   "id": "fx",
+   "grp": "mtr",
+   "name": "Fractures 骨折與癒合",
+   "par": "",
+   "sub": "",
+   "q": "((fracture[ti] OR fractures[ti] OR nonunion[tiab] OR dislocation[ti]) NOT (vertebral[ti] OR skull[ti]))",
+   "j": [
+    "Emerg Radiol",
+    "Skeletal Radiol",
+    "Injury"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-12",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Delayed Fracture Healing",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43142325/",
+     "p": "骨折延遲癒合：新主題；應結合時間、臨床與影像條件判斷，FDA 對不癒合的定義為傷後至少 9 個月。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Consensus",
+     "o": "SABI 等 · Radiology",
+     "t": "Optimizing Radiography Utilization: Multidisciplinary Expert Consensus Recommendations Endorsed by the Society of Academic Bone Radiologists, Society of Skeletal Radiology, American Society of Emergency Radiology, Orthopaedic Trauma Association, American Academy of Emergency Medicine, and American Rhinologic Society",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42153836/",
+     "p": "12 個低效益部位的 X 光使用共識（肋骨、薦尾骨、鼻骨、鼻竇、顱骨等），共 58 項聲明，六個學會認可。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-02",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Minor Blunt Trauma",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41746233/",
+     "p": "輕微鈍傷影像準則，適用於可行走、意識正常且無干擾性傷勢的病人。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-11",
+     "k": "Consensus",
+     "o": "J Orthop Surg Res",
+     "t": "Delphi method consensus on radiographic characteristics influencing management decisions for proximal humerus fracture",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41299555/",
+     "p": "近端肱骨骨折影響處置的影像特徵：脫位、頭部裂開、骨折部位、位移與骨質等 8 項達成共識。"
+    }
+   ]
+  },
+  {
+   "id": "arthro",
+   "grp": "mtr",
+   "name": "Arthroplasty and metal 人工關節與金屬植入物",
+   "par": "",
+   "sub": "",
+   "q": "((arthroplasty[tiab] OR \"metal artifact\"[tiab] OR \"metal artifacts\"[tiab] OR \"total hip\"[tiab] OR \"total knee\"[tiab] OR \"adverse local tissue reaction\"[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "J Arthroplasty"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Consensus",
+     "o": "多學會 · Arch Osteoporos",
+     "t": "Standardized framework for periprosthetic DXA in hip and knee arthroplasty: multisociety RAND/UCLA consensus recommendations",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43071296/",
+     "p": "髖、膝置換後假體周圍 DXA 標準化架構，統一擺位、感興趣區與最小顯著變化判讀。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-06",
+     "k": "Consensus",
+     "o": "Bone Joint J",
+     "t": "Diagnosis of aseptic loosening after hip arthroplasty : international Delphi consensus",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42219167/",
+     "p": "髖關節置換無菌性鬆動：先排除感染；X 光為主要檢查，不確定時比較系列影像或做 CT。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria Imaging After Shoulder Arthroplasty: Updated 2026",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41973893/",
+     "p": "肩關節置換後影像準則 2026 更新。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-11",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Imaging After Total Hip Arthroplasty",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38040462/",
+     "p": "全髖置換後影像：X 光為常規；鬆動或骨溶解可用無顯影 CT 或 MRI，金屬碎屑反應用無顯影 MRI。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2023-11",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Imaging After Total Knee Arthroplasty: 2023 Update",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/38040463/",
+     "p": "全膝置換後影像 2023 更新，分感染、鬆動、骨折、元件旋轉與軟組織問題。"
+    }
+   ]
+  },
+  {
+   "id": "usinj",
+   "grp": "mtr",
+   "name": "Joint injection and embolization 關節注射與膝栓塞",
+   "par": "",
+   "sub": "",
+   "q": "((\"genicular artery\"[tiab] OR \"intra-articular injection\"[tiab] OR \"intraarticular injection\"[tiab] OR \"corticosteroid injection\"[tiab] OR \"corticosteroid injections\"[tiab] OR \"ultrasound-guided injection\"[tiab] OR \"platelet-rich plasma\"[tiab] OR barbotage[tiab]))",
+   "j": [
+    "Skeletal Radiol",
+    "J Vasc Interv Radiol",
+    "Cardiovasc Intervent Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Guideline",
+     "o": "ASRA 等 · Reg Anesth Pain Med",
+     "t": "Use and safety of corticosteroid injections in joints and musculoskeletal soft tissue: guidelines from the American Society of Regional Anesthesia and Pain Medicine, the American Academy of Pain Medicine, the American Society of Interventional Pain Physicians, and the International Pain and Spine Intervention Society",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40015722/",
+     "p": "關節與軟組織類固醇注射指引：超音波導引可提高準確度並減少疼痛；膝關節 triamcinolone 40 mg 與 80 mg 效果相當。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Consensus",
+     "o": "Cardiovasc Intervent Radiol",
+     "t": "Genicular Artery Embolization for Chronic Knee Pain: Expert Consensus Recommendations on Indications, Technique and Clinical Care Using a Delphi Process",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42487072/",
+     "p": "膝動脈栓塞共識：用於保守治療 3 個月以上無效的膝痛；顯影 MRI 為選用，暫時性與永久性栓塞劑無優劣證據。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-05",
+     "k": "Statement",
+     "o": "SIR · J Vasc Interv Radiol",
+     "t": "Society of Interventional Radiology Position Statement on Genicular Artery Embolization for Symptomatic Knee Osteoarthritis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42118083/",
+     "p": "膝動脈栓塞立場聲明，整理作用機轉、臨床證據、技術與安全性。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "RCT",
+     "o": "Eur Radiol",
+     "t": "Long-term outcomes of genicular artery embolization for knee osteoarthritis: 12-month efficacy and secondary outcomes from a randomized sham-controlled clinical trial",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42009866/",
+     "p": "膝動脈栓塞對假手術：12 個月疼痛與滑膜炎皆無顯著差異，不支持用於膝骨關節炎。"
+    }
+   ]
+  },
+  {
+   "id": "mskio",
+   "grp": "mtr",
+   "name": "Bone ablation and cementoplasty 骨消融與骨固定",
+   "par": "",
+   "sub": "",
+   "q": "((cementoplasty[tiab] OR osteoplasty[tiab] OR \"bone ablation\"[tiab] OR \"osteoid osteoma\"[tiab] OR ((\"bone metastases\"[tiab] OR \"bone tumors\"[tiab]) AND (ablation[tiab] OR cryoablation[tiab] OR \"focused ultrasound\"[tiab]))))",
+   "j": [
+    "J Vasc Interv Radiol",
+    "Cardiovasc Intervent Radiol",
+    "Skeletal Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-10",
+     "k": "Consensus",
+     "o": "CSCO · Zhonghua Nei Ke Za Zhi",
+     "t": "Expert consensus on composite co-ablation for pain caused by bone metastases",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42855752/",
+     "p": "骨轉移疼痛的複合式冷熱消融專家共識。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-04",
+     "k": "Consensus",
+     "o": "中國專家共識 · Insights Imaging",
+     "t": "Chinese expert consensus on magnetic resonance-guided focused ultrasound surgery for painful bone metastases",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41945277/",
+     "p": "磁振導引聚焦超音波治療疼痛性骨轉移：可作為有效替代療法，訂出操作標準。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-03",
+     "k": "Guideline",
+     "o": "ESSR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: percutaneous bone consolidation-practice recommendations by the European Society of Musculoskeletal Radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40050453/",
+     "p": "經皮骨固定：椎體強化治療脆弱性骨折優於非手術；骨成形與骨固定可用於骨盆環與長骨骨折。"
+    }
+   ]
+  },
+  {
+   "id": "mskai",
+   "grp": "mtr",
+   "name": "AI and technique 骨骼肌肉 AI 與技術",
+   "par": "",
+   "sub": "",
+   "q": "(((\"artificial intelligence\"[tiab] OR \"deep learning\"[tiab] OR \"photon-counting\"[tiab] OR \"synthetic CT\"[tiab] OR \"accelerated MRI\"[tiab]) AND (musculoskeletal[tiab] OR bone[ti] OR fracture*[tiab] OR knee[tiab] OR joint[tiab])))",
+   "j": [
+    "Radiol Artif Intell",
+    "Skeletal Radiol",
+    "Invest Radiol"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-11",
+     "k": "Statement",
+     "o": "SSR · Skeletal Radiol",
+     "t": "SSR AI committee position statement: top 10 high-impact AI applications and value propositions for musculoskeletal radiologists",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43073385/",
+     "p": "骨骼肌肉 AI 十大需求：會員優先選擇工作流程與報告工具，勝過病灶偵測；第一名為自動調閱比較影像。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Original",
+     "o": "OccuNet · Radiology",
+     "t": "Improving Recognition Performance and Reader Efficiency for Femoral-Neck Fracture Detection on Pelvic or Hip Radiographs Using Artificial Intelligence",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42708850/",
+     "p": "股骨頸骨折 AI：在 X 光陰性或不確定的骨折敏感度 94.7%，放射科醫師 86.2%。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-08",
+     "k": "Original",
+     "o": "Radiology",
+     "t": "Multinational Validation of a Radiography-Based AI Tool for Appendicular Fracture Detection and Corresponding Reader Performance",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42610815/",
+     "p": "三家歐洲醫院驗證 AI 骨折偵測：中心間表現無差異，判讀者敏感度提高 11 個百分點，特異度不變。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-07",
+     "k": "Original",
+     "o": "Radiology",
+     "t": "Radiograph-based Deep Learning Algorithm for Assisting Bone Tumor Risk Assessment: A Multicenter Study",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42517768/",
+     "p": "骨腫瘤 X 光深度學習模型：外部測試優於放射科醫師與 Bone-RADS，判讀者平均 AUC 提高 0.07。"
+    }
+   ]
+  },
+  {
+   "id": "pedm",
+   "grp": "mtr",
+   "name": "Pediatric musculoskeletal 兒童骨骼肌肉",
+   "par": "",
+   "sub": "",
+   "q": "(((child*[tiab] OR pediatric[tiab] OR paediatric[tiab] OR juvenile[tiab] OR infant*[tiab]) AND (bone[ti] OR fracture*[ti] OR arthritis[ti] OR hip[ti] OR musculoskeletal[tiab] OR skeletal[ti] OR osteomyelitis[ti])))",
+   "j": [
+    "Pediatr Radiol",
+    "Skeletal Radiol",
+    "J Pediatr Orthop"
+   ],
+   "g": [
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Consensus",
+     "o": "J Pediatr Orthop",
+     "t": "International Delphi Consensus on the Diagnosis and Management of Septic Arthritis of the Hip in Prewalking Children",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/42750288/",
+     "p": "學步前兒童化膿性髖關節炎：診斷不確定或疑有骨髓炎時選擇性做 MRI；常規超音波的角色尚無共識。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-09",
+     "k": "Guideline",
+     "o": "ISPED · Ital J Pediatr",
+     "t": "Diagnosis and management of bone fragility fractures in children and adolescents: Good Clinical Practice Recommendations of the Italian Society of Pediatric Endocrinology and Diabetology (ISPED)",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/43150151/",
+     "p": "兒童與青少年脆弱性骨折診斷與處置建議。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Guideline",
+     "o": "ACR AC · J Am Coll Radiol",
+     "t": "ACR Appropriateness Criteria® Joint Pain: Idiopathic Arthritis-Child",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41817472/",
+     "p": "兒童特發性關節炎影像準則，涵蓋中軸與四肢關節的初始檢查及追蹤。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2026-03",
+     "k": "Meta-analysis",
+     "o": "Eur Radiol",
+     "t": "Convolutional neural networks in paediatric fracture detection: pooled evidence from a systematic review and meta-analysis",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/41863613/",
+     "p": "AI 偵測兒童四肢骨折：合併敏感度 0.92、特異度 0.90；仍需外部與前瞻驗證。"
+    },
+    {
+     "w": "2026-12-31",
+     "d": "2025-08",
+     "k": "Guideline",
+     "o": "ESSR/ESPR · ESR Essentials · Eur Radiol",
+     "t": "ESR Essentials: juvenile idiopathic arthritis; what every radiologist needs to know-practice recommendations by the European Society of Paediatric Radiology",
+     "u": "https://pubmed.ncbi.nlm.nih.gov/40828237/",
+     "p": "幼年特發性關節炎：超音波為初始檢查，與臨床不符時做 MRI；判讀前須熟悉兒童正常影像。"
+    }
+   ]
+  }
+ ]
+}
