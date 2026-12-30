@@ -3,6 +3,15 @@
 任何一條內容沒有來源，或來源代號不存在，就停止產生。用法：python3 handbook/build.py"""
 import hashlib, html, json, pathlib, re, sys
 D = pathlib.Path(__file__).resolve().parent
+
+def rad_merge(CH, key):
+    """併入「放射重點筆記補充」章（rad_<頁>.py，由 rad_sync.py 每週產生），放在最後一個放射章節之後。"""
+    p = D / f"rad_{key}.py"
+    if not p.exists(): return CH
+    ns2 = {}; exec(p.read_text("utf-8"), ns2); rc = ns2.get("RAD_CH")
+    if not rc or not rc["secs"]: return CH
+    idx = max([k for k, c in enumerate(CH) if "放射" in c["name"]], default=len(CH) - 1)
+    return CH[:idx + 1] + [rc] + CH[idx + 1:]
 AB = re.compile(r"(?:\be\.g|\bi\.e|\bet al|\bvs|\bed|\bNo|\bmax|\bFig)\.$")
 def sents(t):
     """切成句子（避開 e.g.、vs. 等縮寫）。"""
@@ -20,6 +29,10 @@ def pairs(i):
 R = json.loads((D / "refs.json").read_text("utf-8"))
 for k, v in json.loads((D / "web_refs.json").read_text("utf-8")).items():
     R[k] = dict(v, lv="網頁")
+for f in ("rad_refs.json", "rad_web_refs.json"):   # 放射重點筆記補充用到、本筆記原本沒有的來源
+    if (D / f).exists():
+        for k, v in json.loads((D / f).read_text("utf-8")).items():
+            R.setdefault(k, dict(v, lv="網頁") if k.startswith("W_") else v)
 UPDATED = "2026-12-31"
 PAGES = {
  "neuro": {"{{TITLE}}": "神經放射重點筆記", "{{ORG}}": "neuro", "{{PARTS}}": "腦部、脊椎與周邊神經、神經介入，多數章節先列影像判讀重點", "{{OTHERS}}": '<a href="hn.html">看頭頸放射重點筆記 →</a><a href="msk.html">看骨骼肌肉放射重點筆記 →</a>', "{{HINT}}": "ARIA、RANO", "{{TC}}": "#ffffff"},
@@ -30,7 +43,7 @@ USED = set()
 def make(key0, P):
     ns = {}
     exec((D / f"content_{key0}.py").read_text("utf-8"), ns)
-    CH = ns["CH"]
+    CH = rad_merge(ns["CH"], key0)
     order, errs, n_items = [], [], 0
     for c in CH:
         for title, items in c["secs"]:

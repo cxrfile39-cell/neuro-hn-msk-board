@@ -1,0 +1,33 @@
+name: Radiology notes sync
+# 每週一把「放射重點筆記」對應章節中、本站筆記尚未收錄的條目，同步成「放射重點筆記補充」章
+on:
+  schedule:
+    - cron: "47 4 * * 1"   # 每週一 12:47（台北），在放射重點筆記每週更新（10:17）之後
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: rad-sync
+  cancel-in-progress: false
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Sync and build
+        run: |
+          python3 handbook/rad_sync.py
+          python3 handbook/build.py
+          rm -rf handbook/__pycache__
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add handbook
+          if git diff --cached --quiet; then echo "沒有變動"; exit 0; fi
+          git commit -m "放射重點筆記補充：每週同步 $(TZ=Asia/Taipei date +%F)"
+          for i in 1 2 3; do
+            git pull --rebase -q origin main && git push origin HEAD:main && exit 0
+            sleep 15
+          done
+          exit 1

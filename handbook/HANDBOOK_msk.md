@@ -1,6 +1,6 @@
 # 骨骼肌肉放射重點筆記
 
-更新：2026-12-31　內容 254 條、來源 156 筆。此檔由 `build.py` 產生，請改 `content_msk.py`。
+更新：2026-12-31　內容 256 條、來源 157 筆。此檔由 `build.py` 產生，請改 `content_msk.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -25,6 +25,7 @@
 - [介入｜注射、栓塞與消融 Injection, embolization and ablation](#mt-inj)
 - [技術｜骨骼肌肉 AI Musculoskeletal AI](#mt-ai)
 - [兒童骨骼肌肉 Pediatric musculoskeletal](#mt-ped)
+- [放射重點筆記補充 From Radiology notes](#radsync)
 - [參考文獻](#refs)
 
 <a id="m-new"></a>
@@ -871,6 +872,17 @@ ACR 2023 [[127]](#r127)
 - Long bone: endosteal scalloping (budding appearance). [[155]](#r155)
 - After diagnosis: chest radiograph and complete skeletal survey. [[155]](#r155)
 
+<a id="radsync"></a>
+
+## 放射重點筆記補充 From Radiology notes
+
+*以下是「放射重點筆記」對應章節中、本筆記尚未收錄的條目，每週一自動同步；條目與來源原樣取自放射重點筆記。本筆記之後寫入相同內容時，會自動從這裡移除。*
+
+### Spinal trauma
+
+- TLICS and AOSpine both treat posterior ligamentous complex integrity as critical. [[157]](#r157)
+- CT shows the posterior ligamentous complex only indirectly and misses up to 30% of injuries; MRI is the reference standard. [[157]](#r157)
+
 <a id="refs"></a>
 
 ## 參考文獻
@@ -1031,3 +1043,4 @@ ACR 2023 [[127]](#r127)
 154. <a id="r154"></a>[Musculoskeletal Manifestations of Sickle Cell Disease: What the Radiologist Should Know](<https://pubmed.ncbi.nlm.nih.gov/43174410/>). Aboultaif et al. Diagnostics (Basel) 2026;16: [doi:10.3390/diagnostics16234015](https://doi.org/10.3390/diagnostics16234015)（核對依據：全文）
 155. <a id="r155"></a>[Skeletal involvement in Langerhans cell histiocytosis](<https://pubmed.ncbi.nlm.nih.gov/23907805/>). Khung et al. Insights Imaging 2013;4:569-79 [doi:10.1007/s13244-013-0271-7](https://doi.org/10.1007/s13244-013-0271-7)（核對依據：全文）
 156. <a id="r156"></a>[Eosinophilic granuloma/Langerhans cell histiocytosis: Pediatric neurosurgery update](<https://pubmed.ncbi.nlm.nih.gov/26539317/>). Lam et al. Surg Neurol Int 2015;6:S435-9 [doi:10.4103/2152-7806.166761](https://doi.org/10.4103/2152-7806.166761)（核對依據：全文）
+157. <a id="r157"></a>[Towards a standardized reporting of the impact of magnetic resonance imaging on the decision-making of thoracolumbar fractures without neurological deficit: Conceptual framework and proposed methodology](<https://pubmed.ncbi.nlm.nih.gov/38590587/>). Aly et al. Brain Spine 2024;4:102787 [doi:10.1016/j.bas.2024.102787](https://doi.org/10.1016/j.bas.2024.102787)（核對依據：全文）

@@ -1,0 +1,26 @@
+{
+ "neuro": {
+  "files": [
+   "content_neuro.py"
+  ],
+  "chapters": [
+   "nr"
+  ]
+ },
+ "hn": {
+  "files": [
+   "content_hn.py"
+  ],
+  "chapters": [
+   "hn"
+  ]
+ },
+ "msk": {
+  "files": [
+   "content_msk.py"
+  ],
+  "chapters": [
+   "ms"
+  ]
+ }
+}

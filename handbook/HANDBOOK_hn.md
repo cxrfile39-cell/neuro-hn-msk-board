@@ -1,6 +1,6 @@
 # 頭頸放射重點筆記
 
-更新：2026-12-31　內容 161 條、來源 90 筆。此檔由 `build.py` 產生，請改 `content_hn.py`。
+更新：2026-12-31　內容 162 條、來源 91 筆。此檔由 `build.py` 產生，請改 `content_hn.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -21,6 +21,7 @@
 - [甲狀腺｜結節 Thyroid nodule](#hh-nod)
 - [甲狀腺｜甲狀腺癌與消融 Thyroid cancer and ablation](#hh-ca)
 - [副甲狀腺 Parathyroid](#hh-pth)
+- [放射重點筆記補充 From Radiology notes](#radsync)
 - [參考文獻](#refs)
 
 <a id="h-new"></a>
@@ -642,6 +643,16 @@ Disease progression and complication rates were similar [[82]](#r82)
 - ACR: ultrasound, CT neck without and with contrast, and nuclear scans are used to localize glands before surgery. [[89]](#r89)
 - Parathyroid: sestamibi plus neck US detects 81–95%; sensitivity is better for adenoma than hyperplasia. [[90]](#r90) Fluorocholine PET/CT is a second-line option; about 16% of glands are ectopic. [[90]](#r90)
 
+<a id="radsync"></a>
+
+## 放射重點筆記補充 From Radiology notes
+
+*以下是「放射重點筆記」對應章節中、本筆記尚未收錄的條目，每週一自動同步；條目與來源原樣取自放射重點筆記。本筆記之後寫入相同內容時，會自動從這裡移除。*
+
+### Temporal bone and surveillance
+
+- NI-RADS: templates for surveillance after head and neck cancer treatment, with categories linked to management. [[91]](#r91) MRI v2025 complements the 2018 CT and PET/CT version. [[4]](#r4)
+
 <a id="refs"></a>
 
 ## 參考文獻
@@ -736,3 +747,4 @@ Disease progression and complication rates were similar [[82]](#r82)
 88. <a id="r88"></a>[Parathyroid Imaging: Past, Present, and Future](<https://pubmed.ncbi.nlm.nih.gov/35283807/>). Morris et al. Front Endocrinol (Lausanne) 2021;12:760419 [doi:10.3389/fendo.2021.760419](https://doi.org/10.3389/fendo.2021.760419)（核對依據：全文）
 89. <a id="r89"></a>[ACR Appropriateness Criteria® Parathyroid Adenoma](<https://pubmed.ncbi.nlm.nih.gov/34794597/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2021;18:S406-S422 [doi:10.1016/j.jacr.2021.08.013](https://doi.org/10.1016/j.jacr.2021.08.013)（核對依據：摘要）
 90. <a id="r90"></a>[The EANM practice guidelines for parathyroid imaging](<https://pubmed.ncbi.nlm.nih.gov/33839893/>). Petranović Ovčariček et al. Eur J Nucl Med Mol Imaging 2021;48:2801-2822 [doi:10.1007/s00259-021-05334-y](https://doi.org/10.1007/s00259-021-05334-y)（核對依據：全文）
+91. <a id="r91"></a>[ACR Neck Imaging Reporting and Data Systems (NI-RADS): A White Paper of the ACR NI-RADS Committee](<https://pubmed.ncbi.nlm.nih.gov/29983244/>). Aiken et al. J Am Coll Radiol 2018;15:1097-1108 [doi:10.1016/j.jacr.2018.05.006](https://doi.org/10.1016/j.jacr.2018.05.006)（核對依據：摘要）
