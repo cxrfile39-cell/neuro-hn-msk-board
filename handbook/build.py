@@ -22,9 +22,9 @@ for k, v in json.loads((D / "web_refs.json").read_text("utf-8")).items():
     R[k] = dict(v, lv="網頁")
 UPDATED = "2026-12-31"
 PAGES = {
- "neuro": {"{{TITLE}}": "神經放射重點筆記", "{{ORG}}": "neuro", "{{PARTS}}": "腦部、脊椎與周邊神經、神經介入，每章先列影像判讀重點", "{{OTHERS}}": '<a href="hn.html">看頭頸放射重點筆記 →</a><a href="msk.html">看骨骼肌肉放射重點筆記 →</a>', "{{HINT}}": "ARIA、RANO", "{{TC}}": "#ffffff"},
- "hn": {"{{TITLE}}": "頭頸放射重點筆記", "{{ORG}}": "hn", "{{PARTS}}": "頭頸腫瘤、顳骨鼻竇眼眶、甲狀腺與副甲狀腺，每章先列影像判讀重點", "{{OTHERS}}": '<a href="neuro.html">看神經放射重點筆記 →</a><a href="msk.html">看骨骼肌肉放射重點筆記 →</a>', "{{HINT}}": "NI-RADS", "{{TC}}": "#ffffff"},
- "msk": {"{{TITLE}}": "骨骼肌肉放射重點筆記", "{{ORG}}": "msk", "{{PARTS}}": "關節與肌肉、腫瘤感染代謝、外傷術後介入，每章先列影像判讀重點", "{{OTHERS}}": '<a href="neuro.html">看神經放射重點筆記 →</a><a href="hn.html">看頭頸放射重點筆記 →</a>', "{{HINT}}": "meniscus", "{{TC}}": "#ffffff"},
+ "neuro": {"{{TITLE}}": "神經放射重點筆記", "{{ORG}}": "neuro", "{{PARTS}}": "腦部、脊椎與周邊神經、神經介入，多數章節先列影像判讀重點", "{{OTHERS}}": '<a href="hn.html">看頭頸放射重點筆記 →</a><a href="msk.html">看骨骼肌肉放射重點筆記 →</a>', "{{HINT}}": "ARIA、RANO", "{{TC}}": "#ffffff"},
+ "hn": {"{{TITLE}}": "頭頸放射重點筆記", "{{ORG}}": "hn", "{{PARTS}}": "頭頸腫瘤、顳骨鼻竇眼眶、甲狀腺與副甲狀腺，多數章節先列影像判讀重點", "{{OTHERS}}": '<a href="neuro.html">看神經放射重點筆記 →</a><a href="msk.html">看骨骼肌肉放射重點筆記 →</a>', "{{HINT}}": "NI-RADS", "{{TC}}": "#ffffff"},
+ "msk": {"{{TITLE}}": "骨骼肌肉放射重點筆記", "{{ORG}}": "msk", "{{PARTS}}": "關節與肌肉、腫瘤感染代謝、外傷術後介入，多數章節先列影像判讀重點", "{{OTHERS}}": '<a href="neuro.html">看神經放射重點筆記 →</a><a href="hn.html">看頭頸放射重點筆記 →</a>', "{{HINT}}": "meniscus", "{{TC}}": "#ffffff"},
 }
 USED = set()
 def make(key0, P):
