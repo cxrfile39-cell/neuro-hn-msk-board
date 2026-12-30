@@ -19,6 +19,15 @@ chap("m-new", "先看這裡 What changed in 2025–2026", "Changes most likely t
 ])
 
 chap("mj-shl", "關節｜肩 Shoulder", "", [
+ ("Adhesive capsulitis on imaging", [
+  T(["Sign", "Threshold", "Sensitivity / specificity"], [
+   ["Coracohumeral ligament", ">4 mm", "59% / 95%"],
+   ["Rotator interval capsule", "7 mm", "64% / 86%"],
+   ["Axillary pouch capsule", ">4 mm", "65% / 90%"],
+   ["Lost fat under the coracohumeral ligament", "Complete", "32% / 100%"],
+   ["Bright inferior glenohumeral ligament on fat-saturated T2", "Present", "85–88% / 88%"]],
+   "27107871", ""),
+ ]),
  ("Rotator cuff", [
   ("Goutallier: 5 CT stages of cuff fatty degeneration; infraspinatus degeneration strongly worsens supraspinatus repair results.", "8020238"),
   ("Infraspinatus degeneration does not recover even after effective repair, so operate before it develops.", "8020238"),
@@ -38,6 +47,19 @@ chap("mj-shl", "關節｜肩 Shoulder", "", [
 ])
 
 chap("mj-elw", "關節｜肘、腕與手 Elbow, wrist and hand", "", [
+ ("Wrist ligaments and occult carpal fracture", [
+  ("Scapholunate gap >4 mm, scapholunate angle >60° or capitolunate angle >30° on radiographs suggests instability.", "39281114"),
+  ("Consensus: start with dorsopalmar and lateral radiographs, then stress views or dynamic fluoroscopy. CT or MR arthrography is most accurate for ligament and cartilage; ultrasound is not part of the standard work-up.", "34100996"),
+  ("Fractures of the lunate, triquetrum, trapezoid, capitate and hamate are often invisible on radiographs. Use CT when suspicion remains.", "35071978"),
+  ("Missing hook “ring” of the hamate on the frontal view suggests a hook fracture. No marrow edema on fat-saturated MRI excludes a recent fracture.", "35071978"),
+  ("With a distal radius fracture, look for scapholunate, lunotriquetral and TFCC injury.", "35071978"),
+ ]),
+ ("Elbow MRI", [
+  ("FABS position (flexed, abducted, supinated) shows the distal biceps insertion. Its long and short heads can insert separately, so assess both.", "32999696"),
+  ("Ulnar collateral ligament: contrast tracking under the ligament along the sublime tubercle is the “T sign” of a partial tear.", "32999696"),
+  ("The capitellar pseudodefect is normal. Osteochondritis dissecans is anterolateral, at 11–15 years; fluid behind the fragment means instability.", "32999696"),
+  ("Bright ulnar nerve signal alone occurs in 60% of people without symptoms; rely on nerve size as well.", "32999696"),
+ ]),
  ("Scaphoid", [
   ("Scaphoid: radiographs detect no more than 70%. If they are negative and suspicion remains, do MRI (or CT) within 3–5 days.", "32175096"),
   ("Scaphoid: CT with coronal and sagittal reconstructions is best for classification, displacement and union.", "32175096"),
@@ -77,6 +99,17 @@ chap("mj-hip", "關節｜髖與鼠蹊 Hip and groin", "", [
 ])
 
 chap("mj-knee", "關節｜膝 Knee", "", [
+ ("Cysts and fat pad around the knee", [
+  T(["Location", "Usual lesion"], [
+   ["Between medial gastrocnemius and semimembranosus", "Baker cyst; edema along fascial planes if ruptured"],
+   ["Joint line, touching a meniscus", "Parameniscal cyst; look for the tear"],
+   ["Along the dorsal PCL", "PCL ganglion, multilocular"],
+   ["Proximal tibiofibular joint", "Ganglion; check the peroneal nerve and anterior compartment muscles"]],
+   "23479129", ""),
+  ("A “cyst” in an unusual place needs contrast: synovial sarcoma and myxoid tumors can be uniformly T2 bright but enhance inside.", "23479129"),
+  ("Hoffa fat pad edema at the superolateral corner suggests impingement. Edema can also be asymptomatic, so correlate it before calling it the cause of pain.", "27000624"),
+  ("A nodule or synovium that is dark on all sequences in the fat pad suggests tenosynovial giant cell tumor (PVNS).", "27000624"),
+ ]),
  ("Meniscus", [
   ("Meniscal tear: signal reaching the articular surface on two consecutive sagittal images; on one only, report “possible tear”.", "26883139"),
   ("Bucket-handle and radial tears need coronal and axial images too; do not miss the posterior root.", "26883139"),
@@ -105,6 +138,22 @@ chap("mj-knee", "關節｜膝 Knee", "", [
 ])
 
 chap("mj-ank", "關節｜踝與足 Ankle and foot", "", [
+ ("Ankle ligaments and marrow edema", [
+  T(["Structure", "Normal", "Injury"], [
+   ["Anterior talofibular ligament", "2–3 mm", "Weakest; first to tear in inversion"],
+   ["Calcaneofibular ligament", "2 mm", "Next in inversion injury; check the peroneal tendons"],
+   ["Posterior tibiotalar (deep deltoid)", "6–11 mm, striated", "Eversion; loss of striation"],
+   ["Tibiofibular recess fluid", "5–7 mm", "Above 12 mm: syndesmotic injury"]],
+   "30662202", ""),
+  ("Acute tear: blurred, wavy or interrupted fibers with edema. Chronic tear: thin or thick irregular ligament without edema.", "30662202"),
+  ("Use the marrow edema pattern as a footprint of the mechanism. No dark T1 line means no complete fracture.", "32804284"),
+  ("In marrow edema without trauma, consider stress injury, osteonecrosis (double line sign), enthesitis, coalition, impingement, infection and tumor.", "32804284"),
+  ("Normal look-alikes: red marrow in children, vascular remnant in the calcaneus at the sinus tarsi, and artifact in the lateral malleolus.", "32804284"),
+ ]),
+ ("Soft-tissue mass of the foot", [
+  ("Move from ultrasound to MRI if the mass is >5 cm, deep to or crossing the fascia, recurrent or not fully explained.", "31161474"),
+  ("Plantar fibroma: nodule on the plantar fascia with a “fascial tail”; T2 darkens as it matures.", "31161474"),
+ ]),
  ("Osteochondral lesion of the talus (2025 consensus)", [
   ("Start with weight-bearing radiographs; MRI and CT are complementary. Measure in three planes and locate the lesion on a 9-zone grid.", "42711866"),
   ("After failed conservative treatment, bone marrow stimulation suits full-thickness lesions below 10 mm in diameter and 100 mm² in area.", "42953907"),
@@ -125,6 +174,21 @@ chap("mj-ank", "關節｜踝與足 Ankle and foot", "", [
 ])
 
 chap("mj-musc", "關節｜肌肉 Muscle", "", [
+ ("Muscle edema: narrow the cause", [
+  T(["Pattern", "Think of"], [
+   ["Focal, enlarged muscle, then a rim-enhancing collection", "Pyomyositis; several muscle groups in up to 40%"],
+   ["Deep and intermuscular fascia >3 mm, fluid and gas along it", "Necrotizing fasciitis"],
+   ["Several thigh or calf muscles in a diabetic patient, often bilateral", "Diabetic myonecrosis"],
+   ["Diffuse, uniform or with “stipple sign” enhancement", "Rhabdomyolysis; stippling marks necrosis"],
+   ["Patchy or streaky", "Viral myositis"]],
+   "33169179", ""),
+  ("Absent enhancement within the thick fascia was seen in 86% of necrotizing and 26% of non-necrotizing fasciitis. Imaging must not delay surgery.", "31001705"),
+ ]),
+ ("Reporting a sports muscle injury", [
+  ("Give the muscle, proximal–middle–distal site, relation to the myoconnective junction, and tendon or aponeurosis involvement with any retraction. Tendon involvement is the worst prognostic sign.", "33026534"),
+  ("Scan with sections under 4 mm and a small field of view, with a skin marker at the pain site.", "33026534"),
+  ("Morel-Lavallée lesion: fusiform fluid collection between the subcutaneous fat and the deep fascia.", "31001705"),
+ ]),
  ("Grading muscle injury", [
   ("Muscle injury on MRI: grade 1 is edema without fiber disruption. In adults of intermediate age the myotendinous junction is the usual site; in grade 3 report the retraction.", "30771029"),
   ("Muscle-RADS 1.0 (2026 expert proposal): categories 0–6 follow the highest injured structure, in the order muscle, deep fascia, higher-order connective tissue, tendon; suffix a, b or c = <10%, 10–49% or ≥50% of its cross-section. Categories do not equal clinical severity; reader agreement and links to outcome are untested.", "43198429"),
@@ -168,6 +232,14 @@ chap("mj-rheum", "關節炎 Arthritis", "", [
 ])
 
 chap("mb-bone", "腫瘤｜骨腫瘤 Bone tumors", "", [
+ ("What MRI adds, and staging", [
+  ("Always review radiographs first. Use T1 for marrow extent, and fat-suppressed T2 or STIR for soft tissue; contrast separates cystic from solid T2-bright lesions.", "25005774"),
+  ("Image the whole bone: skip metastases occur in under 5% of osteosarcomas but raise the stage. Size is split at 8 cm.", "25005774"),
+  ("Report the distance to a landmark, and joint, muscle, vessel and nerve involvement.", "25005774"),
+  ("Osteochondroma cap is usually up to 1 cm in adults; it can reach 3 cm during growth.", "25005774"),
+  ("Response: necrotic tumor gains high ADC. After surgery, low T2 signal generally argues against recurrence.", "25005774"),
+  ("Fibrous dysplasia: ground glass, thick sclerotic “rind”, shepherd’s crook femur. MRI is variable and often enhances, so rely on CT or radiographs; growth or a soft-tissue mass suggests transformation.", "30484079"),
+ ]),
  ("Bone tumors on radiographs", [
   ("Radiography is still the key first test. Assess age, location, margin and zone of transition, periosteal reaction, mineralization, size and number, soft-tissue component.", "31316240 | 18223119"),
   T(["Lodwick–Madewell", "Margin", "Meaning and examples"], [
@@ -215,6 +287,29 @@ chap("mb-bone", "腫瘤｜骨腫瘤 Bone tumors", "", [
 ])
 
 chap("mb-soft", "腫瘤｜軟組織腫瘤 Soft-tissue tumors", "", [
+ ("Signs that suggest malignancy", [
+  ("More likely malignant: >5 cm, deep, heterogeneous, necrotic or hemorrhagic, irregular margin, surrounding edema, invasion, early uneven enhancement.", "31161474"),
+  ("Fatty mass: septa >2 mm, enhancing nodules or less than 75% fat raises concern for liposarcoma.", "31161474"),
+  T(["Sign", "Suggests"], [
+   ["T2 target sign", "Nerve sheath tumor, mostly neurofibroma"],
+   ["Target sign on high-b DWI and ADC", "Benign nerve sheath tumor"],
+   ["Uniformly dark, attached to a tendon", "Tenosynovial giant cell tumor"],
+   ["Fascial tail with dark T2 bands", "Fibromatosis"],
+   ["Cyst-like mass in an unusual place", "Give contrast: synovial or myxoid sarcoma"]],
+   "31161474", ""),
+ ]),
+ ("Soft-tissue calcification on radiographs", [
+  T(["Pattern", "Think of"], [
+   ["Cloudy, amorphous, no trabeculae", "Hydroxyapatite (calcific tendinopathy)"],
+   ["Ring and arc", "Cartilage: synovial chondromatosis"],
+   ["Round with a lucent center", "Phlebolith: venous malformation"],
+   ["Peripheral, zonal, maturing", "Myositis ossificans"],
+   ["Central in a mass", "Extraskeletal osteosarcoma or chondrosarcoma"],
+   ["Sheet-like along muscle", "Dermatomyositis"],
+   ["Cigar-shaped", "Cysticercosis"]],
+   "29882050", ""),
+  ("Get a radiograph with every MRI: calcific tendinitis in resorption can imitate infection or tumor, including erosion of bone.", "29882050"),
+ ]),
  ("Soft Tissue-RADS", [
   ("The ACR lists it as a work in progress. It has seven MRI categories (0–6), with flowcharts for fatty, cyst-like and indeterminate solid masses.", "41296918 | 41296918 41862709"),
   ("In a validation by fellowship-trained readers, agreement was good (κ = 0.79) and accuracy was 82%, against 61% for free-text diagnosis.", "42834164"),
@@ -262,6 +357,13 @@ chap("mb-marrow", "腫瘤｜骨轉移、骨髓瘤與骨髓 Metastasis, myeloma a
 ])
 
 chap("mb-inf", "感染｜骨、關節與軟組織 Infection", "", [
+ ("Charcot foot on MRI", [
+  ("Early Charcot: normal radiograph with marrow and soft-tissue edema. Use a large field of view covering the whole foot; contrast only if infection is suspected.", "31385060"),
+  ("Charcot affects joints, mostly the midfoot. Osteomyelitis usually spreads from a skin ulcer or sinus tract, often at the cuboid, with replaced T1 fat.", "31385060"),
+  ("“Ghost sign”: bone outlines vanish on T1 and return after contrast, suggesting osteomyelitis in a Charcot foot; its accuracy has not been tested.", "31385060"),
+  ("If MRI shows no sign of osteomyelitis, it is very unlikely (negative predictive value 98%).", "31385060"),
+  ("On weight-bearing radiographs, follow the Meary angle, cuboid height and calcaneal pitch.", "31385060"),
+ ]),
  ("Osteomyelitis", [
   ("Osteomyelitis: up to 80% of radiographs are normal in the first two weeks.", "W_om"),
   ("Earliest MRI change is marrow edema, visible 1–2 days after onset; a normal MRI practically excludes osteomyelitis.", "W_om"),
@@ -326,6 +428,18 @@ chap("mb-met", "代謝｜骨密度與代謝性骨病 Bone density and metabolic 
 ])
 
 chap("mb-onec", "骨壞死與壓力性骨傷 Osteonecrosis and stress injury", "", [
+ ("Stress fracture: test and look-alikes", [
+  ("Early radiographs are under 50% sensitive. Go to MRI; use bone scintigraphy only if MRI is not possible.", "25448537"),
+  T(["Site", "Key point"], [
+   ["Medial femoral neck", "Typical site; perpendicular to the stress lines"],
+   ["Anterior tibial cortex", "Tension side: slow to heal, may complete"],
+   ["Posteromedial tibia", "Compression side: usually heals with rest"],
+   ["Sacrum", "Vertical alar lines, sometimes an H shape"],
+   ["Pubic rami", "Can be lytic and mimic tumor"],
+   ["Subtrochanteric lateral femur", "Atypical fracture: image the other side; bilateral in 28%"]],
+   "25448537", ""),
+  ("Fracture or metastasis: insufficiency fracture is usually not restricted on DWI; metastasis often is.", "25448537"),
+ ]),
  ("Osteonecrosis and stress injury", [
   T(["ARCO 2019", "Definition"], [
    ["I", "Normal radiograph; low-signal band on T1 MRI"],
@@ -386,6 +500,27 @@ chap("mt-fx", "外傷｜骨折 Fractures", "", [
 ])
 
 chap("mt-arth", "術後｜人工關節 Arthroplasty", "", [
+ ("Reading a hip prosthesis", [
+  T(["Finding on radiograph", "Meaning"], [
+   ["Lucency <2 mm with a thin sclerotic line", "Usually stable fibrous fixation"],
+   ["Lucency >2 mm or widening over time", "Loosening, osteolysis or infection"],
+   ["Head off-center in the cup", "Polyethylene wear"],
+   ["Cup inclination or version off", "Dislocation risk"],
+   ["Leg length difference", "Up to 1 cm is well tolerated"]],
+   "26487647", "Describe the stem by Gruen zones; always compare with earlier films"),
+  ("Periprosthetic femoral fracture (Vancouver): A trochanteric; B around the stem (B1 stable, B2 loose, B3 loose with bone loss); C well below it.", "26487647"),
+  T(["MRI finding", "Suggests"], [
+   ["T2-dark lobular mass with a dark rim", "Metallosis"],
+   ["Bright effusion, dark thick synovium, bone resorption", "Particle disease"],
+   ["Lamellated bright synovitis", "Infection: specificity 97.5%, sensitivity 26%"],
+   ["Sinus tract, bone edema, enlarged nodes", "Infection"]],
+   "38900339", ""),
+ ]),
+ ("Shoulder prosthesis", [
+  ("Reverse prosthesis: check for anterosuperior dislocation, notching of the lower scapular border, and acromion or scapular spine fracture.", "31591664"),
+  ("Anatomic total prosthesis: glenoid loosening is the commonest problem. Lucent lines under 1.5 mm or incomplete lines are common and often silent.", "31591664"),
+  ("Less than 5 mm between humeral head and acromion suggests a supraspinatus tear.", "31591664"),
+ ]),
  ("Joint replacement", [
   ("Loosening: lucency >2 mm around the implant or progressive lucency. Compare serial radiographs; stable lucency can be normal.", "34777990"),
   ("Infection: radiographs change late. Fluid collection, synovitis and sinus tract are more sensitive and specific CT signs than bone changes; lamellated hyperintense synovitis is specific on MRI.", "34777990"),

@@ -20,6 +20,20 @@ chap("n-new", "先看這裡 What changed in 2025–2026", "Changes most likely t
 ])
 
 chap("nb-stroke", "腦｜急性中風 Acute ischemic stroke", "Imaging selection and reading; procedures are in the thrombectomy chapter", [
+ ("Read the MRI: infarct or mimic", [
+  ("Territorial infarct: high DWI with low ADC, downstream of a clot that is dark on T2*-GRE, with an occluded artery on TOF-MRA.", "29934921"),
+  ("In the first hours, look for haematoma first, then confirm the infarct, then exclude a mimic. Parenchymal enhancement that early should suggest a mimic.", "29934921"),
+  T(["Mimic", "Clue on MRI"], [
+   ["Hyperacute hemorrhage", "High DWI like an infarct, but a dark rim on T2*-GRE or SWI"],
+   ["Venous thrombosis", "Dark, enlarged vein on T2*-GRE; lesion outside an arterial territory; ADC varies; empty delta sign after contrast"],
+   ["Hypoglycemia", "Bilateral symmetric white and gray matter change without arterial occlusion; thalamus usually spared; MRI may be normal"],
+   ["PRES", "Symmetric posterior cortical and subcortical FLAIR change"],
+   ["Herpes encephalitis", "Restricted diffusion with the basal ganglia typically spared, unlike MCA infarct"],
+   ["Tumor", "Round or ovoid enhancing lesion with vasogenic edema"],
+   ["Susac syndrome", "3–7 mm lesions, central callosal lesions and a “string of pearls” in the internal capsule"],
+   ["Migraine aura", "Normal DWI; hypoperfusion on PWI in up to 70%"]],
+   "29934921", ""),
+ ]),
  ("ASPECTS, trials and AHA/ASA 2026 criteria", [
   ("ASPECTS: 10 points for 10 MCA regions — caudate, lentiform nucleus, internal capsule, insula and cortical M1–M6.", "28127292"),
   ("Score at two levels, ganglionic and supraganglionic, reviewing all sections.", "28127292"),
@@ -41,6 +55,10 @@ chap("nb-stroke", "腦｜急性中風 Acute ischemic stroke", "Imaging selection
   ("Acute stroke imaging at small or satellite hospitals (BAC 2026): rapid CT plus CTA is essential; most experts regard perfusion imaging as optional, but recommended where available.", "43161039"),
   ("Head CT is used for rapid assessment of acute hemorrhage, bone and calcification. Secondary indications include cases in which MRI is unavailable or contraindicated (ACR–ASNR–SPR 2026).", "41748436"),
  ]),
+ ("Reading large infarcts", [
+  ("Net water uptake, the relative hypoattenuation of the infarct on admission CT, modified the effect of EVT in the TENSION trial (ASPECTS 3–5). Higher uptake independently predicted worse disability.", "41186468"),
+  ("In large-core stroke treated within 6 h, EVT was associated with better outcome when mismatch was present (48.9% vs 28.4%) but not when it was absent (23.8% vs 27.3%). Interaction tests were not significant, so this is hypothesis-generating.", "41439308"),
+ ]),
  ("Late-window thrombolysis: trials", [
   T(["Trial", "Population", "Result (tenecteplase vs control)"], [
    ["OPTION", "Non-large-vessel occlusion, 4.5–24 h, salvageable tissue", "mRS 0–1 43.6% vs 34.2%; symptomatic ICH 2.8% vs 0%"],
@@ -49,13 +67,30 @@ chap("nb-stroke", "腦｜急性中風 Acute ischemic stroke", "Imaging selection
    ["ATTENTION LATE", "Basilar occlusion, 4.5–24 h, before EVT", "mRS 0–2 30% vs 30%; no benefit"]],
    "41642827 41655588 42099212 42776543", "About half of the TRACE-5 patients also had thrombectomy; the last two trials tested tenecteplase in patients going straight to EVT"),
  ]),
- ("Reading large infarcts", [
-  ("Net water uptake, the relative hypoattenuation of the infarct on admission CT, modified the effect of EVT in the TENSION trial (ASPECTS 3–5). Higher uptake independently predicted worse disability.", "41186468"),
-  ("In large-core stroke treated within 6 h, EVT was associated with better outcome when mismatch was present (48.9% vs 28.4%) but not when it was absent (23.8% vs 27.3%). Interaction tests were not significant, so this is hypothesis-generating.", "41439308"),
- ]),
 ])
 
 chap("nb-hem", "腦｜出血與血管病灶 Hemorrhage and vessel disease", "", [
+ ("Reading amyloid angiopathy", [
+  ("Suspect it when lobar hemorrhage occurs without hypertension, or sulcal subarachnoid blood without trauma. Repeat bleeds are usually lobar, often in the same lobe.", "24519790"),
+  T(["Finding", "What to look for"], [
+   ["Microbleeds", "Cortical–subcortical dark foci on T2*-GRE or SWI; conventional GRE undercounts them in 25% of patients"],
+   ["Superficial siderosis", "Gyriform dark lines along the sulci on GRE"],
+   ["Convexity subarachnoid hemorrhage", "Thin sulcal hyperdensity on CT, bright on FLAIR, often near the precentral gyrus"],
+   ["Related inflammation", "White matter vasogenic edema: low DWI with high ADC, plus microbleeds; reversible, unlike leukoaraiosis"],
+   ["Silent infarcts", "Small round or ovoid bright DWI foci"]],
+   "24519790", ""),
+  ("Superficial siderosis and convexity hemorrhage can warn of a later intracranial bleed.", "24519790"),
+ ]),
+ ("Calcified lesions on CT", [
+  T(["Pattern", "Think of"], [
+   ["Popcorn", "Cavernous malformation (calcified in about 40–60%)"],
+   ["Along serpentine vessels or in the nidus", "Arteriovenous malformation (25–30%)"],
+   ["Round, dense, suprasellar or parasellar", "Calcified aneurysm"],
+   ["Dense clumps in an intra-axial mass", "Oligodendroglioma (up to 90%)"],
+   ["Extra-axial with cortical buckling", "Meningioma (up to 60%)"],
+   ["Symmetric basal ganglia and cerebellum", "Endocrine or metabolic cause, Fahr syndrome"]],
+   "24022617", ""),
+ ]),
  ("Reading hemorrhage, microbleeds and venous thrombosis", [
   T(["Stage", "Hemoglobin", "T1", "T2"], [
    ["Hyperacute <24 h", "Oxyhemoglobin", "iso", "high"],
@@ -73,13 +108,6 @@ chap("nb-hem", "腦｜出血與血管病灶 Hemorrhage and vessel disease", "", 
   ("Cerebral venous thrombosis: dense cord sign on NCCT (best in week 1; sensitivity 64%, specificity 97%); the empty delta sign must persist on several consecutive sections.", "36013394"),
   ("The left transverse sinus is often hypoplastic — poor filling alone is not thrombosis.", "36013394"),
   ("Spinal cord ischemia is rare with poor prognosis and harder to diagnose than brain ischemia, especially in children.", "25324492"),
- ]),
- ("Guidelines", [
-  ("Spontaneous ICH (AHA/ASA 2026): time-sensitive “Code ICH” bundles coordinate neuroimaging, anticoagulation reversal, neurosurgical consultation and blood pressure control. The guideline also covers eligibility for minimally invasive evacuation of lobar ICH.", "43202381"),
-  ("Cerebral amyloid angiopathy causes lobar ICH, transient focal neurological episodes and convexity subarachnoid hemorrhage. It also affects decisions on antithrombotic drugs and anti-amyloid immunotherapy (International CAA Association/WSO 2025).", "40721902"),
-  ("Cerebral venous thrombosis accounts for 0.5–3% of all strokes. Diagnosis rests on MRI with MR venography or CT with CT venography; death or dependence occurs in 10–15% despite intensive treatment (AHA 2024).", "38284265"),
-  ("Cavernous malformations: the 2025 update has 53 recommendations, but only 3 rest on level A evidence.", "40396744"),
-  ("Moyamoya (Chinese consensus 2024): diagnosis uses high-resolution imaging and a revised Suzuki staging supplemented by collateral grading.", "41344724"),
  ]),
  ("Susceptibility-weighted imaging (ESMRMB 2026)", [
   ("Acquire SWI as a high-resolution 3D GRE sequence. Read it together with the magnitude, filtered phase and minIP images.", "42965692"),
@@ -101,9 +129,36 @@ chap("nb-hem", "腦｜出血與血管病灶 Hemorrhage and vessel disease", "", 
   ("If PSV may be unreliable, use the ICA/CCA PSV ratio and end-diastolic velocity.", "14500855"),
   ("NASCET compares with the distal normal ICA; ECST with the original carotid bulb.", "39202195"),
  ]),
+ ("Guidelines", [
+  ("Spontaneous ICH (AHA/ASA 2026): time-sensitive “Code ICH” bundles coordinate neuroimaging, anticoagulation reversal, neurosurgical consultation and blood pressure control. The guideline also covers eligibility for minimally invasive evacuation of lobar ICH.", "43202381"),
+  ("Cerebral amyloid angiopathy causes lobar ICH, transient focal neurological episodes and convexity subarachnoid hemorrhage. It also affects decisions on antithrombotic drugs and anti-amyloid immunotherapy (International CAA Association/WSO 2025).", "40721902"),
+  ("Cerebral venous thrombosis accounts for 0.5–3% of all strokes. Diagnosis rests on MRI with MR venography or CT with CT venography; death or dependence occurs in 10–15% despite intensive treatment (AHA 2024).", "38284265"),
+  ("Cavernous malformations: the 2025 update has 53 recommendations, but only 3 rest on level A evidence.", "40396744"),
+  ("Moyamoya (Chinese consensus 2024): diagnosis uses high-resolution imaging and a revised Suzuki staging supplemented by collateral grading.", "41344724"),
+ ]),
 ])
 
 chap("nb-tumor", "腦｜腦腫瘤與治療後 Brain tumors and post-treatment imaging", "", [
+ ("Multiparametric MRI of a brain mass", [
+  T(["Entity", "ADC", "Perfusion (rCBV)", "Other clue"], [
+   ["High-grade glioma", "<1000", "Ratio >2", "Cho/Cr >1.8"],
+   ["Low-grade glioma", ">1000", "Ratio <2", "Cho/Cr <1.8; no lipid or lactate"],
+   ["Lymphoma", "Very low", "Low", "Homogeneous avid enhancement, no necrosis, high lipid and choline"],
+   ["Pyogenic abscess", "<700", "Low", "The restricted part is the pus; MRS helps if in doubt"],
+   ["Tuberculoma", "—", "May be raised", "T2 dark with rim enhancement; high lipid"]],
+   "32681296", "ADC in 10⁻⁶ mm²/s; cut-offs vary between studies and scanners"),
+  ("Low-grade glioma transforming to high grade: a focus of low ADC, high rCBV or high choline. The same focus is the best biopsy target when nothing enhances.", "32681296"),
+  T(["After treatment", "ADC", "rCBV ratio", "Cho/Cr"], [
+   ["Pseudoprogression or radiation effect", "High, >1000", "Low, about <2", "<1.8"],
+   ["True progression or recurrence", "Low, <1000", "High, about >2", ">1.8"]],
+   "32681296", "Read the parameters together, never one alone"),
+ ]),
+ ("Metastases on immunotherapy", [
+  ("An enlarging lesion with low ADC, high rCBV and raised choline strongly suggests progression.", "41258375"),
+  ("RANO-BM: measurable lesion ≥10 mm; response is a ≥30% fall in summed diameters; progression is a ≥20% rise with at least 5 mm in one lesion.", "41258375"),
+  ("Radionecrosis is uncommon in the first 6 months after radiosurgery but can appear years later.", "41258375"),
+  ("Also check for drug effects: enlarged enhancing pituitary (hypophysitis), encephalitis, meningeal enhancement and PRES.", "41258375"),
+ ]),
  ("Glioma, WHO classification and pituitary", [
   ("T2-FLAIR mismatch sign: marker of non-enhancing lower-grade glioma that is IDH-mutant, 1p/19q non-codeleted (astrocytoma).", "29590424"),
   ("WHO classification, 5th edition (2021): greater role for molecular diagnostics.", "34185076"),
@@ -141,6 +196,14 @@ chap("nb-tumor", "腦｜腦腫瘤與治療後 Brain tumors and post-treatment im
  ("PET RANO 1.0", [
   ("In IDH-wildtype glioblastoma, amino acid PET found measurable disease more often than MRI by RANO 2.0: 91.1% vs 50.9% at diagnosis and 95.7% vs 65.2% at the later time point.", "42599218"),
  ]),
+ ("Radiation necrosis (EANO 2026)", [
+  ("It occurs in 4–30% of patients, typically 6–24 months after radiotherapy.", "42423280"),
+  ("Perfusion MRI and amino acid PET are the most suitable tests to separate it from recurrence. Histopathology is still the gold standard.", "42423280"),
+  ("Bevacizumab is recommended for steroid-refractory symptoms.", "42423280"),
+ ]),
+ ("Pituitary incidentaloma (Pituitary Society 2025)", [
+  ("The consensus sets out when dedicated pituitary imaging, hormone tests and visual assessment are needed for macroadenoma, microadenoma, cystic lesions and empty sella.", "40555795"),
+ ]),
  ("Extent of resection in IDH-mutant grade 2 glioma (RANO)", [
   T(["Class", "Residual T2-FLAIR volume", "10-year survival"], [
    ["1 Supramaximal", "Resection beyond the T2-FLAIR border", "98%"],
@@ -149,14 +212,6 @@ chap("nb-tumor", "腦｜腦腫瘤與治療後 Brain tumors and post-treatment im
    ["4 Minimal", "More than 25 cm³", "48%"]],
    "41308678", "Patients without other first-line treatment"),
   ("Follow-up of IDH-mutant glioma should be spaced by risk of progression and should track growth rate. There is no evidence that IDH inhibitors call for closer follow-up than watch-and-wait.", "42750913"),
- ]),
- ("Radiation necrosis (EANO 2026)", [
-  ("It occurs in 4–30% of patients, typically 6–24 months after radiotherapy.", "42423280"),
-  ("Perfusion MRI and amino acid PET are the most suitable tests to separate it from recurrence. Histopathology is still the gold standard.", "42423280"),
-  ("Bevacizumab is recommended for steroid-refractory symptoms.", "42423280"),
- ]),
- ("Pituitary incidentaloma (Pituitary Society 2025)", [
-  ("The consensus sets out when dedicated pituitary imaging, hormone tests and visual assessment are needed for macroadenoma, microadenoma, cystic lesions and empty sella.", "40555795"),
  ]),
 ])
 
@@ -311,6 +366,33 @@ chap("nb-ped", "腦｜兒童與先天 Pediatric and congenital brain", "", [
 ])
 
 chap("nb-inf", "腦｜感染與發炎 Infection and inflammation", "", [
+ ("Pattern of enhancement and diffusion", [
+  T(["Lesion", "MRI pattern"], [
+   ["Pyogenic abscess", "Restricted center with a rim; “dual rim sign” on T2 or SWI in about 75% (dark outer, bright inner); perfusion not raised"],
+   ["Ventriculitis", "Restricted debris in the ventricles, with linear ependymal enhancement"],
+   ["Tuberculous meningitis", "Thick basal cistern enhancement, hydrocephalus, infarcts"],
+   ["Noncaseating tuberculoma", "Dark on T1 and T2, homogeneous enhancement"],
+   ["Caseating tuberculoma", "Bright T2 center with rim enhancement"],
+   ["Miliary tuberculosis", "2–5 mm T2-dark enhancing nodules with edema"],
+   ["CMV", "Linear or dotted periventricular restricted diffusion"]],
+   "38893591", ""),
+  ("Dual rim plus low perfusion separates abscess from high-grade glioma. Leptomeningeal enhancement is present in only about half of meningitis; always consider carcinomatosis.", "38893591"),
+ ]),
+ ("Encephalitis by location", [
+  T(["Location", "Think of"], [
+   ["Medial temporal, insula and inferior frontal, asymmetric; cortical restriction", "Herpes simplex"],
+   ["Hippocampi and amygdalae, subtle at first; after marrow transplant", "HHV-6"],
+   ["Basal ganglia and thalami", "EBV or flavivirus"],
+   ["Basal ganglia “bubbles”", "Cryptococcal gelatinous pseudocysts"],
+   ["Dorsal pons and medulla", "Enterovirus rhombencephalitis"]],
+   "38893591 36194350", ""),
+  ("Anti-NMDA receptor encephalitis: brain MRI is normal in about half of patients. Use imaging to exclude mimics and to search for an underlying tumor.", "38312349"),
+  ("Congenital CMV: anterior temporal cysts, peritrigonal white matter change, periventricular calcification and polymicrogyria.", "36194350"),
+ ]),
+ ("Invasive fungal sinusitis reaching the brain", [
+  ("Mucormycosis: non-enhancing “black turbinate”, T2-dark sinus contents and infiltrated fat behind the maxillary antrum. Bone destruction is seen in only about 40%, so intact bone does not exclude it.", "34767092"),
+  ("Check the pterygopalatine fossa, orbital apex, cavernous sinus and carotid flow void. The black turbinate sign is not specific; normal turbinate tissue can mimic it but fills in on later images.", "34767092"),
+ ]),
  ("Infection and encephalitis", [
   ("DWI of a ring-enhancing mass: pyogenic abscess cavities were all bright, cystic or necrotic tumors all dark, in one series.", "12223380"),
   ("Herpes simplex encephalitis in adults: temporal and frontal lobes, usually HSV-1. Japanese encephalitis: bilateral thalamic T2/FLAIR hyperintensity, sometimes hemorrhagic.", "30271050"),
@@ -380,6 +462,32 @@ chap("nb-tbi", "腦｜頭部外傷 Head trauma", "", [
 ])
 
 chap("ns-degen", "脊｜退化與背痛 Degenerative spine and back pain", "", [
+ ("MRI report checklist", [
+  T(["Item", "How to describe it"], [
+   ["Alignment", "Spondylolisthesis: Meyerding grade; isthmic or degenerative"],
+   ["Disc", "Bulge when >25% of the circumference; otherwise protrusion, extrusion or sequestration, with migration"],
+   ["Site", "Central, paramedian, foraminal or extraforaminal"],
+   ["Ligamentum flavum", "Report if >4 mm or if it adds to stenosis"],
+   ["Canal stenosis grade 1", "Reduced sac; rootlets still separate"],
+   ["Canal stenosis grade 2", "Rootlets aggregated; some CSF remains"],
+   ["Canal stenosis grade 3", "Rootlets form one bundle with no CSF"]],
+   "33575851", "Italian position paper; lumbar grades shown"),
+  ("Cervical or thoracic grade 3: more than 50% loss of surrounding CSF with cord compression and signal change.", "33575851"),
+  ("Indirect signs of instability on supine MRI: facet fluid, synovial cyst, interspinous fluid, facet hypertrophy and disc vacuum.", "29569215"),
+  ("Lumbar flexion–extension radiographs: 10° of rotation or 4 mm of translation is the usual threshold for instability.", "29569215"),
+  T(["Modic type", "T1", "T2", "Meaning"], [
+   ["1", "Low", "High", "Edema; may enhance"],
+   ["2", "High", "Iso to high", "Fatty marrow"],
+   ["3", "Low", "Low", "Sclerosis"]],
+   "29569215", ""),
+ ]),
+ ("Postoperative lumbar spine", [
+  ("Recurrent disc: central non-enhancement with a rim of enhancement on early images. Scar enhances throughout; do not delay the post-contrast scan, because contrast diffuses into the disc.", "26432098"),
+  ("Nerve root enhancement is common early and is abnormal only beyond 6 months. Endplate edema and posterior disc enhancement can also be normal.", "26432098"),
+  ("Infection: T2 signal through the whole disc, not only at the curettage site, and increasing on follow-up.", "26432098"),
+  ("Pseudarthrosis: T1-dark and T2-bright signal between graft and vertebra for more than 6 months. Cage subsidence means >3 mm through the endplate.", "26432098"),
+  ("Metal artifact: scan at 1.5 T; titanium causes less artifact than stainless steel or cobalt–chrome.", "26432098"),
+ ]),
  ("Who needs imaging", [
   ("Low back pain (ACR 2021): uncomplicated acute pain or radiculopathy needs no imaging. Consider it after 6 weeks of failed treatment, or with red flags for cauda equina syndrome, cancer, fracture or infection.", "34794594"),
   ("Thoracic back pain (ACR 2024): the same 6-week rule applies. Image early with cancer, infection, immunosuppression, trauma, myelopathy or previous thoracic fusion.", "39488357"),
@@ -419,6 +527,28 @@ chap("ns-trauma", "脊｜外傷 Spine trauma", "", [
 ])
 
 chap("ns-cord", "脊｜脊髓病變 Myelopathy and cord lesions", "", [
+ ("Cord lesion: length, location, enhancement", [
+  T(["Pattern", "Think of"], [
+   ["Short, several, peripheral, no expansion", "Multiple sclerosis"],
+   ["Long, ill-defined, heterogeneous; lens-shaped enhancement on sagittal images", "NMOSD"],
+   ["Long, more than two-thirds of the cross-section", "Transverse myelitis"],
+   ["Long, dorsal columns, inverted V", "Subacute combined degeneration"],
+   ["Long, anterior horns “owl eyes”, restricted diffusion", "Anterior spinal artery infarct; check the aorta"],
+   ["Long, reaching the conus, with surface flow voids", "Dural arteriovenous fistula"],
+   ["Short, popcorn, dark rim, blooming", "Cavernoma"],
+   ["Focal, at a stenotic disc level", "Compressive myelopathy"]],
+   "29949034", ""),
+  T(["Cord tumor", "Clue"], [
+   ["Ependymoma", "Homogeneous enhancement, polar cysts, dark hemorrhagic “cap sign” in about one third"],
+   ["Astrocytoma", "Heterogeneous enhancement"],
+   ["Hemangioblastoma", "Intense nodule with a flow-void feeding vessel"],
+   ["Metastasis", "Short, often multiple enhancing foci"]],
+   "29949034", ""),
+ ]),
+ ("Intradural extramedullary masses", [
+  ("Meningioma: iso-intense, homogeneous enhancement, dural tail. Neurofibroma may show a T2 “target sign” with a dark center.", "34574050"),
+  ("In children, about 30% of cord astrocytomas do not enhance.", "34574050"),
+ ]),
  ("Degenerative cervical myelopathy (AO Spine)", [
   T(["Severity", "mJOA score"], [
    ["Mild", "15–17"],
@@ -441,6 +571,16 @@ chap("ns-cord", "脊｜脊髓病變 Myelopathy and cord lesions", "", [
 ])
 
 chap("ns-inf", "脊｜感染 Spinal infection", "", [
+ ("Discitis or a mimic", [
+  T(["Feature", "Infection", "Modic 1"], [
+   ["Disc on T2", "Bright throughout, loss of the nuclear cleft", "Not bright"],
+   ["Endplate", "Blurred or destroyed", "Irregular but intact"],
+   ["DWI in the vertebrae", "Diffuse, amorphous", "Paired linear bands: “claw sign”"],
+   ["Soft tissue", "Epidural or paraspinal abscess", "None"]],
+   "34862958", ""),
+  ("MRI sensitivity is up to 92%, or 95% with contrast, and specificity up to 96%.", "34862958"),
+  ("Other mimics: Andersson lesion, SAPHO syndrome, neuropathic spine, gout and CPPD. Use CT to show crystals, bone debris or sclerosis.", "34862958"),
+ ]),
  ("Tuberculous or pyogenic", [
   T(["Feature", "Tuberculous", "Pyogenic"], [
    ["Extent", "≥3 vertebral bodies, subligamentous spread", "Usually ≤2 bodies"],
@@ -450,17 +590,28 @@ chap("ns-inf", "脊｜感染 Spinal infection", "", [
    ["Vertebral enhancement", "Focal, heterogeneous", "Diffuse, homogeneous"]],
    "38792723", ""),
  ]),
- ("Pyogenic spondylodiscitis (ICM 2025)", [
-  ("MRI is the gold standard for initial diagnosis but has a limited role in monitoring. Radiological progression in a clinically stable patient does not require surgery.", "42678285"),
-  ("The panel rejected empirical treatment without tissue diagnosis, even early. ESR and CRP are the most reliable blood tests.", "42678285"),
- ]),
  ("Tuberculosis", [
   ("MRI is the primary test but cannot reliably identify the cause, so tissue diagnosis with drug-susceptibility testing is needed. Six months of rifampicin-based treatment is enough in clinical responders (ICM 2025).", "42678288"),
   ("Add FDG PET/CT when MRI is inconclusive, contraindicated or degraded by implants, or when the end of treatment is uncertain (AO Spine 2026, conditional).", "42533326"),
  ]),
+ ("Pyogenic spondylodiscitis (ICM 2025)", [
+  ("MRI is the gold standard for initial diagnosis but has a limited role in monitoring. Radiological progression in a clinically stable patient does not require surgery.", "42678285"),
+  ("The panel rejected empirical treatment without tissue diagnosis, even early. ESR and CRP are the most reliable blood tests.", "42678285"),
+ ]),
 ])
 
 chap("ns-met", "脊｜腫瘤與脊髓壓迫 Spine tumors and cord compression", "", [
+ ("Solitary vertebral lesion", [
+  T(["Lesion", "Clue"], [
+   ["Hemangioma", "Polka-dot trabeculae on CT; bright T1 and T2 with fat suppression"],
+   ["Bone island", "Dark on all sequences, no enhancement"],
+   ["Osteoid osteoma", "Nidus under 1.5–2 cm with sclerosis"],
+   ["Osteoblastoma", "Larger than 1.5–2 cm; secondary aneurysmal bone cyst in 10–20%"],
+   ["Giant cell tumor", "Low to intermediate T2 from fibrosis or hemosiderin"],
+   ["Metastasis", "Dark T1 without fat signal, no signal loss from fat"]],
+   "32601958", ""),
+  ("MRI found spinal metastases better than CT: sensitivity 98.5% against 66.2%.", "32601958"),
+ ]),
  ("Malignant cord compression", [
   ("Perform MRI within 24 hours of suspicion. If surgery is indicated, it is ideally done within 8–24 hours.", "42228280"),
   ("Malignant spinal cord compression (Spanish consensus 2025): covers indications and time intervals; recommends compression and instability scales plus structured reports.", "40412852"),
@@ -474,6 +625,19 @@ chap("ns-met", "脊｜腫瘤與脊髓壓迫 Spine tumors and cord compression", 
 ])
 
 chap("ns-nerve", "脊｜周邊神經 Peripheral nerves", "", [
+ ("Nerve entrapment on ultrasound and MRI", [
+  ("Entrapped nerve: enlarged and T2-bright just proximal to the compression; hypoechoic on ultrasound. High T2 signal alone may be magic angle, avoided by keeping the limb under 30° to the main field.", "36224295"),
+  ("Always report denervation edema or fatty atrophy; the muscle pattern shows which nerve and level. Then look for a cause: ganglion, mass, tenosynovitis or accessory muscle.", "36224295"),
+  T(["Site", "Nerve", "Look for"], [
+   ["Quadrilateral space", "Axillary", "Teres minor atrophy; posteroinferior paralabral cyst"],
+   ["Suprascapular notch", "Suprascapular", "Cyst or ossified ligament"],
+   ["Arcade of Frohse", "Posterior interosseous", "Focal thickening at the proximal radius"],
+   ["Distal humerus", "Median", "Supracondylar spur with ligament of Struthers"],
+   ["Cubital tunnel", "Ulnar", "Anconeus epitrochlearis"]],
+   "36224295", ""),
+  ("Morton neuroma: usually the third intermetatarsal space, isointense to muscle on T1, low to intermediate on T2, with enhancement.", "37782348"),
+  ("Saphenous nerve at the knee can be compressed by a parameniscal cyst or ganglion, or injured at surgery.", "37782348"),
+ ]),
  ("Peripheral nerve injury", [
   ("Ultrasound suits superficial nerves. It shows whether the nerve is completely or partly severed, stump position, scar, hematoma and neuroma.", "37780718"),
   ("Cubital tunnel syndrome: ulnar nerve thickening, hypoechoic fascicles on ultrasound and high T2 signal on MRI.", "37780718"),

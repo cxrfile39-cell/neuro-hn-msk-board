@@ -68,6 +68,12 @@ chap("hc-opc", "腫瘤｜口咽癌與口腔癌 Oropharyngeal and oral cavity can
 ])
 
 chap("hc-lar", "腫瘤｜喉癌與下咽癌 Larynx and hypopharynx", "", [
+ ("Vocal cord paralysis: signs and search path", [
+  ("Most specific signs: wide laryngeal ventricle, medially displaced thick aryepiglottic fold and dilated piriform sinus on the paralyzed side.", "25315036"),
+  ("Scan contrast-enhanced CT from the midbrain to the aortic arch, including the aortopulmonary window. Acquire it in quiet breathing and reformat parallel to the true cords.", "25315036"),
+  ("Use MRI for the medulla, cisterns and jugular foramen, especially when other cranial nerves are affected.", "25315036"),
+  ("Mimics: cord tumor, arytenoid dislocation after intubation and cord fibrosis. On FDG PET, uptake in the healthy cord can look like tumor.", "25315036"),
+ ]),
  ("Staging points", [
   ("Laryngeal cancer reaching the pre-epiglottic or paraglottic space is at least T3; these spaces cannot be seen at laryngoscopy.", "28627987"),
   ("Laryngeal cartilage invasion: MRI is more sensitive than CT, but peritumoral inflammation can mimic it. Inflamed cartilage is brighter on T2 and enhances more than the tumor.", "28627987"),
@@ -82,6 +88,16 @@ chap("hc-lar", "腫瘤｜喉癌與下咽癌 Larynx and hypopharynx", "", [
 ])
 
 chap("hc-sal", "腫瘤｜唾液腺 Salivary glands", "", [
+ ("Parotid mass on MRI", [
+  T(["Tumor", "T2", "ADC", "Dynamic curve"], [
+   ["Pleomorphic adenoma", "Bright, lobulated, dark capsule", "High (means 1.35–2.15)", "Slow, little or no washout"],
+   ["Warthin tumor", "Low to intermediate; T1-bright cysts", "Low, mostly <1.0", "Early peak with marked washout"],
+   ["Malignant tumor", "Often low if cellular; ill-defined", "Low to intermediate (means 0.8–1.53)", "Fast peak ≤120 s, washout <30%"],
+   ["Schwannoma or neurofibroma", "Target or fascicular sign", "1.41–1.91 (neurofibroma)", "—"]],
+   "36160835", "ADC in 10⁻³ mm²/s. Benign and malignant values overlap"),
+  ("Bright T2, sharp margin, lobulation and a dark rim predicted pleomorphic adenoma with 95% specificity but only 43.9% sensitivity.", "36160835"),
+  ("Low-grade mucoepidermoid carcinoma can look benign: smooth margin and mucin cysts bright on T1 and T2.", "36160835"),
+ ]),
  ("Tumor types and spread", [
   ("Most parotid tumors are benign (about 80%). The smaller the gland, the higher the malignancy rate: 40–50% in the submandibular gland.", "17485257"),
   ("Pleomorphic adenoma is the commonest parotid tumor, followed by Warthin tumor. Warthin tumor can have a lower ADC than malignant tumors.", "29770262 | 17485257"),
@@ -130,6 +146,18 @@ chap("hc-fu", "腫瘤｜淋巴結與治療後追蹤 Nodes and post-treatment sur
 ])
 
 chap("hc-sb", "腫瘤｜顱底與小腦橋腦角 Skull base and cerebellopontine angle", "", [
+ ("Perineural spread checklist", [
+  ("Protocol: thin sections of 3 mm or less with a field of view of 18 cm or less, plus 3D imaging. Scan within 1 month before surgery.", "34255618"),
+  T(["Step", "Look for"], [
+   ["1. Fat pads", "Lost fat in the pterygopalatine fossa, retroantral region, foramen ovale level or stylomastoid foramen"],
+   ["2. Foramina", "Widening or excess enhancement"],
+   ["3. Nerve", "Diffuse enhancement with loss of the normal “target” or “tram-track” venous plexus"],
+   ["4. Ganglion and sinus", "Enhancing or full Meckel cave and cavernous sinus"],
+   ["5. Muscles", "Acute denervation (<1 month): T2-bright, swollen, enhancing"]],
+   "34255618", ""),
+  ("Enhancement of the facial nerve in the cisternal, canalicular or proximal extracranial segment is always suspicious. The geniculate and tympanic segments can enhance normally.", "34255618"),
+  ("Adenoid cystic carcinoma has the highest relative rate. 3 T MRI reached 95% sensitivity and 84% specificity for large nerves in one study.", "34255618"),
+ ]),
  ("Cerebellopontine angle", [
   ("Vestibular schwannoma: 70–80% of extra-axial cerebellopontine angle masses; avid enhancement; moderate or large tumors tend to widen the internal auditory canal.", "28546250"),
   ("Meningioma instead has a dural base, may calcify and may show a dural tail.", "28546250"),
@@ -154,6 +182,11 @@ chap("hc-sb", "腫瘤｜顱底與小腦橋腦角 Skull base and cerebellopontine
 ])
 
 chap("ht-tb", "顳骨｜膽脂瘤、聽力與耳鳴 Temporal bone, hearing and tinnitus", "", [
+ ("Chronic otitis media: which scan", [
+  ("CT with 0.625–1.25 mm sections and a sharp kernel shows ossicles, bone erosion and mastoid air cells.", "40901344"),
+  ("Add MRI with DWI for cholesteatoma and suspected intracranial spread: abscess, meningitis or sigmoid sinus thrombosis. Reported DWI sensitivity is 88% and specificity 96%.", "40901344"),
+  ("Labyrinthitis: focal loss of fluid signal in the vestibule or semicircular canals on 3D CISS.", "40901344"),
+ ]),
  ("Cholesteatoma", [
   ("Cholesteatoma: high signal on non-echo-planar DWI with low ADC; lesions as small as 2 mm detectable without contrast.", "27558789"),
   ("DWI false positives: cerumen, proteinaceous fluid, nonspecific inflammation.", "27558789"),
@@ -191,6 +224,18 @@ chap("ht-tb", "顳骨｜膽脂瘤、聽力與耳鳴 Temporal bone, hearing and t
 ])
 
 chap("ht-sinus", "鼻竇與鼻腔 Sinonasal", "", [
+ ("Sinonasal mass: CT and MRI clues", [
+  ("Use both: CT for bone, MRI to separate T2-dark tumor from T2-bright mucosa and secretions. Dural thickening ≥2 mm or nodular enhancement suggests dural invasion.", "40860819"),
+  T(["Tumor", "Clue"], [
+   ["Inverted papilloma", "Convoluted cerebriform pattern on T2 and enhanced T1"],
+   ["Juvenile angiofibroma", "Flow voids with bright stroma: “salt and pepper”"],
+   ["Schwannoma", "T2 target sign: dark center, bright rim"],
+   ["Mucosal melanoma", "T1 bright and T2 dark if pigmented; septate pattern on T1"],
+   ["Rhabdomyosarcoma", "ADC about 0.99 × 10⁻³ mm²/s, lower than sinus carcinoma"],
+   ["Osteosarcoma", "Ivory, cotton-wool or sunburst tumor bone"]],
+   "40860819", ""),
+  ("After surgery, scar is T2 dark; recurrence is brighter or enhances more. Add ADC and dynamic imaging when unsure.", "40860819"),
+ ]),
  ("When to image", [
   ("Acute rhinosinusitis is a clinical diagnosis and does not need imaging. Severe headache, proptosis, visual change or facial swelling suggests a complication and calls for prompt imaging.", "40702317"),
   ("Nasal obstruction (ESHNR 2026): history and endoscopy first; CT for structural causes, especially before surgery. In epistaxis, image severe, recurrent or posterior bleeding.", "41697295"),
@@ -219,6 +264,26 @@ chap("ht-sinus", "鼻竇與鼻腔 Sinonasal", "", [
 ])
 
 chap("ht-orbit", "眼眶 Orbit", "", [
+ ("Orbital mass: diffusion and signal", [
+  T(["Lesion", "Clue"], [
+   ["Lymphoma", "Molds around the globe; ADC usually 0.44–0.92"],
+   ["Orbital inflammation", "T2 iso to dark; ADC 1.02–2.28"],
+   ["IgG4-related disease", "Dark on T1 and T2 with marked enhancement"],
+   ["Optic nerve sheath meningioma", "Tram-track or doughnut enhancement around the nerve"],
+   ["Optic glioma", "Nerve itself enlarged; high ADC; variable enhancement"],
+   ["Cavernous malformation", "Well defined; enhancement starts at one point"],
+   ["Schwannoma", "Well defined; enhancement starts over a wide area"],
+   ["Uveal melanoma", "Bright T1, dark T2"],
+   ["Rhabdomyosarcoma", "Low ADC (mean 0.72 in one series)"]],
+   "26518678 36292065", "ADC in 10⁻³ mm²/s"),
+  ("An ADC threshold of 1.0–1.15 × 10⁻³ mm²/s predicted malignancy with 95% sensitivity and 91% specificity in one study.", "26518678"),
+ ]),
+ ("Orbital trauma CT", [
+  ("Orbital emphysema is an indirect sign of a subtle medial wall fracture. Report floor defects larger than 50% or 1 cm², herniated fat and muscle entrapment.", "35022818"),
+  ("Open globe: altered contour, volume loss, scleral gap, intraocular foreign body or gas. CT sensitivity is only a little above 75%, so a normal scan does not exclude it.", "35022818"),
+  ("Wood can look like linear air. Plastic is often invisible, so gas in the globe may be the only clue.", "35022818"),
+  ("With sudden visual loss, check the orbital apex, optic canal and retrobulbar hematoma. Do not mistake drusen, scleral plaques, lens implants or a scleral buckle for injury.", "35022818"),
+ ]),
  ("Orbital masses", [
   ("Cavernous hemangioma is the commonest benign orbital lesion in adults. Orbital lymphoma has lower ADC than benign masses.", "26518678"),
  ]),
@@ -244,6 +309,16 @@ chap("ht-orbit", "眼眶 Orbit", "", [
 ])
 
 chap("ht-jaw", "顎骨、顳顎關節與顏面骨折 Jaw, TMJ and facial fractures", "", [
+ ("Jaw lesion on CT and MRI", [
+  ("Ameloblastoma: expansile, with high T2 and enhancing septa or mural nodules. Keratocyst: lucent, scalloped, often around a posterior mandibular molar crown, without internal enhancement.", "31312967"),
+  T(["Facial bone lesion in a child", "Clue"], [
+   ["Langerhans cell histiocytosis", "Well-defined lysis, T2 bright, strong enhancement, ADC >1.2"],
+   ["Fibrous dysplasia", "Ground glass blending with normal bone; bone shape preserved"],
+   ["Ossifying fibroma", "Similar matrix, but a well-defined border"],
+   ["Ewing sarcoma", "Marked restriction, ADC below 0.9–1.0"],
+   ["Lymphoma", "Very low ADC, 0.4–0.7"]],
+   "28289810", "ADC in 10⁻³ mm²/s"),
+ ]),
  ("Jaw cysts", [
   ("Dentigerous cyst: unilocular, sclerotic border, around the crown of an unerupted tooth.", "24323536"),
   ("Odontogenic keratocyst: grows along the length of the mandible with little expansion; about 30% are associated with an unerupted tooth.", "30066143"),
@@ -262,16 +337,24 @@ chap("ht-jaw", "顎骨、顳顎關節與顏面骨折 Jaw, TMJ and facial fractur
   ("Orbital fracture: report the position and shape of the inferior rectus, since entrapment causes diplopia.", "32193796"),
   ("Naso-orbito-ethmoid fracture: classified by injury at the medial canthal tendon attachment; the nasofrontal duct may be disrupted.", "32193796"),
  ]),
+ ("Facial pain (ESHNR 2025)", [
+  ("The mouth and teeth are the usual source. Use CT or MRI selectively in non-dental pain when a structural cause is suspected.", "41137919"),
+ ]),
  ("Osteonecrosis of the jaw", [
   ("Medication-related osteonecrosis (MASCC/ISOO 2025): radiographs, cone-beam CT, CT, MRI and nuclear imaging are all in use. The statement describes how to choose among them.", "40944737"),
   ("Osteoradionecrosis (ISOO–MASCC–ASCO 2024): evidence for hyperbaric oxygen is limited and its use remains largely unjustified.", "38691821"),
  ]),
- ("Facial pain (ESHNR 2025)", [
-  ("The mouth and teeth are the usual source. Use CT or MRI selectively in non-dental pain when a structural cause is suspected.", "41137919"),
- ]),
 ])
 
 chap("ht-inf", "頸部｜感染、先天與假性病灶 Neck infection, congenital and pseudolesions", "", [
+ ("Vascular anomalies of the neck", [
+  T(["Lesion", "MRI clue"], [
+   ["Infantile hemangioma, growing", "T2 bright, avid enhancement, flow voids; fat appears as it involutes"],
+   ["Venous malformation", "T2 bright tubules, delayed enhancement; phleboliths are highly specific"],
+   ["Lymphatic malformation", "Transspatial cysts, macrocystic >2 cm or microcystic <2 cm; at most rim enhancement; fluid levels after bleeding"],
+   ["Arteriovenous malformation", "Flow voids on T1 and T2 with early venous filling, no solid mass"]],
+   "32034537", ""),
+ ]),
  ("Deep neck infection", [
   ("Retropharyngeal space extends to the upper mediastinum; the danger space extends to the diaphragm. Both can carry infection into the mediastinum.", "34331114"),
   ("CT may not separate reactive edema from a true abscess; MRI has high accuracy.", "34331114"),
@@ -293,6 +376,11 @@ chap("ht-inf", "頸部｜感染、先天與假性病灶 Neck infection, congenit
 ])
 
 chap("hh-nod", "甲狀腺｜結節 Thyroid nodule", "", [
+ ("Ultrasound report checklist", [
+  ("Record size, site, composition, echogenicity, margin, calcification and flow. Score the most suspicious nodule, not the largest, and always scan the neck nodes.", "26611469"),
+  ("Spongiform texture is a strong benign sign (specificity 99.7%). Comet-tail foci mean colloid, but malignant features take precedence when both are present.", "26611469"),
+  ("Microcalcification is specific but insensitive for cancer (26–59%). Size and number do not separate benign from malignant.", "26611469"),
+ ]),
  ("ACR TI-RADS and incidental nodules", [
   ("Work up incidental nodules only with high-risk imaging features or clinical indicators, using a validated system (ACR TI-RADS or EU-TIRADS) for FNA decisions.", "41258456"),
   ("Focal thyroid uptake on 1–2.5% of PET/CT; pooled malignancy risk 34.6%.", "41258456"),
@@ -348,6 +436,12 @@ chap("hh-ca", "甲狀腺｜甲狀腺癌與消融 Thyroid cancer and ablation", "
 ])
 
 chap("hh-pth", "副甲狀腺 Parathyroid", "", [
+ ("Parathyroid lesion on 4D-CT, ultrasound and MRI", [
+  ("Adenoma on 4D-CT: darker than thyroid before contrast, bright in the arterial phase, washes out in the venous phase; look for a feeding vessel.", "39061231"),
+  ("On MRI: oval, homogeneous or marbled T2-bright, with a fat line between it and the thyroid on out-of-phase images.", "39061231"),
+  ("Suspect carcinoma when the lesion is >3 cm, irregular, heterogeneous, calcified or invasive. Without nodes or metastases, imaging cannot separate it from adenoma.", "39061231"),
+  ("Superior glands usually lie posterolateral to the upper pole at the cricothyroid level.", "39061231"),
+ ]),
  ("Parathyroid localization", [
   ("Imaging is for surgical planning, not for diagnosing hyperparathyroidism.", "35283807"),
   ("Adenoma on ultrasound: oval, uniformly hypoechoic, with an echogenic capsule and hypervascularity.", "35283807"),

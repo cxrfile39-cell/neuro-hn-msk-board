@@ -1,6 +1,6 @@
 # 神經放射重點筆記
 
-更新：2026-12-31　內容 238 條、來源 178 筆。此檔由 `build.py` 產生，請改 `content_neuro.py`。
+更新：2026-12-31　內容 283 條、來源 195 筆。此檔由 `build.py` 產生，請改 `content_neuro.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -59,13 +59,32 @@
 
 *Imaging selection and reading; procedures are in the thrombectomy chapter*
 
+### Read the MRI: infarct or mimic
+
+- Territorial infarct: high DWI with low ADC, downstream of a clot that is dark on T2*-GRE, with an occluded artery on TOF-MRA. [[11]](#r11)
+- In the first hours, look for haematoma first, then confirm the infarct, then exclude a mimic. [[11]](#r11) Parenchymal enhancement that early should suggest a mimic. [[11]](#r11)
+
+| Mimic | Clue on MRI |
+|---|---|
+| Hyperacute hemorrhage | High DWI like an infarct, but a dark rim on T2*-GRE or SWI |
+| Venous thrombosis | Dark, enlarged vein on T2*-GRE; lesion outside an arterial territory; ADC varies; empty delta sign after contrast |
+| Hypoglycemia | Bilateral symmetric white and gray matter change without arterial occlusion; thalamus usually spared; MRI may be normal |
+| PRES | Symmetric posterior cortical and subcortical FLAIR change |
+| Herpes encephalitis | Restricted diffusion with the basal ganglia typically spared, unlike MCA infarct |
+| Tumor | Round or ovoid enhancing lesion with vasogenic edema |
+| Susac syndrome | 3–7 mm lesions, central callosal lesions and a “string of pearls” in the internal capsule |
+| Migraine aura | Normal DWI; hypoperfusion on PWI in up to 70% |
+
+[[11]](#r11)
+
+
 ### ASPECTS, trials and AHA/ASA 2026 criteria
 
-- ASPECTS: 10 points for 10 MCA regions — caudate, lentiform nucleus, internal capsule, insula and cortical M1–M6. [[11]](#r11)
-- Score at two levels, ganglionic and supraganglionic, reviewing all sections. [[11]](#r11)
-- In the original study, non-contrast CT ASPECTS ≤7 predicted functional dependence after thrombolysis. [[11]](#r11)
-- DAWN: 6–24 h from last known well, clinical deficit–infarct mismatch; 90-day functional independence 49% vs 13%. [[12]](#r12)
-- DEFUSE 3: 6–16 h; ischemic core &lt;70 mL and ratio of ischemic tissue to core ≥1.8. [[13]](#r13)
+- ASPECTS: 10 points for 10 MCA regions — caudate, lentiform nucleus, internal capsule, insula and cortical M1–M6. [[12]](#r12)
+- Score at two levels, ganglionic and supraganglionic, reviewing all sections. [[12]](#r12)
+- In the original study, non-contrast CT ASPECTS ≤7 predicted functional dependence after thrombolysis. [[12]](#r12)
+- DAWN: 6–24 h from last known well, clinical deficit–infarct mismatch; 90-day functional independence 49% vs 13%. [[13]](#r13)
+- DEFUSE 3: 6–16 h; ischemic core &lt;70 mL and ratio of ischemic tissue to core ≥1.8. [[14]](#r14)
 
 | EVT criteria (AHA/ASA 2026) | Window | COR |
 |---|---|---|
@@ -83,8 +102,13 @@ Replaces the 2018 guideline and 2019 update [[1]](#r1)[[2]](#r2)
 
 ### Hospital workflow and protocols
 
-- Acute stroke imaging at small or satellite hospitals (BAC 2026): rapid CT plus CTA is essential; most experts regard perfusion imaging as optional, but recommended where available. [[14]](#r14)
-- Head CT is used for rapid assessment of acute hemorrhage, bone and calcification. [[15]](#r15) Secondary indications include cases in which MRI is unavailable or contraindicated (ACR–ASNR–SPR 2026). [[15]](#r15)
+- Acute stroke imaging at small or satellite hospitals (BAC 2026): rapid CT plus CTA is essential; most experts regard perfusion imaging as optional, but recommended where available. [[15]](#r15)
+- Head CT is used for rapid assessment of acute hemorrhage, bone and calcification. [[16]](#r16) Secondary indications include cases in which MRI is unavailable or contraindicated (ACR–ASNR–SPR 2026). [[16]](#r16)
+
+### Reading large infarcts
+
+- Net water uptake, the relative hypoattenuation of the infarct on admission CT, modified the effect of EVT in the TENSION trial (ASPECTS 3–5). [[17]](#r17) Higher uptake independently predicted worse disability. [[17]](#r17)
+- In large-core stroke treated within 6 h, EVT was associated with better outcome when mismatch was present (48.9% vs 28.4%) but not when it was absent (23.8% vs 27.3%). [[18]](#r18) Interaction tests were not significant, so this is hypothesis-generating. [[18]](#r18)
 
 ### Late-window thrombolysis: trials
 
@@ -96,17 +120,43 @@ Replaces the 2018 guideline and 2019 update [[1]](#r1)[[2]](#r2)
 | TNK-PLUS | Proximal MCA occlusion, 4.5–24 h, before EVT | mRS 0–2 44.2% vs 43.2%; no benefit |
 | ATTENTION LATE | Basilar occlusion, 4.5–24 h, before EVT | mRS 0–2 30% vs 30%; no benefit |
 
-About half of the TRACE-5 patients also had thrombectomy; the last two trials tested tenecteplase in patients going straight to EVT [[16]](#r16)[[17]](#r17)[[18]](#r18)[[19]](#r19)
+About half of the TRACE-5 patients also had thrombectomy; the last two trials tested tenecteplase in patients going straight to EVT [[19]](#r19)[[20]](#r20)[[21]](#r21)[[22]](#r22)
 
-
-### Reading large infarcts
-
-- Net water uptake, the relative hypoattenuation of the infarct on admission CT, modified the effect of EVT in the TENSION trial (ASPECTS 3–5). [[20]](#r20) Higher uptake independently predicted worse disability. [[20]](#r20)
-- In large-core stroke treated within 6 h, EVT was associated with better outcome when mismatch was present (48.9% vs 28.4%) but not when it was absent (23.8% vs 27.3%). [[21]](#r21) Interaction tests were not significant, so this is hypothesis-generating. [[21]](#r21)
 
 <a id="nb-hem"></a>
 
 ## 腦｜出血與血管病灶 Hemorrhage and vessel disease
+
+### Reading amyloid angiopathy
+
+- Suspect it when lobar hemorrhage occurs without hypertension, or sulcal subarachnoid blood without trauma. [[23]](#r23) Repeat bleeds are usually lobar, often in the same lobe. [[23]](#r23)
+
+| Finding | What to look for |
+|---|---|
+| Microbleeds | Cortical–subcortical dark foci on T2*-GRE or SWI; conventional GRE undercounts them in 25% of patients |
+| Superficial siderosis | Gyriform dark lines along the sulci on GRE |
+| Convexity subarachnoid hemorrhage | Thin sulcal hyperdensity on CT, bright on FLAIR, often near the precentral gyrus |
+| Related inflammation | White matter vasogenic edema: low DWI with high ADC, plus microbleeds; reversible, unlike leukoaraiosis |
+| Silent infarcts | Small round or ovoid bright DWI foci |
+
+[[23]](#r23)
+
+- Superficial siderosis and convexity hemorrhage can warn of a later intracranial bleed. [[23]](#r23)
+
+### Calcified lesions on CT
+
+
+| Pattern | Think of |
+|---|---|
+| Popcorn | Cavernous malformation (calcified in about 40–60%) |
+| Along serpentine vessels or in the nidus | Arteriovenous malformation (25–30%) |
+| Round, dense, suprasellar or parasellar | Calcified aneurysm |
+| Dense clumps in an intra-axial mass | Oligodendroglioma (up to 90%) |
+| Extra-axial with cortical buckling | Meningioma (up to 60%) |
+| Symmetric basal ganglia and cerebellum | Endocrine or metabolic cause, Fahr syndrome |
+
+[[24]](#r24)
+
 
 ### Reading hemorrhage, microbleeds and venous thrombosis
 
@@ -119,35 +169,27 @@ About half of the TRACE-5 patients also had thrombectomy; the last two trials te
 | Late subacute 7–28 days | Extracellular methemoglobin | high | high |
 | Chronic >1 month | Ferritin, hemosiderin | low | low |
 
-[[22]](#r22)[[23]](#r23)[[24]](#r24)
+[[25]](#r25)[[26]](#r26)[[27]](#r27)
 
-- CTA spot sign (1–2 mm focus of enhancement within the hematoma) is among the most reliable predictors of expansion. [[25]](#r25)
-- Non-contrast CT expansion signs: blend, black hole, swirl, island, satellite, hypodensity, fluid level. [[25]](#r25)
-- ABC/2 estimates volume quickly but is inaccurate for irregular hematomas. [[25]](#r25)
-- Microbleeds: hypertensive — basal ganglia, pons, cerebellum; cerebral amyloid angiopathy — lobar, corticomedullary junction. [[25]](#r25)
-- Boston 2.0 adds nonhemorrhagic white matter markers: >20 perivascular spaces in one centrum semiovale, or >10 bilateral subcortical multispot WMH. [[26]](#r26)
-- Modified Fisher scale uses cisternal and intraventricular blood to predict symptomatic vasospasm. [[27]](#r27)
-- Cerebral venous thrombosis: dense cord sign on NCCT (best in week 1; sensitivity 64%, specificity 97%); the empty delta sign must persist on several consecutive sections. [[28]](#r28)
-- The left transverse sinus is often hypoplastic — poor filling alone is not thrombosis. [[28]](#r28)
-- Spinal cord ischemia is rare with poor prognosis and harder to diagnose than brain ischemia, especially in children. [[29]](#r29)
-
-### Guidelines
-
-- Spontaneous ICH (AHA/ASA 2026): time-sensitive “Code ICH” bundles coordinate neuroimaging, anticoagulation reversal, neurosurgical consultation and blood pressure control. [[5]](#r5) The guideline also covers eligibility for minimally invasive evacuation of lobar ICH. [[5]](#r5)
-- Cerebral amyloid angiopathy causes lobar ICH, transient focal neurological episodes and convexity subarachnoid hemorrhage. [[30]](#r30) It also affects decisions on antithrombotic drugs and anti-amyloid immunotherapy (International CAA Association/WSO 2025). [[30]](#r30)
-- Cerebral venous thrombosis accounts for 0.5–3% of all strokes. [[31]](#r31) Diagnosis rests on MRI with MR venography or CT with CT venography; death or dependence occurs in 10–15% despite intensive treatment (AHA 2024). [[31]](#r31)
-- Cavernous malformations: the 2025 update has 53 recommendations, but only 3 rest on level A evidence. [[32]](#r32)
-- Moyamoya (Chinese consensus 2024): diagnosis uses high-resolution imaging and a revised Suzuki staging supplemented by collateral grading. [[33]](#r33)
+- CTA spot sign (1–2 mm focus of enhancement within the hematoma) is among the most reliable predictors of expansion. [[28]](#r28)
+- Non-contrast CT expansion signs: blend, black hole, swirl, island, satellite, hypodensity, fluid level. [[28]](#r28)
+- ABC/2 estimates volume quickly but is inaccurate for irregular hematomas. [[28]](#r28)
+- Microbleeds: hypertensive — basal ganglia, pons, cerebellum; cerebral amyloid angiopathy — lobar, corticomedullary junction. [[28]](#r28)
+- Boston 2.0 adds nonhemorrhagic white matter markers: >20 perivascular spaces in one centrum semiovale, or >10 bilateral subcortical multispot WMH. [[29]](#r29)
+- Modified Fisher scale uses cisternal and intraventricular blood to predict symptomatic vasospasm. [[30]](#r30)
+- Cerebral venous thrombosis: dense cord sign on NCCT (best in week 1; sensitivity 64%, specificity 97%); the empty delta sign must persist on several consecutive sections. [[31]](#r31)
+- The left transverse sinus is often hypoplastic — poor filling alone is not thrombosis. [[31]](#r31)
+- Spinal cord ischemia is rare with poor prognosis and harder to diagnose than brain ischemia, especially in children. [[32]](#r32)
 
 ### Susceptibility-weighted imaging (ESMRMB 2026)
 
-- Acquire SWI as a high-resolution 3D GRE sequence. [[34]](#r34) Read it together with the magnitude, filtered phase and minIP images. [[34]](#r34)
-- Add it when hemorrhagic or microvascular findings may change management: amyloid angiopathy, anti-amyloid monitoring, traumatic brain injury, neuro-oncology and multiple sclerosis. [[34]](#r34)
-- Allow for blooming and for vendor-specific phase conventions. [[34]](#r34)
+- Acquire SWI as a high-resolution 3D GRE sequence. [[33]](#r33) Read it together with the magnitude, filtered phase and minIP images. [[33]](#r33)
+- Add it when hemorrhagic or microvascular findings may change management: amyloid angiopathy, anti-amyloid monitoring, traumatic brain injury, neuro-oncology and multiple sclerosis. [[33]](#r33)
+- Allow for blooming and for vendor-specific phase conventions. [[33]](#r33)
 
 ### Intracranial atherosclerosis
 
-- Asian recommendations (WSO/APSO 2026) define intracranial atherosclerotic stenosis as luminal narrowing of ≥50%. [[35]](#r35)
+- Asian recommendations (WSO/APSO 2026) define intracranial atherosclerotic stenosis as luminal narrowing of ≥50%. [[34]](#r34)
 
 ### Carotid ultrasound
 
@@ -161,41 +203,79 @@ About half of the TRACE-5 patients also had thrombectomy; the last two trials te
 | Near occlusion | Velocity unreliable | Markedly narrowed lumen |
 | Total occlusion | No flow | No patent lumen |
 
-[[36]](#r36)
+[[35]](#r35)
 
-- If PSV may be unreliable, use the ICA/CCA PSV ratio and end-diastolic velocity. [[36]](#r36)
-- NASCET compares with the distal normal ICA; ECST with the original carotid bulb. [[37]](#r37)
+- If PSV may be unreliable, use the ICA/CCA PSV ratio and end-diastolic velocity. [[35]](#r35)
+- NASCET compares with the distal normal ICA; ECST with the original carotid bulb. [[36]](#r36)
+
+### Guidelines
+
+- Spontaneous ICH (AHA/ASA 2026): time-sensitive “Code ICH” bundles coordinate neuroimaging, anticoagulation reversal, neurosurgical consultation and blood pressure control. [[5]](#r5) The guideline also covers eligibility for minimally invasive evacuation of lobar ICH. [[5]](#r5)
+- Cerebral amyloid angiopathy causes lobar ICH, transient focal neurological episodes and convexity subarachnoid hemorrhage. [[37]](#r37) It also affects decisions on antithrombotic drugs and anti-amyloid immunotherapy (International CAA Association/WSO 2025). [[37]](#r37)
+- Cerebral venous thrombosis accounts for 0.5–3% of all strokes. [[38]](#r38) Diagnosis rests on MRI with MR venography or CT with CT venography; death or dependence occurs in 10–15% despite intensive treatment (AHA 2024). [[38]](#r38)
+- Cavernous malformations: the 2025 update has 53 recommendations, but only 3 rest on level A evidence. [[39]](#r39)
+- Moyamoya (Chinese consensus 2024): diagnosis uses high-resolution imaging and a revised Suzuki staging supplemented by collateral grading. [[40]](#r40)
 
 <a id="nb-tumor"></a>
 
 ## 腦｜腦腫瘤與治療後 Brain tumors and post-treatment imaging
 
+### Multiparametric MRI of a brain mass
+
+
+| Entity | ADC | Perfusion (rCBV) | Other clue |
+|---|---|---|---|
+| High-grade glioma | &lt;1000 | Ratio >2 | Cho/Cr >1.8 |
+| Low-grade glioma | >1000 | Ratio &lt;2 | Cho/Cr &lt;1.8; no lipid or lactate |
+| Lymphoma | Very low | Low | Homogeneous avid enhancement, no necrosis, high lipid and choline |
+| Pyogenic abscess | &lt;700 | Low | The restricted part is the pus; MRS helps if in doubt |
+| Tuberculoma | — | May be raised | T2 dark with rim enhancement; high lipid |
+
+ADC in 10⁻⁶ mm²/s; cut-offs vary between studies and scanners [[41]](#r41)
+
+- Low-grade glioma transforming to high grade: a focus of low ADC, high rCBV or high choline. [[41]](#r41) The same focus is the best biopsy target when nothing enhances. [[41]](#r41)
+
+| After treatment | ADC | rCBV ratio | Cho/Cr |
+|---|---|---|---|
+| Pseudoprogression or radiation effect | High, >1000 | Low, about &lt;2 | &lt;1.8 |
+| True progression or recurrence | Low, &lt;1000 | High, about >2 | >1.8 |
+
+Read the parameters together, never one alone [[41]](#r41)
+
+
+### Metastases on immunotherapy
+
+- An enlarging lesion with low ADC, high rCBV and raised choline strongly suggests progression. [[42]](#r42)
+- RANO-BM: measurable lesion ≥10 mm; response is a ≥30% fall in summed diameters; progression is a ≥20% rise with at least 5 mm in one lesion. [[42]](#r42)
+- Radionecrosis is uncommon in the first 6 months after radiosurgery but can appear years later. [[42]](#r42)
+- Also check for drug effects: enlarged enhancing pituitary (hypophysitis), encephalitis, meningeal enhancement and PRES. [[42]](#r42)
+
 ### Glioma, WHO classification and pituitary
 
-- T2-FLAIR mismatch sign: marker of non-enhancing lower-grade glioma that is IDH-mutant, 1p/19q non-codeleted (astrocytoma). [[38]](#r38)
-- WHO classification, 5th edition (2021): greater role for molecular diagnostics. [[39]](#r39)
-- Pituitary: dynamic MRI finds microadenomas and shows the normal gland displaced by a macroadenoma. [[40]](#r40)
-- Macroadenoma growing up through the diaphragma sellae looks like a snowman; report chiasm compression, cavernous sinus invasion and position of the normal gland. [[40]](#r40)
+- T2-FLAIR mismatch sign: marker of non-enhancing lower-grade glioma that is IDH-mutant, 1p/19q non-codeleted (astrocytoma). [[43]](#r43)
+- WHO classification, 5th edition (2021): greater role for molecular diagnostics. [[44]](#r44)
+- Pituitary: dynamic MRI finds microadenomas and shows the normal gland displaced by a macroadenoma. [[45]](#r45)
+- Macroadenoma growing up through the diaphragma sellae looks like a snowman; report chiasm compression, cavernous sinus invasion and position of the normal gland. [[45]](#r45)
 
 ### Meningioma
 
-- CT: sharply circumscribed, homogeneous, iso- to hyperdense dural-based mass, often with calcification and hyperostosis. [[41]](#r41)
-- A dural tail reflects reactive fibrovascular tissue and does not necessarily mean dural invasion. [[41]](#r41)
-- Features suggesting higher grade: irregular shape, non-skull-base location, heterogeneous enhancement, disrupted tumor–brain interface, necrosis, large volume and lower ADC. [[41]](#r41)
-- TERT promoter mutation or homozygous CDKN2A/B deletion defines CNS WHO grade 3. [[41]](#r41)
-- DOTATATE PET helps separate meningioma from mimics, detect recurrence and plan radiation therapy. [[41]](#r41)
+- CT: sharply circumscribed, homogeneous, iso- to hyperdense dural-based mass, often with calcification and hyperostosis. [[46]](#r46)
+- A dural tail reflects reactive fibrovascular tissue and does not necessarily mean dural invasion. [[46]](#r46)
+- Features suggesting higher grade: irregular shape, non-skull-base location, heterogeneous enhancement, disrupted tumor–brain interface, necrosis, large volume and lower ADC. [[46]](#r46)
+- TERT promoter mutation or homozygous CDKN2A/B deletion defines CNS WHO grade 3. [[46]](#r46)
+- DOTATATE PET helps separate meningioma from mimics, detect recurrence and plan radiation therapy. [[46]](#r46)
 
 ### Brain metastases
 
-- Most common intracranial tumors; lung cancer, breast cancer and melanoma are the most frequent primaries. [[42]](#r42)
-- After radiotherapy, a changing lesion may be progression or radiation necrosis. [[42]](#r42) Serial structural MRI is the usual basis for judgment. [[42]](#r42)
-- 3D T1 turbo spin-echo after contrast is more sensitive than gradient echo, mainly for small metastases. [[43]](#r43) For lesions ≥5 mm the two are similar (98.2% vs 94.4%); false positives from vessels are slightly more frequent with TSE. [[43]](#r43)
+- Most common intracranial tumors; lung cancer, breast cancer and melanoma are the most frequent primaries. [[47]](#r47)
+- After radiotherapy, a changing lesion may be progression or radiation necrosis. [[47]](#r47) Serial structural MRI is the usual basis for judgment. [[47]](#r47)
+- 3D T1 turbo spin-echo after contrast is more sensitive than gradient echo, mainly for small metastases. [[48]](#r48) For lesions ≥5 mm the two are similar (98.2% vs 94.4%); false positives from vessels are slightly more frequent with TSE. [[48]](#r48)
 
 ### Treated glioma: pseudoprogression and recurrence
 
-- Glioblastoma: irregular ring enhancement around central necrosis. [[44]](#r44) Abscess, demyelination and lymphoma in immunocompromised patients can look similar. [[44]](#r44)
-- Pseudoprogression: new or enlarging enhancement near a recently treated tumor. [[45]](#r45)[[46]](#r46) Almost 60% of cases occur within 3 months of completing treatment. [[46]](#r46)
-- Focally raised rCBV on perfusion MRI favors tumor recurrence. [[45]](#r45)
+- Glioblastoma: irregular ring enhancement around central necrosis. [[49]](#r49) Abscess, demyelination and lymphoma in immunocompromised patients can look similar. [[49]](#r49)
+- Pseudoprogression: new or enlarging enhancement near a recently treated tumor. [[50]](#r50)[[51]](#r51) Almost 60% of cases occur within 3 months of completing treatment. [[51]](#r51)
+- Focally raised rCBV on perfusion MRI favors tumor recurrence. [[50]](#r50)
 
 ### RANO 2.0
 
@@ -215,7 +295,17 @@ Bidirectional products; new measurable lesions or clinical decline also count to
 
 ### PET RANO 1.0
 
-- In IDH-wildtype glioblastoma, amino acid PET found measurable disease more often than MRI by RANO 2.0: 91.1% vs 50.9% at diagnosis and 95.7% vs 65.2% at the later time point. [[47]](#r47)
+- In IDH-wildtype glioblastoma, amino acid PET found measurable disease more often than MRI by RANO 2.0: 91.1% vs 50.9% at diagnosis and 95.7% vs 65.2% at the later time point. [[52]](#r52)
+
+### Radiation necrosis (EANO 2026)
+
+- It occurs in 4–30% of patients, typically 6–24 months after radiotherapy. [[53]](#r53)
+- Perfusion MRI and amino acid PET are the most suitable tests to separate it from recurrence. [[53]](#r53) Histopathology is still the gold standard. [[53]](#r53)
+- Bevacizumab is recommended for steroid-refractory symptoms. [[53]](#r53)
+
+### Pituitary incidentaloma (Pituitary Society 2025)
+
+- The consensus sets out when dedicated pituitary imaging, hormone tests and visual assessment are needed for macroadenoma, microadenoma, cystic lesions and empty sella. [[54]](#r54)
 
 ### Extent of resection in IDH-mutant grade 2 glioma (RANO)
 
@@ -227,19 +317,9 @@ Bidirectional products; new measurable lesions or clinical decline also count to
 | 3 Submaximal | 5–25 cm³ | 75% |
 | 4 Minimal | More than 25 cm³ | 48% |
 
-Patients without other first-line treatment [[48]](#r48)
+Patients without other first-line treatment [[55]](#r55)
 
-- Follow-up of IDH-mutant glioma should be spaced by risk of progression and should track growth rate. [[49]](#r49) There is no evidence that IDH inhibitors call for closer follow-up than watch-and-wait. [[49]](#r49)
-
-### Radiation necrosis (EANO 2026)
-
-- It occurs in 4–30% of patients, typically 6–24 months after radiotherapy. [[50]](#r50)
-- Perfusion MRI and amino acid PET are the most suitable tests to separate it from recurrence. [[50]](#r50) Histopathology is still the gold standard. [[50]](#r50)
-- Bevacizumab is recommended for steroid-refractory symptoms. [[50]](#r50)
-
-### Pituitary incidentaloma (Pituitary Society 2025)
-
-- The consensus sets out when dedicated pituitary imaging, hormone tests and visual assessment are needed for macroadenoma, microadenoma, cystic lesions and empty sella. [[51]](#r51)
+- Follow-up of IDH-mutant glioma should be spaced by risk of progression and should track growth rate. [[56]](#r56) There is no evidence that IDH inhibitors call for closer follow-up than watch-and-wait. [[56]](#r56)
 
 <a id="nb-dem"></a>
 
@@ -247,16 +327,16 @@ Patients without other first-line treatment [[48]](#r48)
 
 ### MRI signs
 
-- McDonald 2024: optic nerve becomes the fifth location; central vein sign and paramagnetic rim lesions can support diagnosis. [[52]](#r52)
-- Dementia MRI: first exclude focal lesions and hydrocephalus, then medial temporal atrophy, then white matter disease and microbleeds, then atrophy pattern. [[53]](#r53)
-- Medial temporal atrophy: Scheltens visual score 0–4, from CSF space width and hippocampal height. [[53]](#r53)
-- Progressive supranuclear palsy: midbrain atrophy — hummingbird sign (sagittal), Mickey Mouse sign (axial). [[54]](#r54)
-- MSA-C: “hot cross bun” sign in up to 80%, but also seen in spinocerebellar ataxia. [[54]](#r54)
-- Dementia with Lewy bodies: loss of the swallow tail sign (nigrosome-1) on SWI. [[54]](#r54)
+- McDonald 2024: optic nerve becomes the fifth location; central vein sign and paramagnetic rim lesions can support diagnosis. [[57]](#r57)
+- Dementia MRI: first exclude focal lesions and hydrocephalus, then medial temporal atrophy, then white matter disease and microbleeds, then atrophy pattern. [[58]](#r58)
+- Medial temporal atrophy: Scheltens visual score 0–4, from CSF space width and hippocampal height. [[58]](#r58)
+- Progressive supranuclear palsy: midbrain atrophy — hummingbird sign (sagittal), Mickey Mouse sign (axial). [[59]](#r59)
+- MSA-C: “hot cross bun” sign in up to 80%, but also seen in spinocerebellar ataxia. [[59]](#r59)
+- Dementia with Lewy bodies: loss of the swallow tail sign (nigrosome-1) on SWI. [[59]](#r59)
 
 ### ARIA monitoring
 
-- ARIA monitoring (ASNR 2025), 3 key sequences: T2* GRE for ARIA-H, 2D or 3D T2 FLAIR for ARIA-E, DWI to differentiate ARIA-E from acute ischemia. [[55]](#r55) Keep the protocol standardized across follow-up. [[55]](#r55)
+- ARIA monitoring (ASNR 2025), 3 key sequences: T2* GRE for ARIA-H, 2D or 3D T2 FLAIR for ARIA-E, DWI to differentiate ARIA-E from acute ischemia. [[60]](#r60) Keep the protocol standardized across follow-up. [[60]](#r60)
 
 | Finding | What to separate it from |
 |---|---|
@@ -265,16 +345,16 @@ Patients without other first-line treatment [[48]](#r48)
 | ARIA-H, microbleed | Vessel flow voids, calcification, cavernous malformation, axonal injury |
 | ARIA-H, superficial siderosis | Subarachnoid hemorrhage, trauma, previous subdural hematoma |
 
-Japanese MRI guideline 2025 [[56]](#r56)
+Japanese MRI guideline 2025 [[61]](#r61)
 
-- T2 FLAIR and T2* GRE (or SWI) are essential at every visit. [[56]](#r56) MR angiography and coronal T2 are recommended at baseline. [[56]](#r56)
-- Recent gadolinium, oxygen, motion and metal can cause false FLAIR signal in the sulci. [[56]](#r56)
+- T2 FLAIR and T2* GRE (or SWI) are essential at every visit. [[61]](#r61) MR angiography and coronal T2 are recommended at baseline. [[61]](#r61)
+- Recent gadolinium, oxygen, motion and metal can cause false FLAIR signal in the sulci. [[61]](#r61)
 
 ### Amyloid PET
 
-- Negative: uptake stays in white matter, so gray–white contrast is preserved. [[57]](#r57) Positive: cortical uptake equals or exceeds white matter and the contrast is lost. [[57]](#r57)
-- Use for objectively confirmed cognitive impairment with uncertain cause. [[57]](#r57) Do not use to grade dementia severity or to test unimpaired people. [[57]](#r57)
-- Amyloid is common in older unimpaired adults, so positive predictive value falls with age. [[57]](#r57)
+- Negative: uptake stays in white matter, so gray–white contrast is preserved. [[62]](#r62) Positive: cortical uptake equals or exceeds white matter and the contrast is lost. [[62]](#r62)
+- Use for objectively confirmed cognitive impairment with uncertain cause. [[62]](#r62) Do not use to grade dementia severity or to test unimpaired people. [[62]](#r62)
+- Amyloid is common in older unimpaired adults, so positive predictive value falls with age. [[62]](#r62)
 
 ### FDG PET patterns
 
@@ -285,13 +365,13 @@ Japanese MRI guideline 2025 [[56]](#r56)
 | Dementia with Lewy bodies | Occipital, with relative sparing of the posterior cingulate (cingulate island sign) |
 | Behavioral variant frontotemporal dementia | Frontal, with preserved posterior cingulate and parietal lobe |
 
-Typical FDG PET patterns [[58]](#r58)
+Typical FDG PET patterns [[63]](#r63)
 
 
 ### Choosing the test
 
 - ACR 2024: the dementia criteria now include mild cognitive impairment, rapidly progressive dementia, and imaging before and after anti-amyloid therapy. [[10]](#r10)
-- Dementia with Lewy bodies: an international Delphi guideline states when dopaminergic imaging and cardiac MIBG are useful, and how comorbidities and drugs affect them. [[59]](#r59)
+- Dementia with Lewy bodies: an international Delphi guideline states when dopaminergic imaging and cardiac MIBG are useful, and how comorbidities and drugs affect them. [[64]](#r64)
 
 <a id="nb-ms"></a>
 
@@ -306,7 +386,7 @@ Typical FDG PET patterns [[58]](#r58)
 | AQP4-IgG NMOSD | Optic chiasm and tract, area postrema, hypothalamus; longitudinally extensive cord lesion (≥3 segments); bright spotty cord lesions |
 | MOGAD | Bilateral optic neuritis with perineural enhancement; conus involvement, H-sign; “fluffy” poorly defined lesions that may resolve |
 
-[[60]](#r60)[[61]](#r61)[[62]](#r62)
+[[65]](#r65)[[66]](#r66)[[67]](#r67)
 
 
 ### MRI in the 2024 McDonald criteria (MAGNIMS–CMSC–NAIMS)
@@ -318,22 +398,22 @@ Typical FDG PET patterns [[58]](#r58)
 
 ### Protocol
 
-- French OFSEP core brain protocol: isotropic 1 mm³ fat-suppressed 3D FLAIR, DWI with ADC, and a 3D susceptibility sequence. [[63]](#r63) Add post-contrast 3D T1 spin echo at diagnosis. [[63]](#r63)
-- Follow-up: repeat the same 3D FLAIR and keep gadolinium for targeted indications. [[63]](#r63)
+- French OFSEP core brain protocol: isotropic 1 mm³ fat-suppressed 3D FLAIR, DWI with ADC, and a 3D susceptibility sequence. [[68]](#r68) Add post-contrast 3D T1 spin echo at diagnosis. [[68]](#r68)
+- Follow-up: repeat the same 3D FLAIR and keep gadolinium for targeted indications. [[68]](#r68)
 
 ### NMOSD and MOGAD
 
-- Cord lesions are short and peripheral in MS and longitudinally extensive in NMOSD (ACR 2026). [[64]](#r64)
-- NMOSD (Latin American consensus 2026): brain and cord MRI at diagnosis, plus orbital MRI when optic neuritis is suspected. [[65]](#r65) Contrast is not needed routinely in stable patients. [[65]](#r65)
-- MOGAD needs compatible clinical and MRI features plus MOG antibodies on a cell-based assay. [[66]](#r66) Relapses occur in 40–80%. [[66]](#r66)
-- MAGNIMS 2026 gives core and optional sequences for both diseases, with timing for attacks, pseudo-relapses and recovery. [[67]](#r67)
+- Cord lesions are short and peripheral in MS and longitudinally extensive in NMOSD (ACR 2026). [[69]](#r69)
+- NMOSD (Latin American consensus 2026): brain and cord MRI at diagnosis, plus orbital MRI when optic neuritis is suspected. [[70]](#r70) Contrast is not needed routinely in stable patients. [[70]](#r70)
+- MOGAD needs compatible clinical and MRI features plus MOG antibodies on a cell-based assay. [[71]](#r71) Relapses occur in 40–80%. [[71]](#r71)
+- MAGNIMS 2026 gives core and optional sequences for both diseases, with timing for attacks, pseudo-relapses and recovery. [[72]](#r72)
 
 ### Leukodystrophies
 
-- X-linked adrenoleukodystrophy: confluent T2 hyperintensity in the parieto-occipital white matter and corpus callosum. [[68]](#r68)
-- Alexander disease: extensive frontal white matter abnormality with a periventricular rim, basal ganglia, thalamic and brainstem changes. [[68]](#r68)
-- Metachromatic leukodystrophy (arylsulfatase A deficiency) can show a tigroid or leopard-skin pattern. [[68]](#r68)
-- Canavan disease: T2 hyperintensity involves the subcortical U-fibers. [[68]](#r68)
+- X-linked adrenoleukodystrophy: confluent T2 hyperintensity in the parieto-occipital white matter and corpus callosum. [[73]](#r73)
+- Alexander disease: extensive frontal white matter abnormality with a periventricular rim, basal ganglia, thalamic and brainstem changes. [[73]](#r73)
+- Metachromatic leukodystrophy (arylsulfatase A deficiency) can show a tigroid or leopard-skin pattern. [[73]](#r73)
+- Canavan disease: T2 hyperintensity involves the subcortical U-fibers. [[73]](#r73)
 
 <a id="nb-epi"></a>
 
@@ -341,30 +421,30 @@ Typical FDG PET patterns [[58]](#r58)
 
 ### Epilepsy MRI
 
-- Use coronal sequences perpendicular to the long axis of the hippocampus to show mesial temporal sclerosis. [[69]](#r69)
-- Hippocampal sclerosis: T2 hyperintensity and hippocampal atrophy; the fornix and mammillary body may also be atrophic. [[69]](#r69)
-- Focal cortical dysplasia: cortical thickening, blurred gray–white junction and T2/FLAIR hyperintensity. [[69]](#r69) A wedge-shaped tail toward the ventricle is the transmantle sign. [[69]](#r69)
-- 3 T MRI is preferable in refractory epilepsy with a negative or equivocal 1.5 T scan. [[69]](#r69)
+- Use coronal sequences perpendicular to the long axis of the hippocampus to show mesial temporal sclerosis. [[74]](#r74)
+- Hippocampal sclerosis: T2 hyperintensity and hippocampal atrophy; the fornix and mammillary body may also be atrophic. [[74]](#r74)
+- Focal cortical dysplasia: cortical thickening, blurred gray–white junction and T2/FLAIR hyperintensity. [[74]](#r74) A wedge-shaped tail toward the ventricle is the transmantle sign. [[74]](#r74)
+- 3 T MRI is preferable in refractory epilepsy with a negative or equivocal 1.5 T scan. [[74]](#r74)
 
 ### When to image
 
-- ESNR: perform MRI in adults and children with recent epilepsy of unknown cause, or with a first seizure and negative CT. [[70]](#r70)
-- Before surgery, an MRI abnormality counts as epileptogenic only if it matches the electrical pattern, semiology or other imaging. [[70]](#r70)
-- Infants aged 1–24 months with new epilepsy (ILAE 2026): MRI was abnormal in 438 of 753 (58.2%). [[71]](#r71)
+- ESNR: perform MRI in adults and children with recent epilepsy of unknown cause, or with a first seizure and negative CT. [[75]](#r75)
+- Before surgery, an MRI abnormality counts as epileptogenic only if it matches the electrical pattern, semiology or other imaging. [[75]](#r75)
+- Infants aged 1–24 months with new epilepsy (ILAE 2026): MRI was abnormal in 438 of 753 (58.2%). [[76]](#r76)
 
 ### Malformations of cortical development
 
-- Lissencephaly: thickened cortex with gyration ranging from absent to reduced. [[72]](#r72)
-- Polymicrogyria: multiple small gyri, or a thick bumpy or paradoxically smooth surface. [[72]](#r72) In unmyelinated brain it looks thin and bumpy (2–3 mm); after myelination it looks thicker (5–8 mm). [[72]](#r72)
-- Schizencephaly: a transhemispheric cleft bordered by polymicrogyric cortex, with open or closed lips. [[72]](#r72)
-- Heterotopia: nodules isointense to gray matter on T1 and T2 along the ventricle, or a subcortical band beneath the cortex. [[72]](#r72)
-- Hemimegalencephaly: overgrowth of one entire or almost entire hemisphere. [[72]](#r72)
+- Lissencephaly: thickened cortex with gyration ranging from absent to reduced. [[77]](#r77)
+- Polymicrogyria: multiple small gyri, or a thick bumpy or paradoxically smooth surface. [[77]](#r77) In unmyelinated brain it looks thin and bumpy (2–3 mm); after myelination it looks thicker (5–8 mm). [[77]](#r77)
+- Schizencephaly: a transhemispheric cleft bordered by polymicrogyric cortex, with open or closed lips. [[77]](#r77)
+- Heterotopia: nodules isointense to gray matter on T1 and T2 along the ventricle, or a subcortical band beneath the cortex. [[77]](#r77)
+- Hemimegalencephaly: overgrowth of one entire or almost entire hemisphere. [[77]](#r77)
 
 ### Tuberous sclerosis: brain
 
-- Cortical tubers, radial migration lines, subependymal nodules and subependymal giant cell astrocytoma (SEGA). [[73]](#r73)
-- SEGA versus nodule: >1 cm, growing, vividly enhancing, near the foramen of Monro. [[73]](#r73)
-- Brain MRI at diagnosis, then every 1–3 years until age 25 to look for SEGA. [[73]](#r73)
+- Cortical tubers, radial migration lines, subependymal nodules and subependymal giant cell astrocytoma (SEGA). [[78]](#r78)
+- SEGA versus nodule: >1 cm, growing, vividly enhancing, near the foramen of Monro. [[78]](#r78)
+- Brain MRI at diagnosis, then every 1–3 years until age 25 to look for SEGA. [[78]](#r78)
 
 <a id="nb-ped"></a>
 
@@ -372,9 +452,9 @@ Typical FDG PET patterns [[58]](#r58)
 
 ### Hypoxic-ischemic encephalopathy MRI
 
-- Basal ganglia–thalamus pattern: acute profound hypoxia (abruption, cord prolapse, uterine rupture); predicts severe motor disability. [[74]](#r74)
-- Watershed/white matter pattern: partial, prolonged hypoxia. [[74]](#r74)
-- DWI is most abnormal at days 3–5. [[74]](#r74) It underestimates on day 1 and during pseudonormalization (days 6–8 without cooling, 11–12 with hypothermia). [[74]](#r74)
+- Basal ganglia–thalamus pattern: acute profound hypoxia (abruption, cord prolapse, uterine rupture); predicts severe motor disability. [[79]](#r79)
+- Watershed/white matter pattern: partial, prolonged hypoxia. [[79]](#r79)
+- DWI is most abnormal at days 3–5. [[79]](#r79) It underestimates on day 1 and during pseudonormalization (days 6–8 without cooling, 11–12 with hypothermia). [[79]](#r79)
 
 ### Neonatal brain and birth injury
 
@@ -386,10 +466,10 @@ Typical FDG PET patterns [[58]](#r58)
 | Grade 3 | With ventricular dilation |
 | Venous infarct (PHI) | Periventricular, fan-shaped, usually unilateral parenchymal venous infarct; formerly grade 4 |
 
-[[75]](#r75)
+[[80]](#r80)
 
-- About 90% of germinal matrix–intraventricular hemorrhages are identifiable by 72 h of life. [[76]](#r76) Follow the ventricular index and anterior horn width. [[76]](#r76)
-- Scalp swelling after birth: caput succedaneum, subgaleal hemorrhage or cephalohematoma. [[77]](#r77) Subgaleal bleeding can cause major blood loss. [[77]](#r77)
+- About 90% of germinal matrix–intraventricular hemorrhages are identifiable by 72 h of life. [[81]](#r81) Follow the ventricular index and anterior horn width. [[81]](#r81)
+- Scalp swelling after birth: caput succedaneum, subgaleal hemorrhage or cephalohematoma. [[82]](#r82) Subgaleal bleeding can cause major blood loss. [[82]](#r82)
 
 ### Chiari malformations
 
@@ -402,10 +482,10 @@ Typical FDG PET patterns [[58]](#r58)
 | II | Tonsils, cerebellum, brainstem and fourth ventricle descend; tectal beaking, towering cerebellum, hydrocephalus; myelomeningocele in >90% |
 | III | Type II features plus low occipital or high cervical encephalocele |
 
-Chiari malformations on MRI [[78]](#r78)[[79]](#r79)
+Chiari malformations on MRI [[83]](#r83)[[84]](#r84)
 
-- Tonsillar descent &lt;5 mm without other findings is called low-lying tonsils. [[78]](#r78)
-- Tonsillar crowding impedes CSF flow at the foramen magnum; phase-contrast MRI can study this. [[79]](#r79)
+- Tonsillar descent &lt;5 mm without other findings is called low-lying tonsils. [[83]](#r83)
+- Tonsillar crowding impedes CSF flow at the foramen magnum; phase-contrast MRI can study this. [[84]](#r84)
 
 ### Cystic posterior fossa malformations
 
@@ -416,46 +496,84 @@ Chiari malformations on MRI [[78]](#r78)[[79]](#r79)
 | Intermediate | Reduced area and/or wider angle | 25–45° |
 | Dandy-Walker malformation | Reduced area | >45° |
 
-Grouping by vermis size and angle [[80]](#r80)
+Grouping by vermis size and angle [[85]](#r85)
 
-- Dandy-Walker malformation, vermian hypoplasia and Blake pouch remnant form a continuum. [[81]](#r81) The tegmentovermian angle is largest in Dandy-Walker malformation (mean 109.5°, versus 52.13° and 32.1°). [[81]](#r81)
-- Other cystic posterior fossa conditions to separate: mega cisterna magna and arachnoid cyst. [[80]](#r80)
+- Dandy-Walker malformation, vermian hypoplasia and Blake pouch remnant form a continuum. [[86]](#r86) The tegmentovermian angle is largest in Dandy-Walker malformation (mean 109.5°, versus 52.13° and 32.1°). [[86]](#r86)
+- Other cystic posterior fossa conditions to separate: mega cisterna magna and arachnoid cyst. [[85]](#r85)
 
 ### Posterior fossa tumors
 
-- Medulloblastoma has a lower ADC ratio than ependymoma, pilocytic astrocytoma and diffuse intrinsic pontine glioma. [[82]](#r82)
+- Medulloblastoma has a lower ADC ratio than ependymoma, pilocytic astrocytoma and diffuse intrinsic pontine glioma. [[87]](#r87)
 
 ### Neurofibromatosis type 1
 
-- Imaging-related features in the diagnostic criteria: neurofibroma, optic pathway glioma, sphenoid dysplasia, and anterolateral bowing or pseudarthrosis of a long bone. [[83]](#r83)
+- Imaging-related features in the diagnostic criteria: neurofibroma, optic pathway glioma, sphenoid dysplasia, and anterolateral bowing or pseudarthrosis of a long bone. [[88]](#r88)
 
 ### Headache and contrast (ESNR)
 
-- Do not image children with primary headache or low-risk mild head injury. [[84]](#r84) If imaging is needed, prefer techniques without radiation or sedation. [[84]](#r84)
-- Decide on gadolinium case by case and consider unenhanced alternatives. [[85]](#r85)
+- Do not image children with primary headache or low-risk mild head injury. [[89]](#r89) If imaging is needed, prefer techniques without radiation or sedation. [[89]](#r89)
+- Decide on gadolinium case by case and consider unenhanced alternatives. [[90]](#r90)
 
 ### Suspected abuse and cerebral palsy
 
-- Under 24 months (ACR 2025): skeletal survey and non-contrast head CT are usually appropriate even without apparent injury. [[86]](#r86) If the first survey is negative, repeat it after about 2 weeks. [[86]](#r86)
-- Suspected abusive head trauma in infants: skeletal survey for all, repeated at about 2 weeks for most. [[87]](#r87)
-- Metaphyseal corner fractures are highly specific; subdural hemorrhage, retinal hemorrhage and bridging vein injury are the main head findings. [[87]](#r87)
-- Infants at high risk of cerebral palsy: brain MRI is the preferred test (ORITEL 2026). [[88]](#r88)
+- Under 24 months (ACR 2025): skeletal survey and non-contrast head CT are usually appropriate even without apparent injury. [[91]](#r91) If the first survey is negative, repeat it after about 2 weeks. [[91]](#r91)
+- Suspected abusive head trauma in infants: skeletal survey for all, repeated at about 2 weeks for most. [[92]](#r92)
+- Metaphyseal corner fractures are highly specific; subdural hemorrhage, retinal hemorrhage and bridging vein injury are the main head findings. [[92]](#r92)
+- Infants at high risk of cerebral palsy: brain MRI is the preferred test (ORITEL 2026). [[93]](#r93)
 
 <a id="nb-inf"></a>
 
 ## 腦｜感染與發炎 Infection and inflammation
 
+### Pattern of enhancement and diffusion
+
+
+| Lesion | MRI pattern |
+|---|---|
+| Pyogenic abscess | Restricted center with a rim; “dual rim sign” on T2 or SWI in about 75% (dark outer, bright inner); perfusion not raised |
+| Ventriculitis | Restricted debris in the ventricles, with linear ependymal enhancement |
+| Tuberculous meningitis | Thick basal cistern enhancement, hydrocephalus, infarcts |
+| Noncaseating tuberculoma | Dark on T1 and T2, homogeneous enhancement |
+| Caseating tuberculoma | Bright T2 center with rim enhancement |
+| Miliary tuberculosis | 2–5 mm T2-dark enhancing nodules with edema |
+| CMV | Linear or dotted periventricular restricted diffusion |
+
+[[94]](#r94)
+
+- Dual rim plus low perfusion separates abscess from high-grade glioma. [[94]](#r94) Leptomeningeal enhancement is present in only about half of meningitis; always consider carcinomatosis. [[94]](#r94)
+
+### Encephalitis by location
+
+
+| Location | Think of |
+|---|---|
+| Medial temporal, insula and inferior frontal, asymmetric; cortical restriction | Herpes simplex |
+| Hippocampi and amygdalae, subtle at first; after marrow transplant | HHV-6 |
+| Basal ganglia and thalami | EBV or flavivirus |
+| Basal ganglia “bubbles” | Cryptococcal gelatinous pseudocysts |
+| Dorsal pons and medulla | Enterovirus rhombencephalitis |
+
+[[94]](#r94)[[95]](#r95)
+
+- Anti-NMDA receptor encephalitis: brain MRI is normal in about half of patients. [[96]](#r96) Use imaging to exclude mimics and to search for an underlying tumor. [[96]](#r96)
+- Congenital CMV: anterior temporal cysts, peritrigonal white matter change, periventricular calcification and polymicrogyria. [[95]](#r95)
+
+### Invasive fungal sinusitis reaching the brain
+
+- Mucormycosis: non-enhancing “black turbinate”, T2-dark sinus contents and infiltrated fat behind the maxillary antrum. [[97]](#r97) Bone destruction is seen in only about 40%, so intact bone does not exclude it. [[97]](#r97)
+- Check the pterygopalatine fossa, orbital apex, cavernous sinus and carotid flow void. [[97]](#r97) The black turbinate sign is not specific; normal turbinate tissue can mimic it but fills in on later images. [[97]](#r97)
+
 ### Infection and encephalitis
 
-- DWI of a ring-enhancing mass: pyogenic abscess cavities were all bright, cystic or necrotic tumors all dark, in one series. [[89]](#r89)
-- Herpes simplex encephalitis in adults: temporal and frontal lobes, usually HSV-1. [[90]](#r90) Japanese encephalitis: bilateral thalamic T2/FLAIR hyperintensity, sometimes hemorrhagic. [[90]](#r90)
-- Autoimmune encephalitis: findings vary, but limbic involvement should raise the possibility. [[91]](#r91)
+- DWI of a ring-enhancing mass: pyogenic abscess cavities were all bright, cystic or necrotic tumors all dark, in one series. [[98]](#r98)
+- Herpes simplex encephalitis in adults: temporal and frontal lobes, usually HSV-1. [[99]](#r99) Japanese encephalitis: bilateral thalamic T2/FLAIR hyperintensity, sometimes hemorrhagic. [[99]](#r99)
+- Autoimmune encephalitis: findings vary, but limbic involvement should raise the possibility. [[100]](#r100)
 
 ### Guidelines
 
-- Brain abscess (ESCMID 2023): MRI is recommended for diagnosis. [[92]](#r92) In patients without severe disease, antibiotics may wait for aspiration or excision if it can be done within about 24 hours. [[92]](#r92)
-- Neurosarcoidosis (UK 2026): exclude mimics and assess systemic disease before treatment. [[93]](#r93) Corticosteroids are first line, with early TNF-α inhibition in severe or high-risk disease. [[93]](#r93)
-- Encephalitis (UK Joint Societies 2026): separate adult and child guidelines now cover both infectious and autoimmune causes. [[94]](#r94)[[95]](#r95)
+- Brain abscess (ESCMID 2023): MRI is recommended for diagnosis. [[101]](#r101) In patients without severe disease, antibiotics may wait for aspiration or excision if it can be done within about 24 hours. [[101]](#r101)
+- Neurosarcoidosis (UK 2026): exclude mimics and assess systemic disease before treatment. [[102]](#r102) Corticosteroids are first line, with early TNF-α inhibition in severe or high-risk disease. [[102]](#r102)
+- Encephalitis (UK Joint Societies 2026): separate adult and child guidelines now cover both infectious and autoimmune causes. [[103]](#r103)[[104]](#r104)
 
 <a id="nb-csf"></a>
 
@@ -463,20 +581,20 @@ Grouping by vermis size and angle [[80]](#r80)
 
 ### NPH, IIH, PRES and RCVS
 
-- Idiopathic normal pressure hydrocephalus: Evans index ≥0.3; callosal angle roughly &lt;90°, versus brain atrophy. [[96]](#r96)
-- DESH: wide Sylvian fissures with tight sulci at the high convexity. [[96]](#r96)
-- Idiopathic intracranial hypertension: empty sella, flattened posterior globe, distended optic nerve sheath, transverse sinus stenosis. [[97]](#r97)
-- PRES: typically symmetric parietal and occipital vasogenic edema. [[98]](#r98) Atypical forms involve the brainstem, deep gray matter or cord; cytotoxic edema and hemorrhage are complications. [[98]](#r98)
-- RCVS: beaded medium-to-large arteries, often with small convexity subarachnoid hemorrhage. [[99]](#r99) Angiography can be normal in the first 4–5 days; diagnosis is often confirmed when it resolves within 1–3 months. [[99]](#r99)
+- Idiopathic normal pressure hydrocephalus: Evans index ≥0.3; callosal angle roughly &lt;90°, versus brain atrophy. [[105]](#r105)
+- DESH: wide Sylvian fissures with tight sulci at the high convexity. [[105]](#r105)
+- Idiopathic intracranial hypertension: empty sella, flattened posterior globe, distended optic nerve sheath, transverse sinus stenosis. [[106]](#r106)
+- PRES: typically symmetric parietal and occipital vasogenic edema. [[107]](#r107) Atypical forms involve the brainstem, deep gray matter or cord; cytotoxic edema and hemorrhage are complications. [[107]](#r107)
+- RCVS: beaded medium-to-large arteries, often with small convexity subarachnoid hemorrhage. [[108]](#r108) Angiography can be normal in the first 4–5 days; diagnosis is often confirmed when it resolves within 1–3 months. [[108]](#r108)
 
 ### Hydrocephalus in children (ACR 2026)
 
-- Open fontanelle: cranial ultrasound gives a rapid view of ventricular size. [[100]](#r100)
-- MRI is generally preferred to show ventricular size and the site of obstruction; rapid MRI may avoid sedation. [[100]](#r100) Use non-contrast CT when speed matters or MRI is not feasible. [[100]](#r100)
+- Open fontanelle: cranial ultrasound gives a rapid view of ventricular size. [[109]](#r109)
+- MRI is generally preferred to show ventricular size and the site of obstruction; rapid MRI may avoid sedation. [[109]](#r109) Use non-contrast CT when speed matters or MRI is not feasible. [[109]](#r109)
 
 ### Spontaneous intracranial hypotension
 
-- First-line imaging: brain MRI with contrast and whole-spine MRI. [[101]](#r101) Normal MRI does not exclude it. [[101]](#r101)
+- First-line imaging: brain MRI with contrast and whole-spine MRI. [[110]](#r110) Normal MRI does not exclude it. [[110]](#r110)
 
 | Brain MRI sign | Bern score |
 |---|---|
@@ -487,11 +605,11 @@ Grouping by vermis size and angle [[80]](#r80)
 | Prepontine cistern ≤5 mm | 1 |
 | Mamillopontine distance ≤6.5 mm | 1 |
 
-Bern score: ≤2 low, 3–4 intermediate, ≥5 high probability of a spinal CSF leak [[102]](#r102)
+Bern score: ≤2 low, 3–4 intermediate, ≥5 high probability of a spinal CSF leak [[111]](#r111)
 
-- Spinal longitudinal extradural fluid suggests a ventral dural tear: use prone dynamic myelography. [[102]](#r102)[[103]](#r103)
-- No extradural fluid: use lateral decubitus myelography to look for a CSF-venous fistula. [[102]](#r102)[[103]](#r103)
-- First-line treatment is a non-targeted epidural blood patch. [[101]](#r101)
+- Spinal longitudinal extradural fluid suggests a ventral dural tear: use prone dynamic myelography. [[111]](#r111)[[112]](#r112)
+- No extradural fluid: use lateral decubitus myelography to look for a CSF-venous fistula. [[111]](#r111)[[112]](#r112)
+- First-line treatment is a non-targeted epidural blood patch. [[110]](#r110)
 
 <a id="nb-tbi"></a>
 
@@ -514,44 +632,80 @@ Bern score: ≤2 low, 3–4 intermediate, ≥5 high probability of a spinal CSF 
 | Contusion | Small high-attenuation foci in gyral crests, often with edema | Inferior frontal and anterior temporal lobes |
 | Diffuse axonal injury | Often subtle: punctate high-density or low-attenuation foci | Gray–white junction, corpus callosum, brainstem |
 
-Traumatic brain lesions on non-contrast CT [[104]](#r104)
+Traumatic brain lesions on non-contrast CT [[113]](#r113)
 
-- Epidural hematoma is commonly associated with skull fracture and arterial bleeding, such as the middle meningeal artery. [[105]](#r105) Subdural hematoma is commonly caused by shearing of bridging veins. [[105]](#r105)
-- Diffuse axonal injury: non-contrast CT has low sensitivity. [[104]](#r104) Gradient-echo MRI shows small hemorrhages and DWI is most sensitive acutely. [[104]](#r104)
-- About 25–45% of contusions enlarge over time. [[104]](#r104)
-- Subfalcine herniation: midline shift, compressed ipsilateral ventricle, dilated contralateral ventricle. [[104]](#r104) Descending transtentorial herniation: effaced ambient and suprasellar cisterns. [[104]](#r104) Tonsillar herniation: effaced cisterna magna. [[104]](#r104)
+- Epidural hematoma is commonly associated with skull fracture and arterial bleeding, such as the middle meningeal artery. [[114]](#r114) Subdural hematoma is commonly caused by shearing of bridging veins. [[114]](#r114)
+- Diffuse axonal injury: non-contrast CT has low sensitivity. [[113]](#r113) Gradient-echo MRI shows small hemorrhages and DWI is most sensitive acutely. [[113]](#r113)
+- About 25–45% of contusions enlarge over time. [[113]](#r113)
+- Subfalcine herniation: midline shift, compressed ipsilateral ventricle, dilated contralateral ventricle. [[113]](#r113) Descending transtentorial herniation: effaced ambient and suprasellar cisterns. [[113]](#r113) Tonsillar herniation: effaced cisterna magna. [[113]](#r113)
 
 ### Severe head injury in pregnancy (EANS/WSES 2026)
 
-- Severe isolated TBI, acute or life-threatening phase: brain CT without delay, with or without contrast, using a dose-minimizing protocol. [[106]](#r106) Do not shield the abdomen; with modern scanners this can paradoxically increase maternal and fetal dose. [[106]](#r106)
-- Non-acute phase: consider non-contrast brain MRI rather than CT. [[106]](#r106) Avoid gadolinium unless there is no alternative study and waiting until after delivery would directly harm mother or fetus. [[106]](#r106)
+- Severe isolated TBI, acute or life-threatening phase: brain CT without delay, with or without contrast, using a dose-minimizing protocol. [[115]](#r115) Do not shield the abdomen; with modern scanners this can paradoxically increase maternal and fetal dose. [[115]](#r115)
+- Non-acute phase: consider non-contrast brain MRI rather than CT. [[115]](#r115) Avoid gadolinium unless there is no alternative study and waiting until after delivery would directly harm mother or fetus. [[115]](#r115)
 
 ### Reporting (NIH-NINDS 2025)
 
-- An imaging working group recommends updated definitions of key findings and structured reporting, within a classification meant to replace grouping by Glasgow Coma Scale alone. [[107]](#r107)
+- An imaging working group recommends updated definitions of key findings and structured reporting, within a classification meant to replace grouping by Glasgow Coma Scale alone. [[116]](#r116)
 
 <a id="ns-degen"></a>
 
 ## 脊｜退化與背痛 Degenerative spine and back pain
 
+### MRI report checklist
+
+
+| Item | How to describe it |
+|---|---|
+| Alignment | Spondylolisthesis: Meyerding grade; isthmic or degenerative |
+| Disc | Bulge when >25% of the circumference; otherwise protrusion, extrusion or sequestration, with migration |
+| Site | Central, paramedian, foraminal or extraforaminal |
+| Ligamentum flavum | Report if >4 mm or if it adds to stenosis |
+| Canal stenosis grade 1 | Reduced sac; rootlets still separate |
+| Canal stenosis grade 2 | Rootlets aggregated; some CSF remains |
+| Canal stenosis grade 3 | Rootlets form one bundle with no CSF |
+
+Italian position paper; lumbar grades shown [[117]](#r117)
+
+- Cervical or thoracic grade 3: more than 50% loss of surrounding CSF with cord compression and signal change. [[117]](#r117)
+- Indirect signs of instability on supine MRI: facet fluid, synovial cyst, interspinous fluid, facet hypertrophy and disc vacuum. [[118]](#r118)
+- Lumbar flexion–extension radiographs: 10° of rotation or 4 mm of translation is the usual threshold for instability. [[118]](#r118)
+
+| Modic type | T1 | T2 | Meaning |
+|---|---|---|---|
+| 1 | Low | High | Edema; may enhance |
+| 2 | High | Iso to high | Fatty marrow |
+| 3 | Low | Low | Sclerosis |
+
+[[118]](#r118)
+
+
+### Postoperative lumbar spine
+
+- Recurrent disc: central non-enhancement with a rim of enhancement on early images. [[119]](#r119) Scar enhances throughout; do not delay the post-contrast scan, because contrast diffuses into the disc. [[119]](#r119)
+- Nerve root enhancement is common early and is abnormal only beyond 6 months. [[119]](#r119) Endplate edema and posterior disc enhancement can also be normal. [[119]](#r119)
+- Infection: T2 signal through the whole disc, not only at the curettage site, and increasing on follow-up. [[119]](#r119)
+- Pseudarthrosis: T1-dark and T2-bright signal between graft and vertebra for more than 6 months. [[119]](#r119) Cage subsidence means >3 mm through the endplate. [[119]](#r119)
+- Metal artifact: scan at 1.5 T; titanium causes less artifact than stainless steel or cobalt–chrome. [[119]](#r119)
+
 ### Who needs imaging
 
-- Low back pain (ACR 2021): uncomplicated acute pain or radiculopathy needs no imaging. [[108]](#r108) Consider it after 6 weeks of failed treatment, or with red flags for cauda equina syndrome, cancer, fracture or infection. [[108]](#r108)
-- Thoracic back pain (ACR 2024): the same 6-week rule applies. [[109]](#r109) Image early with cancer, infection, immunosuppression, trauma, myelopathy or previous thoracic fusion. [[109]](#r109)
-- Nonspecific neck pain (German guideline 2025): imaging should generally not be performed without warning signs. [[110]](#r110)
-- Children: imaging rarely helps in transient back pain with a normal examination. [[111]](#r111) Image promptly if infection or tumor is suspected. [[111]](#r111)
+- Low back pain (ACR 2021): uncomplicated acute pain or radiculopathy needs no imaging. [[120]](#r120) Consider it after 6 weeks of failed treatment, or with red flags for cauda equina syndrome, cancer, fracture or infection. [[120]](#r120)
+- Thoracic back pain (ACR 2024): the same 6-week rule applies. [[121]](#r121) Image early with cancer, infection, immunosuppression, trauma, myelopathy or previous thoracic fusion. [[121]](#r121)
+- Nonspecific neck pain (German guideline 2025): imaging should generally not be performed without warning signs. [[122]](#r122)
+- Children: imaging rarely helps in transient back pain with a normal examination. [[123]](#r123) Image promptly if infection or tumor is suspected. [[123]](#r123)
 
 ### Terminology
 
-- Lumbar disc disease: use the consensus nomenclature, version 2.0. [[112]](#r112)
+- Lumbar disc disease: use the consensus nomenclature, version 2.0. [[124]](#r124)
 
 ### Sacroiliac joint pain
 
-- Multisociety guideline 2025: evidence for imaging as a diagnostic test is unclear or negative. [[113]](#r113) Intra-articular injection can diagnose intra-articular pain but not extra-articular pain. [[113]](#r113)
+- Multisociety guideline 2025: evidence for imaging as a diagnostic test is unclear or negative. [[125]](#r125) Intra-articular injection can diagnose intra-articular pain but not extra-articular pain. [[125]](#r125)
 
 ### Advanced techniques (ASSR 2026)
 
-- Advanced spine imaging may not be necessary for routine back pain. [[114]](#r114) It can help with complex diagnosis and interventional planning. [[114]](#r114)
+- Advanced spine imaging may not be necessary for routine back pain. [[126]](#r126) It can help with complex diagnosis and interventional planning. [[126]](#r126)
 
 <a id="ns-trauma"></a>
 
@@ -559,29 +713,61 @@ Traumatic brain lesions on non-contrast CT [[104]](#r104)
 
 ### First test
 
-- Acute spinal trauma (ACR AC, 2024 update): CT is generally first line — fast, accurate, easily accessible. [[115]](#r115)
-- AO Spine 2026: CT and MRI are strongly recommended as the standard for imaging cervical spine injury. [[116]](#r116)
-- Children: a German consensus algorithm uses the pediatric Glasgow Coma Scale to assign three pathways, then age, mechanism and examination. [[117]](#r117)
+- Acute spinal trauma (ACR AC, 2024 update): CT is generally first line — fast, accurate, easily accessible. [[127]](#r127)
+- AO Spine 2026: CT and MRI are strongly recommended as the standard for imaging cervical spine injury. [[128]](#r128)
+- Children: a German consensus algorithm uses the pediatric Glasgow Coma Scale to assign three pathways, then age, mechanism and examination. [[129]](#r129)
 
 ### Cervical spine trauma
 
-- Basion–dens interval >10 mm in adults or >12 mm in children suggests atlanto-occipital injury. [[118]](#r118)
-- Jefferson fracture: C1 burst from axial loading. [[119]](#r119) Hangman’s fracture may be stable if displaced &lt;3 mm, angled &lt;15° and the C2–3 disc space is normal. [[119]](#r119)
-- Flexion teardrop fracture disrupts all supporting ligaments and is highly unstable. [[120]](#r120) Bilateral facet dislocation is the most severe flexion–distraction injury. [[120]](#r120)
-- An os odontoideum has a corticated convex margin and a rounded, hypertrophied anterior C1 arch. [[118]](#r118) A type II dens fracture has a flat, sharp, uncorticated margin. [[118]](#r118)
+- Basion–dens interval >10 mm in adults or >12 mm in children suggests atlanto-occipital injury. [[130]](#r130)
+- Jefferson fracture: C1 burst from axial loading. [[131]](#r131) Hangman’s fracture may be stable if displaced &lt;3 mm, angled &lt;15° and the C2–3 disc space is normal. [[131]](#r131)
+- Flexion teardrop fracture disrupts all supporting ligaments and is highly unstable. [[132]](#r132) Bilateral facet dislocation is the most severe flexion–distraction injury. [[132]](#r132)
+- An os odontoideum has a corticated convex margin and a rounded, hypertrophied anterior C1 arch. [[130]](#r130) A type II dens fracture has a flat, sharp, uncorticated margin. [[130]](#r130)
 
 ### Thoracolumbar injury
 
-- TLICS and AOSpine both treat posterior ligamentous complex integrity as critical. [[121]](#r121)
-- CT shows the posterior ligamentous complex only indirectly and misses up to 30% of injuries; MRI is the reference standard. [[121]](#r121)
+- TLICS and AOSpine both treat posterior ligamentous complex integrity as critical. [[133]](#r133)
+- CT shows the posterior ligamentous complex only indirectly and misses up to 30% of injuries; MRI is the reference standard. [[133]](#r133)
 
 ### Craniocervical junction
 
-- Basilar invagination: type I has atlantoaxial dislocation and is unstable; type II does not. [[122]](#r122) The McRae line, Chamberlain line and Boogard angle are the most reliable measurements. [[122]](#r122)
+- Basilar invagination: type I has atlantoaxial dislocation and is unstable; type II does not. [[134]](#r134) The McRae line, Chamberlain line and Boogard angle are the most reliable measurements. [[134]](#r134)
 
 <a id="ns-cord"></a>
 
 ## 脊｜脊髓病變 Myelopathy and cord lesions
+
+### Cord lesion: length, location, enhancement
+
+
+| Pattern | Think of |
+|---|---|
+| Short, several, peripheral, no expansion | Multiple sclerosis |
+| Long, ill-defined, heterogeneous; lens-shaped enhancement on sagittal images | NMOSD |
+| Long, more than two-thirds of the cross-section | Transverse myelitis |
+| Long, dorsal columns, inverted V | Subacute combined degeneration |
+| Long, anterior horns “owl eyes”, restricted diffusion | Anterior spinal artery infarct; check the aorta |
+| Long, reaching the conus, with surface flow voids | Dural arteriovenous fistula |
+| Short, popcorn, dark rim, blooming | Cavernoma |
+| Focal, at a stenotic disc level | Compressive myelopathy |
+
+[[135]](#r135)
+
+
+| Cord tumor | Clue |
+|---|---|
+| Ependymoma | Homogeneous enhancement, polar cysts, dark hemorrhagic “cap sign” in about one third |
+| Astrocytoma | Heterogeneous enhancement |
+| Hemangioblastoma | Intense nodule with a flow-void feeding vessel |
+| Metastasis | Short, often multiple enhancing foci |
+
+[[135]](#r135)
+
+
+### Intradural extramedullary masses
+
+- Meningioma: iso-intense, homogeneous enhancement, dural tail. [[136]](#r136) Neurofibroma may show a T2 “target sign” with a dark center. [[136]](#r136)
+- In children, about 30% of cord astrocytomas do not enhance. [[136]](#r136)
 
 ### Degenerative cervical myelopathy (AO Spine)
 
@@ -592,27 +778,42 @@ Traumatic brain lesions on non-contrast CT [[104]](#r104)
 | Moderate | 12–14 |
 | Severe | ≤11 |
 
-[[123]](#r123)
+[[137]](#r137)
 
-- Evidence is too weak to use MRI parameters routinely to predict decline or to time surgery in mild disease. [[123]](#r123)
-- Diffusion-weighted cord signal may be used to estimate prognosis after surgery (conditional recommendation). [[124]](#r124)
+- Evidence is too weak to use MRI parameters routinely to predict decline or to time surgery in mild disease. [[137]](#r137)
+- Diffusion-weighted cord signal may be used to estimate prognosis after surgery (conditional recommendation). [[138]](#r138)
 
 ### Cauda equina syndrome
 
-- One Delphi study required at least one of leg weakness, bowel or bladder dysfunction, or saddle anesthesia, plus confirmatory MRI. [[125]](#r125) The panel was a single practice with 18 respondents. [[125]](#r125)
+- One Delphi study required at least one of leg weakness, bowel or bladder dysfunction, or saddle anesthesia, plus confirmatory MRI. [[139]](#r139) The panel was a single practice with 18 respondents. [[139]](#r139)
 
 ### Cord tumors
 
-- Ependymoma: commonest intramedullary tumor in adults; central and well defined. [[126]](#r126) Astrocytoma: commonest in children; eccentric and ill defined. [[126]](#r126)
-- Cord hemangioblastoma: intensely enhancing nodule with feeding-vessel flow voids. [[127]](#r127)
+- Ependymoma: commonest intramedullary tumor in adults; central and well defined. [[140]](#r140) Astrocytoma: commonest in children; eccentric and ill defined. [[140]](#r140)
+- Cord hemangioblastoma: intensely enhancing nodule with feeding-vessel flow voids. [[135]](#r135)
 
 ### Chiari and syrinx
 
-- MRI is the standard for tonsillar herniation and a crowded posterior fossa. [[128]](#r128) Asymptomatic or mildly symptomatic patients can be managed conservatively (WFNS). [[128]](#r128)
+- MRI is the standard for tonsillar herniation and a crowded posterior fossa. [[141]](#r141) Asymptomatic or mildly symptomatic patients can be managed conservatively (WFNS). [[141]](#r141)
 
 <a id="ns-inf"></a>
 
 ## 脊｜感染 Spinal infection
+
+### Discitis or a mimic
+
+
+| Feature | Infection | Modic 1 |
+|---|---|---|
+| Disc on T2 | Bright throughout, loss of the nuclear cleft | Not bright |
+| Endplate | Blurred or destroyed | Irregular but intact |
+| DWI in the vertebrae | Diffuse, amorphous | Paired linear bands: “claw sign” |
+| Soft tissue | Epidural or paraspinal abscess | None |
+
+[[142]](#r142)
+
+- MRI sensitivity is up to 92%, or 95% with contrast, and specificity up to 96%. [[142]](#r142)
+- Other mimics: Andersson lesion, SAPHO syndrome, neuropathic spine, gout and CPPD. [[142]](#r142) Use CT to show crystals, bone debris or sclerosis. [[142]](#r142)
 
 ### Tuberculous or pyogenic
 
@@ -625,62 +826,96 @@ Traumatic brain lesions on non-contrast CT [[104]](#r104)
 | Abscess wall | Thin, smooth | Thick, irregular |
 | Vertebral enhancement | Focal, heterogeneous | Diffuse, homogeneous |
 
-[[129]](#r129)
+[[143]](#r143)
 
-
-### Pyogenic spondylodiscitis (ICM 2025)
-
-- MRI is the gold standard for initial diagnosis but has a limited role in monitoring. [[130]](#r130) Radiological progression in a clinically stable patient does not require surgery. [[130]](#r130)
-- The panel rejected empirical treatment without tissue diagnosis, even early. [[130]](#r130) ESR and CRP are the most reliable blood tests. [[130]](#r130)
 
 ### Tuberculosis
 
-- MRI is the primary test but cannot reliably identify the cause, so tissue diagnosis with drug-susceptibility testing is needed. [[131]](#r131) Six months of rifampicin-based treatment is enough in clinical responders (ICM 2025). [[131]](#r131)
-- Add FDG PET/CT when MRI is inconclusive, contraindicated or degraded by implants, or when the end of treatment is uncertain (AO Spine 2026, conditional). [[132]](#r132)
+- MRI is the primary test but cannot reliably identify the cause, so tissue diagnosis with drug-susceptibility testing is needed. [[144]](#r144) Six months of rifampicin-based treatment is enough in clinical responders (ICM 2025). [[144]](#r144)
+- Add FDG PET/CT when MRI is inconclusive, contraindicated or degraded by implants, or when the end of treatment is uncertain (AO Spine 2026, conditional). [[145]](#r145)
+
+### Pyogenic spondylodiscitis (ICM 2025)
+
+- MRI is the gold standard for initial diagnosis but has a limited role in monitoring. [[146]](#r146) Radiological progression in a clinically stable patient does not require surgery. [[146]](#r146)
+- The panel rejected empirical treatment without tissue diagnosis, even early. [[146]](#r146) ESR and CRP are the most reliable blood tests. [[146]](#r146)
 
 <a id="ns-met"></a>
 
 ## 脊｜腫瘤與脊髓壓迫 Spine tumors and cord compression
 
+### Solitary vertebral lesion
+
+
+| Lesion | Clue |
+|---|---|
+| Hemangioma | Polka-dot trabeculae on CT; bright T1 and T2 with fat suppression |
+| Bone island | Dark on all sequences, no enhancement |
+| Osteoid osteoma | Nidus under 1.5–2 cm with sclerosis |
+| Osteoblastoma | Larger than 1.5–2 cm; secondary aneurysmal bone cyst in 10–20% |
+| Giant cell tumor | Low to intermediate T2 from fibrosis or hemosiderin |
+| Metastasis | Dark T1 without fat signal, no signal loss from fat |
+
+[[147]](#r147)
+
+- MRI found spinal metastases better than CT: sensitivity 98.5% against 66.2%. [[147]](#r147)
+
 ### Malignant cord compression
 
-- Perform MRI within 24 hours of suspicion. [[133]](#r133) If surgery is indicated, it is ideally done within 8–24 hours. [[133]](#r133)
-- Malignant spinal cord compression (Spanish consensus 2025): covers indications and time intervals; recommends compression and instability scales plus structured reports. [[134]](#r134)
+- Perform MRI within 24 hours of suspicion. [[148]](#r148) If surgery is indicated, it is ideally done within 8–24 hours. [[148]](#r148)
+- Malignant spinal cord compression (Spanish consensus 2025): covers indications and time intervals; recommends compression and instability scales plus structured reports. [[149]](#r149)
 
 ### After spine SBRT
 
-- Use risk-adapted rather than fixed follow-up. [[135]](#r135) Prioritize early MRI only if salvage treatment is feasible. [[135]](#r135)
+- Use risk-adapted rather than fixed follow-up. [[150]](#r150) Prioritize early MRI only if salvage treatment is feasible. [[150]](#r150)
 
 ### Chordoma
 
-- Metastases develop in 40–60% over the disease course. [[136]](#r136) The 2026 global consensus advises maximal safe surgery followed by high-dose conformal radiotherapy at experienced centers. [[136]](#r136)
+- Metastases develop in 40–60% over the disease course. [[151]](#r151) The 2026 global consensus advises maximal safe surgery followed by high-dose conformal radiotherapy at experienced centers. [[151]](#r151)
 
 <a id="ns-nerve"></a>
 
 ## 脊｜周邊神經 Peripheral nerves
 
+### Nerve entrapment on ultrasound and MRI
+
+- Entrapped nerve: enlarged and T2-bright just proximal to the compression; hypoechoic on ultrasound. [[152]](#r152) High T2 signal alone may be magic angle, avoided by keeping the limb under 30° to the main field. [[152]](#r152)
+- Always report denervation edema or fatty atrophy; the muscle pattern shows which nerve and level. [[152]](#r152) Then look for a cause: ganglion, mass, tenosynovitis or accessory muscle. [[152]](#r152)
+
+| Site | Nerve | Look for |
+|---|---|---|
+| Quadrilateral space | Axillary | Teres minor atrophy; posteroinferior paralabral cyst |
+| Suprascapular notch | Suprascapular | Cyst or ossified ligament |
+| Arcade of Frohse | Posterior interosseous | Focal thickening at the proximal radius |
+| Distal humerus | Median | Supracondylar spur with ligament of Struthers |
+| Cubital tunnel | Ulnar | Anconeus epitrochlearis |
+
+[[152]](#r152)
+
+- Morton neuroma: usually the third intermetatarsal space, isointense to muscle on T1, low to intermediate on T2, with enhancement. [[153]](#r153)
+- Saphenous nerve at the knee can be compressed by a parameniscal cyst or ganglion, or injured at surgery. [[153]](#r153)
+
 ### Peripheral nerve injury
 
-- Ultrasound suits superficial nerves. [[137]](#r137) It shows whether the nerve is completely or partly severed, stump position, scar, hematoma and neuroma. [[137]](#r137)
-- Cubital tunnel syndrome: ulnar nerve thickening, hypoechoic fascicles on ultrasound and high T2 signal on MRI. [[137]](#r137)
-- Chronic denervation leads to fatty infiltration of muscle, which MRI can quantify. [[138]](#r138)
+- Ultrasound suits superficial nerves. [[154]](#r154) It shows whether the nerve is completely or partly severed, stump position, scar, hematoma and neuroma. [[154]](#r154)
+- Cubital tunnel syndrome: ulnar nerve thickening, hypoechoic fascicles on ultrasound and high T2 signal on MRI. [[154]](#r154)
+- Chronic denervation leads to fatty infiltration of muscle, which MRI can quantify. [[155]](#r155)
 
 ### Grading trauma on ultrasound
 
-- Loss of fascicular echotexture was seen in 73.8% of high-grade injuries and 9.4% of low-grade injuries. [[139]](#r139) The review included only 74 patients. [[139]](#r139)
+- Loss of fascicular echotexture was seen in 73.8% of high-grade injuries and 9.4% of low-grade injuries. [[156]](#r156) The review included only 74 patients. [[156]](#r156)
 
 ### Carpal tunnel syndrome
 
-- AAOS: this is a clinical diagnosis. [[140]](#r140) Ultrasound and nerve conduction tests are kept for diagnostic uncertainty or possible recurrence. [[140]](#r140)
-- Ultrasound-guided steroid injection gave better function and symptom scores, with fewer adverse events, than landmark guidance. [[141]](#r141)
+- AAOS: this is a clinical diagnosis. [[157]](#r157) Ultrasound and nerve conduction tests are kept for diagnostic uncertainty or possible recurrence. [[157]](#r157)
+- Ultrasound-guided steroid injection gave better function and symptom scores, with fewer adverse events, than landmark guidance. [[158]](#r158)
 
 ### Guillain-Barré syndrome
 
-- Ultrasound shows enlarged nerve cross-sectional area, including the cervical and peroneal nerves. [[142]](#r142)
+- Ultrasound shows enlarged nerve cross-sectional area, including the cervical and peroneal nerves. [[159]](#r159)
 
 ### Neurofibromatosis type 1
 
-- At-risk nerve sheath tumors are defined by combining histology, molecular findings and imaging. [[143]](#r143) Prior radiotherapy, internal tumor burden and genotype mark higher-risk patients. [[143]](#r143)
+- At-risk nerve sheath tumors are defined by combining histology, molecular findings and imaging. [[160]](#r160) Prior radiotherapy, internal tumor burden and genotype mark higher-risk patients. [[160]](#r160)
 
 <a id="ni-evt"></a>
 
@@ -697,7 +932,7 @@ Traumatic brain lesions on non-contrast CT [[104]](#r104)
 | DISCOUNT | Median NIHSS 8 | 62% vs 68% | 11% vs 3% |
 | DISTAL, 12 months | Median NIHSS 6 | No difference in mRS (OR 0.81) | — |
 
-DISCOUNT hemorrhage rates compare patients who actually had thrombectomy with those who did not [[3]](#r3)[[144]](#r144)[[145]](#r145)
+DISCOUNT hemorrhage rates compare patients who actually had thrombectomy with those who did not [[3]](#r3)[[161]](#r161)[[162]](#r162)
 
 
 | SVIN 2026 | Class |
@@ -708,7 +943,7 @@ DISCOUNT hemorrhage rates compare patients who actually had thrombectomy with th
 | M3/M4, routine | III: no benefit |
 | Isolated PCA, routine | III: no benefit |
 
-Differs from AHA/ASA 2026, which was written before ORIENTAL-MeVO [[146]](#r146)
+Differs from AHA/ASA 2026, which was written before ORIENTAL-MeVO [[163]](#r163)
 
 
 ### Large core, mild deficit and very late window
@@ -721,9 +956,9 @@ Differs from AHA/ASA 2026, which was written before ORIENTAL-MeVO [[146]](#r146)
 | 24–72 h with salvageable tissue (LATE-MT) | Common OR 1.74; symptomatic ICH 4.8% vs 0%; deaths 6.0% vs 1.8% |
 | Basilar occlusion at 3 years (ATTENTION) | mRS 0–3 38.4% vs 18.3% |
 
-[[147]](#r147)[[148]](#r148)[[4]](#r4)[[149]](#r149)
+[[164]](#r164)[[165]](#r165)[[4]](#r4)[[166]](#r166)
 
-- For LVO with NIHSS 0–5, experts weigh disability from the specific symptom, such as aphasia or vision loss. [[150]](#r150) Proximal occlusion, poor collaterals and large penumbra suggest later deterioration. [[150]](#r150)
+- For LVO with NIHSS 0–5, experts weigh disability from the specific symptom, such as aphasia or vision loss. [[167]](#r167) Proximal occlusion, poor collaterals and large penumbra suggest later deterioration. [[167]](#r167)
 
 ### After reperfusion
 
@@ -734,13 +969,13 @@ Differs from AHA/ASA 2026, which was written before ORIENTAL-MeVO [[146]](#r146)
 | Tirofiban | ATTRACTION | mRS 0–2 49% vs 43%; symptomatic ICH 12% vs 9%, not significant |
 | Reperfusion-guided blood pressure | 2026 JAMA Neurol trial | Favorable outcome 60.0% vs 47.1% |
 
-[[151]](#r151)[[152]](#r152)[[153]](#r153)
+[[168]](#r168)[[169]](#r169)[[170]](#r170)
 
-- No-reflow means open large arteries with impaired microvascular perfusion. [[154]](#r154) Experts prefer CBF or CBV over Tmax to assess it, ideally within 6 hours. [[154]](#r154)
+- No-reflow means open large arteries with impaired microvascular perfusion. [[171]](#r171) Experts prefer CBF or CBV over Tmax to assess it, ideally within 6 hours. [[171]](#r171)
 
 ### Underlying intracranial stenosis
 
-- Occlusion from intracranial atherosclerosis has more re-occlusion and more often needs adjunctive treatment than embolic occlusion. [[155]](#r155)
+- Occlusion from intracranial atherosclerosis has more re-occlusion and more often needs adjunctive treatment than embolic occlusion. [[172]](#r172)
 
 <a id="ni-aneu"></a>
 
@@ -748,39 +983,39 @@ Differs from AHA/ASA 2026, which was written before ORIENTAL-MeVO [[146]](#r146)
 
 ### Unruptured aneurysm (SNIS 2026)
 
-- Unruptured aneurysm (SNIS 2026): control hypertension and smoking (Class 1). [[156]](#r156) Size, irregular shape, growth and aneurysm wall enhancement may identify higher rupture risk (Class 2B). [[156]](#r156)
-- Aneurysm screening with non-invasive imaging: two or more affected first-degree relatives, or ADPKD (Class 1). [[156]](#r156)
-- Screening can also help in type IV Ehlers-Danlos, Marfan and Loeys-Dietz syndromes and fibromuscular dysplasia (Class 2A). [[156]](#r156) With one affected first-degree relative, decide individually (Class 2B). [[156]](#r156)
-- Follow untreated aneurysms with noninvasive imaging that limits radiation and contrast. [[156]](#r156) If an infundibulum is uncertain, MRA, CTA or catheter angiography may help. [[156]](#r156)
+- Unruptured aneurysm (SNIS 2026): control hypertension and smoking (Class 1). [[173]](#r173) Size, irregular shape, growth and aneurysm wall enhancement may identify higher rupture risk (Class 2B). [[173]](#r173)
+- Aneurysm screening with non-invasive imaging: two or more affected first-degree relatives, or ADPKD (Class 1). [[173]](#r173)
+- Screening can also help in type IV Ehlers-Danlos, Marfan and Loeys-Dietz syndromes and fibromuscular dysplasia (Class 2A). [[173]](#r173) With one affected first-degree relative, decide individually (Class 2B). [[173]](#r173)
+- Follow untreated aneurysms with noninvasive imaging that limits radiation and contrast. [[173]](#r173) If an infundibulum is uncertain, MRA, CTA or catheter angiography may help. [[173]](#r173)
 
 ### Imaging and grading
 
-- CTA sensitivity depends on size: about 53% below 2 mm and 95% above 7 mm. [[157]](#r157)
-- Most ruptured aneurysms are smaller than 7 mm, so small size alone is not reassuring. [[157]](#r157)
-- MRA is the main noninvasive follow-up for coiled aneurysms. [[157]](#r157)
-- Wall enhancement is associated with inflammation and growth, but its positive predictive value for instability is only 55.8%. [[157]](#r157)
-- Spetzler–Martin grading of brain AVM uses lesion size, eloquent location and venous drainage. [[158]](#r158)
+- CTA sensitivity depends on size: about 53% below 2 mm and 95% above 7 mm. [[174]](#r174)
+- Most ruptured aneurysms are smaller than 7 mm, so small size alone is not reassuring. [[174]](#r174)
+- MRA is the main noninvasive follow-up for coiled aneurysms. [[174]](#r174)
+- Wall enhancement is associated with inflammation and growth, but its positive predictive value for instability is only 55.8%. [[174]](#r174)
+- Spetzler–Martin grading of brain AVM uses lesion size, eloquent location and venous drainage. [[175]](#r175)
 
 ### Ruptured aneurysm (ESO/EANS 2026)
 
-- If coiling and clipping are equally suitable in a patient in good condition, coiling is recommended. [[159]](#r159)
-- Expert consensus: treat within 24 hours, at a center with at least 70 cases a year. [[159]](#r159)
+- If coiling and clipping are equally suitable in a patient in good condition, coiling is recommended. [[176]](#r176)
+- Expert consensus: treat within 24 hours, at a center with at least 70 cases a year. [[176]](#r176)
 
 ### AVM and dural fistula
 
-- Conservatively managed brain AVMs in the TOBAS registry had 1.7 poor outcomes per 100 patient-years; the rate was 1.1 in unruptured AVMs. [[160]](#r160) Prior rupture raised the risk (HR 5.6). [[160]](#r160)
-- Radiosurgery for Spetzler–Martin IV–VI AVMs obliterated 34.2% over a median of 50 months. [[161]](#r161) Later hemorrhage occurred in 12.2%. [[161]](#r161)
-- Spinal dural arteriovenous fistula: surgery gives more complete occlusion and less recurrence than endovascular treatment. [[162]](#r162) Neurological improvement is similar. [[162]](#r162)
+- Conservatively managed brain AVMs in the TOBAS registry had 1.7 poor outcomes per 100 patient-years; the rate was 1.1 in unruptured AVMs. [[177]](#r177) Prior rupture raised the risk (HR 5.6). [[177]](#r177)
+- Radiosurgery for Spetzler–Martin IV–VI AVMs obliterated 34.2% over a median of 50 months. [[178]](#r178) Later hemorrhage occurred in 12.2%. [[178]](#r178)
+- Spinal dural arteriovenous fistula: surgery gives more complete occlusion and less recurrence than endovascular treatment. [[179]](#r179) Neurological improvement is similar. [[179]](#r179)
 
 ### Intracranial and carotid stenosis
 
-- ESO 2022: angioplasty or stenting is not first choice in high-grade symptomatic intracranial stenosis. [[163]](#r163)
-- If intracranial angioplasty is done, a drug-coated balloon had less 6-month restenosis than a bare-metal stent (11% vs 29%). [[164]](#r164)
-- ECST-2: adding revascularization to optimized medical therapy showed no benefit at 2 years in asymptomatic or low-to-intermediate-risk symptomatic carotid stenosis. [[165]](#r165)
+- ESO 2022: angioplasty or stenting is not first choice in high-grade symptomatic intracranial stenosis. [[180]](#r180)
+- If intracranial angioplasty is done, a drug-coated balloon had less 6-month restenosis than a bare-metal stent (11% vs 29%). [[181]](#r181)
+- ECST-2: adding revascularization to optimized medical therapy showed no benefit at 2 years in asymptomatic or low-to-intermediate-risk symptomatic carotid stenosis. [[182]](#r182)
 
 ### Children
 
-- Elective pediatric neurointervention should be done in high-volume centers, defined as at least 20 endovascular treatments in children a year. [[166]](#r166)
+- Elective pediatric neurointervention should be done in high-volume centers, defined as at least 20 endovascular treatments in children a year. [[183]](#r183)
 
 <a id="ni-mma"></a>
 
@@ -791,7 +1026,7 @@ Differs from AHA/ASA 2026, which was written before ORIENTAL-MeVO [[146]](#r146)
 - As an adjunct to surgical drainage it is recommended to lower recurrence (class I, level A). [[7]](#r7)
 - Alone, it is reasonable for high surgical risk, bleeding tendency or older patients (class IIa). [[7]](#r7)
 - Look for dangerous collaterals before embolization (class I). [[7]](#r7)
-- Evidence does not support its use in acute or asymptomatic subdural hematoma (ARISE III). [[167]](#r167)
+- Evidence does not support its use in acute or asymptomatic subdural hematoma (ARISE III). [[184]](#r184)
 
 ### Trials
 
@@ -805,9 +1040,9 @@ Differs from AHA/ASA 2026, which was written before ORIENTAL-MeVO [[146]](#r146)
 | MAGIC-MT | 6.7% vs 9.9% at 90 days, not significant |
 | EMPROTECT | 14.8% vs 21.0% at 6 months, not significant |
 
-Endpoints and populations differ between trials [[168]](#r168)[[169]](#r169)[[170]](#r170)[[171]](#r171)
+Endpoints and populations differ between trials [[185]](#r185)[[186]](#r186)[[187]](#r187)[[188]](#r188)
 
-- On CT/MRI in EMBOLISE, hematoma volume was 20.6 mL vs 28.9 mL at 90 days. [[172]](#r172) The prespecified imaging endpoints did not differ. [[172]](#r172)
+- On CT/MRI in EMBOLISE, hematoma volume was 20.6 mL vs 28.9 mL at 90 days. [[189]](#r189) The prespecified imaging endpoints did not differ. [[189]](#r189)
 
 <a id="ni-spine"></a>
 
@@ -815,19 +1050,19 @@ Endpoints and populations differ between trials [[168]](#r168)[[169]](#r169)[[17
 
 ### Vertebral augmentation
 
-- CIRSE: results are best when done 3–6 weeks after an osteoporotic fracture. [[173]](#r173) Vertebroplasty is more accessible; kyphoplasty restores height better but takes more time and resources. [[173]](#r173)
-- Spanish Delphi 2026: start with radiographs and add MRI in symptomatic patients. [[174]](#r174) The panel did not agree on whether vertebroplasty and kyphoplasty are equivalent. [[174]](#r174)
-- Cement leakage is the most common complication of vertebroplasty; most are asymptomatic. [[175]](#r175) Leak into paravertebral veins can cause pulmonary embolism. [[175]](#r175)
-- Local infection and untreated hematogenous infection are absolute contraindications to vertebroplasty. [[175]](#r175)
+- CIRSE: results are best when done 3–6 weeks after an osteoporotic fracture. [[190]](#r190) Vertebroplasty is more accessible; kyphoplasty restores height better but takes more time and resources. [[190]](#r190)
+- Spanish Delphi 2026: start with radiographs and add MRI in symptomatic patients. [[191]](#r191) The panel did not agree on whether vertebroplasty and kyphoplasty are equivalent. [[191]](#r191)
+- Cement leakage is the most common complication of vertebroplasty; most are asymptomatic. [[192]](#r192) Leak into paravertebral veins can cause pulmonary embolism. [[192]](#r192)
+- Local infection and untreated hematogenous infection are absolute contraindications to vertebroplasty. [[192]](#r192)
 
 ### Facet joint injection (ESSR/ESNR 2025)
 
-- All guidance methods are safe. [[176]](#r176) Facet joint injection and medial branch block give similar results, and the best evidence is for the lumbar spine. [[176]](#r176)
+- All guidance methods are safe. [[193]](#r193) Facet joint injection and medial branch block give similar results, and the best evidence is for the lumbar spine. [[193]](#r193)
 
 ### Before the procedure
 
-- SIR 2019: low and high bleeding risk procedures. [[177]](#r177)[[178]](#r178) Low risk: no routine tests; INR up to about 3.0 acceptable; transfuse platelets if &lt;20,000. [[177]](#r177)[[178]](#r178)
-- Low risk: do not withhold aspirin or clopidogrel; most anticoagulants can restart about 24 h after the procedure. [[177]](#r177)
+- SIR 2019: low and high bleeding risk procedures. [[194]](#r194)[[195]](#r195) Low risk: no routine tests; INR up to about 3.0 acceptable; transfuse platelets if &lt;20,000. [[194]](#r194)[[195]](#r195)
+- Low risk: do not withhold aspirin or clopidogrel; most anticoagulants can restart about 24 h after the procedure. [[194]](#r194)
 
 <a id="refs"></a>
 
@@ -843,171 +1078,188 @@ Endpoints and populations differ between trials [[168]](#r168)[[169]](#r169)[[17
 8. <a id="r8"></a>[RANO 2.0: critical updates and practical considerations for radiological assessment in neuro-oncology](<https://pubmed.ncbi.nlm.nih.gov/40586994/>). Sakata A et al. Jpn J Radiol 2025;43:1557-1574 [doi:10.1007/s11604-025-01821-6](https://doi.org/10.1007/s11604-025-01821-6)（核對依據：全文節錄）
 9. <a id="r9"></a>[The Scandinavian Neurotrauma Committee 2026 guidelines for initial management of minimal, mild and moderate head injuries in adults: a systematic review, meta-analysis and modified Delphi consensus study](<https://pubmed.ncbi.nlm.nih.gov/43034829/>). Yang et al. Lancet Reg Health Eur 2027;72:101911 [doi:10.1016/j.lanepe.2026.101911](https://doi.org/10.1016/j.lanepe.2026.101911)（核對依據：全文）
 10. <a id="r10"></a>[ACR Appropriateness Criteria® Dementia: 2024 Update](<https://pubmed.ncbi.nlm.nih.gov/40409878/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2025;22:S202-S233 [doi:10.1016/j.jacr.2025.02.031](https://doi.org/10.1016/j.jacr.2025.02.031)（核對依據：摘要）
-11. <a id="r11"></a>[A Critical Review of Alberta Stroke Program Early CT Score for Evaluation of Acute Stroke Imaging](<https://pubmed.ncbi.nlm.nih.gov/28127292/>). Schröder et al. Front Neurol 2016;7:245 [doi:10.3389/fneur.2016.00245](https://doi.org/10.3389/fneur.2016.00245)（核對依據：全文）
-12. <a id="r12"></a>[Thrombectomy 6 to 24 Hours after Stroke with a Mismatch between Deficit and Infarct](<https://pubmed.ncbi.nlm.nih.gov/29129157/>). Nogueira et al. N Engl J Med 2018;378:11-21 [doi:10.1056/NEJMoa1706442](https://doi.org/10.1056/NEJMoa1706442)（核對依據：摘要）
-13. <a id="r13"></a>[Thrombectomy for Stroke at 6 to 16 Hours with Selection by Perfusion Imaging](<https://pubmed.ncbi.nlm.nih.gov/29364767/>). Albers et al. N Engl J Med 2018;378:708-718 [doi:10.1056/NEJMoa1713973](https://doi.org/10.1056/NEJMoa1713973)（核對依據：全文）
-14. <a id="r14"></a>[The Evolving Role of Neuroimaging in Stroke Care - A September 2026 Update from the Brain Attack Coalition](<https://pubmed.ncbi.nlm.nih.gov/43161039/>). Yedavalli et al. AJNR Am J Neuroradiol 2026;: [doi:10.3174/ajnr.A9753](https://doi.org/10.3174/ajnr.A9753)（核對依據：摘要）
-15. <a id="r15"></a>[ACR-ASNR-SPR Practice Parameter for the Performance of Computed Tomography (CT) of the Head](<https://pubmed.ncbi.nlm.nih.gov/41748436/>). Ho ML et al. AJNR Am J Neuroradiol 2026;47:853-862 [doi:10.3174/ajnr.A9106](https://doi.org/10.3174/ajnr.A9106)（核對依據：摘要）
-16. <a id="r16"></a>[Tenecteplase for Acute Non-Large Vessel Occlusion 4.5 to 24 Hours After Ischemic Stroke: The OPTION Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/41642827/>). Ma G et al. JAMA 2026;335:1137-1147 [doi:10.1001/jama.2026.0210](https://doi.org/10.1001/jama.2026.0210)（核對依據：摘要）
-17. <a id="r17"></a>[Tenecteplase versus standard medical treatment for basilar artery occlusion within 24 h (TRACE-5): a multicentre, prospective, randomised, open-label, blinded-endpoint, superiority, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/41655588/>). Xiong Y et al. Lancet 2026;407:763-772 [doi:10.1016/S0140-6736(25)02633-9](https://doi.org/10.1016/S0140-6736(25)02633-9)（核對依據：摘要）
-18. <a id="r18"></a>[Intravenous Tenecteplase Prior to Endovascular Treatment for Ischemic Stroke at 4.5 to 24 Hours: The TNK-PLUS Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42099212/>). Xiong Y et al. JAMA 2026;335:1849-1858 [doi:10.1001/jama.2026.4292](https://doi.org/10.1001/jama.2026.4292)（核對依據：摘要）
-19. <a id="r19"></a>[Tenecteplase Before Thrombectomy at 4.5 to 24 Hours for Basilar Artery Occlusion: The ATTENTION LATE Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42776543/>). Li R et al. JAMA 2026;336:1529-1538 [doi:10.1001/jama.2026.15496](https://doi.org/10.1001/jama.2026.15496)（核對依據：摘要）
-20. <a id="r20"></a>[Net Water Uptake at CT Predicts the Treatment Effect of Thrombectomy for Low ASPECTS Stroke](<https://pubmed.ncbi.nlm.nih.gov/41186468/>). Broocks G et al. Radiology 2025;317:e250708 [doi:10.1148/radiol.250708](https://doi.org/10.1148/radiol.250708)（核對依據：摘要）
-21. <a id="r21"></a>[Time-Dependent Impact of Mismatch Profiles on Outcomes Following Endovascular Thrombectomy for Large Ischemic Stroke](<https://pubmed.ncbi.nlm.nih.gov/41439308/>). Chen J et al. Stroke 2026;57:641-649 [doi:10.1161/STROKEAHA.125.052698](https://doi.org/10.1161/STROKEAHA.125.052698)（核對依據：摘要）
-22. <a id="r22"></a>[Susceptibility-weighted imaging in intracranial hemorrhage: not all bleeds are black](<https://pubmed.ncbi.nlm.nih.gov/35766940/>). Weerink et al. Br J Radiol 2023;96:20220304 [doi:10.1259/bjr.20220304](https://doi.org/10.1259/bjr.20220304)（核對依據：全文）
-23. <a id="r23"></a>[Neuro-imaging in intracerebral hemorrhage: updates and knowledge gaps](<https://pubmed.ncbi.nlm.nih.gov/38784090/>). Penckofer et al. Front Neurosci 2024;18:1408288 [doi:10.3389/fnins.2024.1408288](https://doi.org/10.3389/fnins.2024.1408288)（核對依據：全文）
-24. <a id="r24"></a>[MRI appearance of intracranial hemorrhage](<https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/1-cns/mri-appearance-of-intracranial-hemorrhage>). University of Washington（核對依據：網頁）
-25. <a id="r25"></a>[Imaging of Spontaneous Intracerebral Hemorrhage](<https://pubmed.ncbi.nlm.nih.gov/33902874/>). Jain et al. Neuroimaging Clin N Am 2021;31:193-203 [doi:10.1016/j.nic.2021.02.003](https://doi.org/10.1016/j.nic.2021.02.003)（核對依據：全文）
-26. <a id="r26"></a>[The Boston criteria version 2.0 for cerebral amyloid angiopathy: a multicentre, retrospective, MRI-neuropathology diagnostic accuracy study](<https://pubmed.ncbi.nlm.nih.gov/35841910/>). Charidimou et al. Lancet Neurol 2022;21:714-725 [doi:10.1016/S1474-4422(22)00208-3](https://doi.org/10.1016/S1474-4422(22)00208-3)（核對依據：全文）
-27. <a id="r27"></a>[Prediction of symptomatic vasospasm after subarachnoid hemorrhage: the modified fisher scale](<https://pubmed.ncbi.nlm.nih.gov/16823296/>). Frontera et al. Neurosurgery 2006;59:21-7; discussion 21-7 [doi:10.1227/01.neu.0000243277.86222.6c](https://doi.org/10.1227/01.neu.0000243277.86222.6c)（核對依據：摘要）
-28. <a id="r28"></a>[Imaging of Cerebral Venous Thrombosis](<https://pubmed.ncbi.nlm.nih.gov/36013394/>). Sadik et al. Life (Basel) 2022;12: [doi:10.3390/life12081215](https://doi.org/10.3390/life12081215)（核對依據：全文）
-29. <a id="r29"></a>[Spinal cord ischemia: practical imaging tips, pearls, and pitfalls](<https://pubmed.ncbi.nlm.nih.gov/25324492/>). Vargas et al. AJNR Am J Neuroradiol 2015;36:825-30 [doi:10.3174/ajnr.A4118](https://doi.org/10.3174/ajnr.A4118)（核對依據：摘要）
-30. <a id="r30"></a>[Diagnosis and management of cerebral amyloid angiopathy: a scientific statement from the International CAA Association and the World Stroke Organization](<https://pubmed.ncbi.nlm.nih.gov/40721902/>). Cordonnier C et al. Int J Stroke 2025;20:949-967 [doi:10.1177/17474930251365861](https://doi.org/10.1177/17474930251365861)（核對依據：摘要）
-31. <a id="r31"></a>[Diagnosis and Management of Cerebral Venous Thrombosis: A Scientific Statement From the American Heart Association](<https://pubmed.ncbi.nlm.nih.gov/38284265/>). Saposnik G et al. Stroke 2024;55:e77-e90 [doi:10.1161/STR.0000000000000456](https://doi.org/10.1161/STR.0000000000000456)（核對依據：摘要）
-32. <a id="r32"></a>[Guidelines for the Diagnosis and Clinical Management of Cavernous Malformations of the Brain and Spinal Cord: Consensus Recommendations Based on a Systematic Literature Review by the Alliance to Cure Cavernous Malformation Clinical Advisory Board Experts Panel](<https://pubmed.ncbi.nlm.nih.gov/40396744/>). Akers AL et al. Neurosurgery 2026;98:3-22 [doi:10.1227/neu.0000000000003459](https://doi.org/10.1227/neu.0000000000003459)（核對依據：摘要）
-33. <a id="r33"></a>[Chinese expert consensus on the treatment and diagnosis of moyamoya disease and moyamoya syndrome (2024)](<https://pubmed.ncbi.nlm.nih.gov/41344724/>). Ni W et al. Stroke Vasc Neurol 2026;11:406-414 [doi:10.1136/svn-2024-003925](https://doi.org/10.1136/svn-2024-003925)（核對依據：摘要）
-34. <a id="r34"></a>[ESR Essentials: susceptibility-weighted imaging-practice recommendations by the European Society for Magnetic Resonance in Medicine and Biology](<https://pubmed.ncbi.nlm.nih.gov/42965692/>). Parillo M et al. Eur Radiol 2026 [doi:10.1007/s00330-026-12988-5](https://doi.org/10.1007/s00330-026-12988-5)（核對依據：摘要）
-35. <a id="r35"></a>[Intracranial Atherosclerotic Stenosis: Asian Recommendations on Standardized Definitions, Diagnosis, and Imaging - A Joint WSO, APSO, and PAVIN Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/42758665/>). Navarro JC et al. Cerebrovasc Dis 2026 [doi:10.1159/ced/accag025](https://doi.org/10.1159/ced/accag025)（核對依據：摘要）
-36. <a id="r36"></a>[Carotid artery stenosis: gray-scale and Doppler US diagnosis--Society of Radiologists in Ultrasound Consensus Conference](<https://pubmed.ncbi.nlm.nih.gov/14500855/>). Grant et al. Radiology 2003;229:340-6 [doi:10.1148/radiol.2292030516](https://doi.org/10.1148/radiol.2292030516)（核對依據：摘要）
-37. <a id="r37"></a>[Imaging of Carotid Stenosis: Where Are We Standing? Comparison of Multiparametric Ultrasound, CT Angiography, and MRI Angiography, with Recent Developments](<https://pubmed.ncbi.nlm.nih.gov/39202195/>). David et al. Diagnostics (Basel) 2024;14: [doi:10.3390/diagnostics14161708](https://doi.org/10.3390/diagnostics14161708)（核對依據：全文）
-38. <a id="r38"></a>[The T2-FLAIR mismatch sign as an imaging marker for non-enhancing IDH-mutant, 1p/19q-intact lower-grade glioma: a validation study](<https://pubmed.ncbi.nlm.nih.gov/29590424/>). Broen et al. Neuro Oncol 2018;20:1393-1399 [doi:10.1093/neuonc/noy048](https://doi.org/10.1093/neuonc/noy048)（核對依據：摘要）
-39. <a id="r39"></a>[The 2021 WHO Classification of Tumors of the Central Nervous System: a summary](<https://pubmed.ncbi.nlm.nih.gov/34185076/>). Louis et al. Neuro Oncol 2021;23:1231-1251 [doi:10.1093/neuonc/noab106](https://doi.org/10.1093/neuonc/noab106)（核對依據：摘要）
-40. <a id="r40"></a>[Imaging of pituitary tumors: an update with the 5th WHO Classifications-part 1. Pituitary neuroendocrine tumor (PitNET)/pituitary adenoma](<https://pubmed.ncbi.nlm.nih.gov/36826759/>). Tsukamoto et al. Jpn J Radiol 2023;41:789-806 [doi:10.1007/s11604-023-01400-7](https://doi.org/10.1007/s11604-023-01400-7)（核對依據：全文）
-41. <a id="r41"></a>[Meningioma: Molecular Updates from the 2021 World Health Organization Classification of CNS Tumors and Imaging Correlates](<https://pubmed.ncbi.nlm.nih.gov/38844366/>). Soni et al. AJNR Am J Neuroradiol 2025;46:240-250 [doi:10.3174/ajnr.A8368](https://doi.org/10.3174/ajnr.A8368)（核對依據：全文）
-42. <a id="r42"></a>[Advanced Magnetic Resonance Imaging Techniques in Management of Brain Metastases](<https://pubmed.ncbi.nlm.nih.gov/31214496/>). Mehrabian et al. Front Oncol 2019;9:440 [doi:10.3389/fonc.2019.00440](https://doi.org/10.3389/fonc.2019.00440)（核對依據：全文）
-43. <a id="r43"></a>[Volumetric Postcontrast T1 Turbo Spin-Echo vs Gradient-Recalled Echo MR Sequences for Detecting Brain Metastases: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/41819794/>). Benomar A et al. AJNR Am J Neuroradiol 2026;47:2572-2579 [doi:10.3174/ajnr.A9294](https://doi.org/10.3174/ajnr.A9294)（核對依據：摘要）
-44. <a id="r44"></a>[Conventional and advanced magnetic resonance imaging in patients with high-grade glioma](<https://pubmed.ncbi.nlm.nih.gov/29696946/>). Pope et al. Q J Nucl Med Mol Imaging 2018;62:239-253 [doi:10.23736/S1824-4785.18.03086-8](https://doi.org/10.23736/S1824-4785.18.03086-8)（核對依據：全文）
-45. <a id="r45"></a>[Brain tumour post-treatment imaging and treatment-related complications](<https://pubmed.ncbi.nlm.nih.gov/30411280/>). Kessler et al. Insights Imaging 2018;9:1057-1075 [doi:10.1007/s13244-018-0661-y](https://doi.org/10.1007/s13244-018-0661-y)（核對依據：全文）
-46. <a id="r46"></a>[Radiation Necrosis, Pseudoprogression, Pseudoresponse, and Tumor Recurrence: Imaging Challenges for the Evaluation of Treated Gliomas](<https://pubmed.ncbi.nlm.nih.gov/30627060/>). Zikou et al. Contrast Media Mol Imaging 2018;2018:6828396 [doi:10.1155/2018/6828396](https://doi.org/10.1155/2018/6828396)（核對依據：全文）
-47. <a id="r47"></a>[PET RANO 1.0 vs RANO 2.0 criteria for trial eligibility in IDH-wildtype glioblastoma: A retrospective, comparative study](<https://pubmed.ncbi.nlm.nih.gov/42599218/>). Schmidbauer KJ et al. Neuro Oncol 2026;28:2962-2974 [doi:10.1093/neuonc/noag182](https://doi.org/10.1093/neuonc/noag182)（核對依據：摘要）
-48. <a id="r48"></a>[A prognostic classification system for extent of resection in IDH-mutant grade 2 glioma: an international, multicentre, retrospective cohort study with external validation by the RANO resect group](<https://pubmed.ncbi.nlm.nih.gov/41308678/>). Karschnia P et al. Lancet Oncol 2025;26:1638-1650 [doi:10.1016/S1470-2045(25)00534-0](https://doi.org/10.1016/S1470-2045(25)00534-0)（核對依據：摘要）
-49. <a id="r49"></a>[Multidisciplinary recommendations for routine follow-up of isocitrate dehydrogenase‑mutant glioma in 2026: Adapting clinical practice to the molecular era](<https://pubmed.ncbi.nlm.nih.gov/42750913/>). Lim-Fat MJ et al. Neurooncol Pract 2026;13:854-866 [doi:10.1093/nop/npag032](https://doi.org/10.1093/nop/npag032)（核對依據：摘要）
-50. <a id="r50"></a>[The European Association of Neuro-Oncology consensus statement on radiation necrosis](<https://pubmed.ncbi.nlm.nih.gov/42423280/>). Duerinck J et al. Neuro Oncol 2026;28:2563-2579 [doi:10.1093/neuonc/noag153](https://doi.org/10.1093/neuonc/noag153)（核對依據：摘要）
-51. <a id="r51"></a>[Pituitary incidentaloma: a Pituitary Society international consensus guideline statement](<https://pubmed.ncbi.nlm.nih.gov/40555795/>). Fleseriu M et al. Nat Rev Endocrinol 2025;21:638-655 [doi:10.1038/s41574-025-01134-8](https://doi.org/10.1038/s41574-025-01134-8)（核對依據：摘要）
-52. <a id="r52"></a>[Diagnosis of multiple sclerosis: 2024 revisions of the McDonald criteria](<https://pubmed.ncbi.nlm.nih.gov/40975101/>). Montalban et al. Lancet Neurol 2025;24:850-865 [doi:10.1016/S1474-4422(25)00270-4](https://doi.org/10.1016/S1474-4422(25)00270-4)（核對依據：摘要）
-53. <a id="r53"></a>[Structural MR Imaging in the Diagnosis of Alzheimer's Disease and Other Neurodegenerative Dementia: Current Imaging Approach and Future Perspectives](<https://pubmed.ncbi.nlm.nih.gov/27833399/>). Park et al. Korean J Radiol 2016;17:827-845 [doi:10.3348/kjr.2016.17.6.827](https://doi.org/10.3348/kjr.2016.17.6.827)（核對依據：全文）
-54. <a id="r54"></a>[Multimodality imaging of neurodegenerative disorders with a focus on multiparametric magnetic resonance and molecular imaging](<https://pubmed.ncbi.nlm.nih.gov/36645560/>). Loftus et al. Insights Imaging 2023;14:8 [doi:10.1186/s13244-022-01358-6](https://doi.org/10.1186/s13244-022-01358-6)（核對依據：全文）
-55. <a id="r55"></a>[Alzheimer Disease Anti-Amyloid Immunotherapies: Imaging Recommendations and Practice Considerations for Monitoring of Amyloid-Related Imaging Abnormalities](<https://pubmed.ncbi.nlm.nih.gov/39179297/>). Cogswell et al. AJNR Am J Neuroradiol 2025;46:24-32 [doi:10.3174/ajnr.A8469](https://doi.org/10.3174/ajnr.A8469)（核對依據：摘要）
-56. <a id="r56"></a>[Practical Brain MRI Guidelines for Anti-Aβ Antibody Treatment in Early Symptomatic Alzheimer's Disease](<https://pubmed.ncbi.nlm.nih.gov/40189284/>). Kakeda S et al. Magn Reson Med Sci 2025;24 [doi:10.2463/mrms.gl.2025-1000](https://doi.org/10.2463/mrms.gl.2025-1000)（核對依據：全文節錄）
-57. <a id="r57"></a>[The Role of Amyloid PET in Imaging Neurodegenerative Disorders: A Review](<https://pubmed.ncbi.nlm.nih.gov/35649652/>). Chapleau et al. J Nucl Med 2022;63:13S-19S [doi:10.2967/jnumed.121.263195](https://doi.org/10.2967/jnumed.121.263195)（核對依據：全文）
-58. <a id="r58"></a>[The role of brain MR and FDG-PET in the diagnosis of neurodegenerative disease](<https://pubmed.ncbi.nlm.nih.gov/40903623/>). Anzai et al. Eur Radiol 2026;36:1746-1757 [doi:10.1007/s00330-025-11940-3](https://doi.org/10.1007/s00330-025-11940-3)（核對依據：全文）
-59. <a id="r59"></a>[Delphi consensus guidelines for the use of striatal dopaminergic imaging and cardiac metaiodobenzylguanidine (MIBG) scintigraphy for the diagnosis of dementia and mild cognitive impairment with Lewy bodies](<https://pubmed.ncbi.nlm.nih.gov/41797866/>). Donaghy PC et al. Alzheimers Dement (Amst) 2026;18:e70296 [doi:10.1002/dad2.70296](https://doi.org/10.1002/dad2.70296)（核對依據：摘要）
-60. <a id="r60"></a>[Characteristics of MRI lesions in AQP4 antibody-positive NMOSD, MOGAD, and multiple sclerosis: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/40773034/>). Leitner et al. J Neurol 2025;272:560 [doi:10.1007/s00415-025-13303-w](https://doi.org/10.1007/s00415-025-13303-w)（核對依據：全文）
-61. <a id="r61"></a>[Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease (MOGAD): A Review of Clinical and MRI Features, Diagnosis, and Management](<https://pubmed.ncbi.nlm.nih.gov/35785363/>). Sechi et al. Front Neurol 2022;13:885218 [doi:10.3389/fneur.2022.885218](https://doi.org/10.3389/fneur.2022.885218)（核對依據：全文）
-62. <a id="r62"></a>[Magnetic resonance imaging in neuromyelitis optica spectrum disorder](<https://pubmed.ncbi.nlm.nih.gov/34080180/>). Clarke et al. Clin Exp Immunol 2021;206:251-265 [doi:10.1111/cei.13630](https://doi.org/10.1111/cei.13630)（核對依據：摘要）
-63. <a id="r63"></a>[Updated French OFSEP recommendations for multiple sclerosis MRI: alignment with the 2024 McDonald criteria](<https://pubmed.ncbi.nlm.nih.gov/42250869/>). Lecler A et al. J Neuroradiol 2026;53:101576 [doi:10.1016/j.neurad.2026.101576](https://doi.org/10.1016/j.neurad.2026.101576)（核對依據：摘要）
-64. <a id="r64"></a>[ACR Appropriateness Criteria® Demyelinating Diseases](<https://pubmed.ncbi.nlm.nih.gov/41762178/>). Expert Panel on Neurologic Imaging et al. J Am Coll Radiol 2026;23:1183-1214 [doi:10.1016/j.jacr.2026.02.003](https://doi.org/10.1016/j.jacr.2026.02.003)（核對依據：摘要）
-65. <a id="r65"></a>[Latin American consensus recommendations on the role of magnetic resonance imaging in neuromyelitis optica spectrum disorder in clinical practice](<https://pubmed.ncbi.nlm.nih.gov/42956555/>). Carnero Contentti E et al. Mult Scler Relat Disord 2026;116:108027 [doi:10.1016/j.msard.2026.108027](https://doi.org/10.1016/j.msard.2026.108027)（核對依據：摘要）
-66. <a id="r66"></a>[Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD): Practical recommendations for diagnosis and management](<https://pubmed.ncbi.nlm.nih.gov/41167090/>). Sechi E et al. J Neuroimmunol 2026;410:578781 [doi:10.1016/j.jneuroim.2025.578781](https://doi.org/10.1016/j.jneuroim.2025.578781)（核對依據：摘要）
-67. <a id="r67"></a>[Use of MRI in neuromyelitis optica spectrum disorder and myelin oligodendrocyte glycoprotein antibody-associated disease - MAGNIMS consensus recommendations](<https://pubmed.ncbi.nlm.nih.gov/42806097/>). Cortese R et al. Nat Rev Neurol 2026 [doi:10.1038/s41582-026-01271-2](https://doi.org/10.1038/s41582-026-01271-2)（核對依據：摘要）
-68. <a id="r68"></a>[Leukodystrophy Imaging: Insights for Diagnostic Dilemmas](<https://pubmed.ncbi.nlm.nih.gov/38390857/>). Thakkar et al. Med Sci (Basel) 2024;12: [doi:10.3390/medsci12010007](https://doi.org/10.3390/medsci12010007)（核對依據：全文）
-69. <a id="r69"></a>[Partial epilepsy: A pictorial review of 3 TESLA magnetic resonance imaging features](<https://pubmed.ncbi.nlm.nih.gov/26375569/>). Abud et al. Clinics (Sao Paulo) 2015;70:654-61 [doi:10.6061/clinics/2015(09)10](https://doi.org/10.6061/clinics/2015(09)10)（核對依據：全文）
-70. <a id="r70"></a>[ESR Essentials: Image evaluation of patients with seizures and epilepsy-practice recommendations by the European Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/39699677/>). Bargalló N et al. Eur Radiol 2025;35:3385-3395 [doi:10.1007/s00330-024-11266-6](https://doi.org/10.1007/s00330-024-11266-6)（核對依據：摘要）
-71. <a id="r71"></a>[Recommendations for structural magnetic resonance imaging in infants with first afebrile seizure or new onset epilepsy: Evidence-based recommendations from the ILAE Neuroimaging Task Force](<https://pubmed.ncbi.nlm.nih.gov/41894169/>). Winston GP et al. Epilepsia 2026;67:2725-2738 [doi:10.1002/epi.70205](https://doi.org/10.1002/epi.70205)（核對依據：摘要）
-72. <a id="r72"></a>[Definitions and classification of malformations of cortical development: practical guidelines](<https://pubmed.ncbi.nlm.nih.gov/32779696/>). Severino et al. Brain 2020;143:2874-2894 [doi:10.1093/brain/awaa174](https://doi.org/10.1093/brain/awaa174)（核對依據：全文）
-73. <a id="r73"></a>[Magnetic resonance imaging in the clinical application of tuberous sclerosis complex](<https://pubmed.ncbi.nlm.nih.gov/43189763/>). Lin et al. Front Radiol 2026;6:2012147 [doi:10.3389/fradi.2026.2012147](https://doi.org/10.3389/fradi.2026.2012147)（核對依據：全文）
-74. <a id="r74"></a>[Magnetic Resonance Imaging in (Near-)Term Infants with Hypoxic-Ischemic Encephalopathy](<https://pubmed.ncbi.nlm.nih.gov/35328199/>). Parmentier et al. Diagnostics (Basel) 2022;12: [doi:10.3390/diagnostics12030645](https://doi.org/10.3390/diagnostics12030645)（核對依據：全文）
-75. <a id="r75"></a>[Cranial ultrasound for beginners](<https://pubmed.ncbi.nlm.nih.gov/34012859/>). Caro-Domínguez et al. Transl Pediatr 2021;10:1117-1137 [doi:10.21037/tp-20-399](https://doi.org/10.21037/tp-20-399)（核對依據：全文）
-76. <a id="r76"></a>[Cranial ultrasound findings in preterm germinal matrix haemorrhage, sequelae and outcome](<https://pubmed.ncbi.nlm.nih.gov/32218535/>). Parodi et al. Pediatr Res 2020;87:13-24 [doi:10.1038/s41390-020-0780-2](https://doi.org/10.1038/s41390-020-0780-2)（核對依據：全文）
-77. <a id="r77"></a>[Mechanical birth-related trauma to the neonate: An imaging perspective](<https://pubmed.ncbi.nlm.nih.gov/29356945/>). Chaturvedi et al. Insights Imaging 2018;9:103-118 [doi:10.1007/s13244-017-0586-x](https://doi.org/10.1007/s13244-017-0586-x)（核對依據：全文）
-78. <a id="r78"></a>[The Perplexity Surrounding Chiari Malformations - Are We Any Wiser Now?](<https://pubmed.ncbi.nlm.nih.gov/32943418/>). Hiremath et al. AJNR Am J Neuroradiol 2020;41:1975-1981 [doi:10.3174/ajnr.A6743](https://doi.org/10.3174/ajnr.A6743)（核對依據：全文）
-79. <a id="r79"></a>[Chiari Malformation (Update on Diagnosis and Treatment)](<https://pubmed.ncbi.nlm.nih.gov/35465876/>). Rosenblum et al. Neurol Clin 2022;40:297-307 [doi:10.1016/j.ncl.2021.11.007](https://doi.org/10.1016/j.ncl.2021.11.007)（核對依據：全文）
-80. <a id="r80"></a>[Quantitative fetal magnetic resonance imaging assessment of cystic posterior fossa malformations](<https://pubmed.ncbi.nlm.nih.gov/31595598/>). Dovjak et al. Ultrasound Obstet Gynecol 2020;56:78-85 [doi:10.1002/uog.21890](https://doi.org/10.1002/uog.21890)（核對依據：全文）
-81. <a id="r81"></a>[Evaluation of Posterior Fossa Biometric Measurements on Fetal MRI in the Evaluation of Dandy-Walker Continuum](<https://pubmed.ncbi.nlm.nih.gov/34266871/>). Nagaraj et al. AJNR Am J Neuroradiol 2021;42:1716-1721 [doi:10.3174/ajnr.A7215](https://doi.org/10.3174/ajnr.A7215)（核對依據：摘要）
-82. <a id="r82"></a>[Diffusion MRI in Evaluation of Pediatric Posterior Fossa Tumors](<https://pubmed.ncbi.nlm.nih.gov/33906305/>). Phuttharak et al. Asian Pac J Cancer Prev 2021;22:1129-1136 [doi:10.31557/APJCP.2021.22.4.1129](https://doi.org/10.31557/APJCP.2021.22.4.1129)（核對依據：全文）
-83. <a id="r83"></a>[Revised diagnostic criteria for neurofibromatosis type 1 and Legius syndrome: an international consensus recommendation](<https://pubmed.ncbi.nlm.nih.gov/34012067/>). Legius et al. Genet Med 2021;23:1506-1513 [doi:10.1038/s41436-021-01170-5](https://doi.org/10.1038/s41436-021-01170-5)（核對依據：全文）
-84. <a id="r84"></a>[ESR Essentials: neuroimaging of pediatric headaches in the emergent and non-emergent setting-practice recommendations by the European Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/41817704/>). Geraldo AF et al. Eur Radiol 2026;36:5962-5974 [doi:10.1007/s00330-026-12398-7](https://doi.org/10.1007/s00330-026-12398-7)（核對依據：摘要）
-85. <a id="r85"></a>[ESR Essentials: "Gadolinium-free" pediatric neuroimaging-practice recommendations by the European Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/42944874/>). Righini et al. Eur Radiol 2026;: [doi:10.1007/s00330-026-12973-y](https://doi.org/10.1007/s00330-026-12973-y)（核對依據：摘要）
-86. <a id="r86"></a>[ACR Appropriateness Criteria® Suspected Physical Abuse-Child: Update 2025](<https://pubmed.ncbi.nlm.nih.gov/41860516/>). Expert Panel on Pediatric Imaging et al. J Am Coll Radiol 2026;23:1613-1646 [doi:10.1016/j.jacr.2026.02.017](https://doi.org/10.1016/j.jacr.2026.02.017)（核對依據：摘要）
-87. <a id="r87"></a>[Imaging of Abusive Head Trauma : A Radiologists' Perspective](<https://pubmed.ncbi.nlm.nih.gov/35483021/>). Cheon et al. J Korean Neurosurg Soc 2022;65:397-407 [doi:10.3340/jkns.2021.0297](https://doi.org/10.3340/jkns.2021.0297)（核對依據：全文）
-88. <a id="r88"></a>[Clinical practice guideline for early detection of cerebral palsy: GRADE-based recommendations for Latin American health systems](<https://pubmed.ncbi.nlm.nih.gov/43155042/>). Ruiz Brunner M et al. Dev Med Child Neurol 2026 [doi:10.1111/dmcn.70640](https://doi.org/10.1111/dmcn.70640)（核對依據：摘要）
-89. <a id="r89"></a>[Brain abscess and necrotic brain tumor: discrimination with proton MR spectroscopy and diffusion-weighted imaging](<https://pubmed.ncbi.nlm.nih.gov/12223380/>). Lai et al. AJNR Am J Neuroradiol 2002;23:1369-77（核對依據：摘要）
-90. <a id="r90"></a>[Magnetic Resonance Imaging Findings in Viral Encephalitis: A Pictorial Essay](<https://pubmed.ncbi.nlm.nih.gov/30271050/>). Jayaraman et al. J Neurosci Rural Pract 2018;9:556-560 [doi:10.4103/jnrp.jnrp_120_18](https://doi.org/10.4103/jnrp.jnrp_120_18)（核對依據：全文）
-91. <a id="r91"></a>[Autoimmune Encephalitis: Pathophysiology and Imaging Review of an Overlooked Diagnosis](<https://pubmed.ncbi.nlm.nih.gov/28183838/>). Kelley et al. AJNR Am J Neuroradiol 2017;38:1070-1078 [doi:10.3174/ajnr.A5086](https://doi.org/10.3174/ajnr.A5086)（核對依據：摘要）
-92. <a id="r92"></a>[European society of Clinical Microbiology and Infectious Diseases guidelines on diagnosis and treatment of brain abscess in children and adults](<https://pubmed.ncbi.nlm.nih.gov/37648062/>). Bodilsen J et al. Clin Microbiol Infect 2024;30:66-89 [doi:10.1016/j.cmi.2023.08.016](https://doi.org/10.1016/j.cmi.2023.08.016)（核對依據：摘要）
-93. <a id="r93"></a>[Clinical guidance for the diagnosis and management of neurosarcoidosis: recommendations from the UK Neurosarcoidosis Rare Disease Collaborative Network and the Association of British Neurologists](<https://pubmed.ncbi.nlm.nih.gov/43098727/>). Arun T et al. J Neurol Neurosurg Psychiatry 2026 [doi:10.1136/jnnp-2026-339813](https://doi.org/10.1136/jnnp-2026-339813)（核對依據：摘要）
-94. <a id="r94"></a>[Management of suspected infectious and autoimmune encephalitis in adults - National Guidelines from the United Kingdom Joint Societies](<https://pubmed.ncbi.nlm.nih.gov/42863638/>). Michael BD et al. J Infect 2026 [doi:10.1016/j.jinf.2026.106873](https://doi.org/10.1016/j.jinf.2026.106873)（核對依據：摘要）
-95. <a id="r95"></a>[Management of suspected infectious and autoimmune encephalitis in children - National Guidelines from the United Kingdom Joint Societies](<https://pubmed.ncbi.nlm.nih.gov/43025661/>). Ray ST et al. J Infect 2026 [doi:10.1016/j.jinf.2026.106890](https://doi.org/10.1016/j.jinf.2026.106890)（核對依據：摘要）
-96. <a id="r96"></a>[Imaging Markers for Normal Pressure Hydrocephalus: An Overview](<https://pubmed.ncbi.nlm.nih.gov/37238936/>). Pyrgelis et al. Biomedicines 2023;11: [doi:10.3390/biomedicines11051265](https://doi.org/10.3390/biomedicines11051265)（核對依據：全文）
-97. <a id="r97"></a>[Idiopathic intracranial hypertension: Imaging and clinical fundamentals](<https://pubmed.ncbi.nlm.nih.gov/39801664/>). Arkoudis et al. World J Radiol 2024;16:722-748 [doi:10.4329/wjr.v16.i12.722](https://doi.org/10.4329/wjr.v16.i12.722)（核對依據：全文）
-98. <a id="r98"></a>[Imaging of Atypical and Complicated Posterior Reversible Encephalopathy Syndrome](<https://pubmed.ncbi.nlm.nih.gov/31551919/>). Saad et al. Front Neurol 2019;10:964 [doi:10.3389/fneur.2019.00964](https://doi.org/10.3389/fneur.2019.00964)（核對依據：摘要）
-99. <a id="r99"></a>[Reversible Cerebral Vasoconstriction Syndrome, Part 2: Diagnostic Work-Up, Imaging Evaluation, and Differential Diagnosis](<https://pubmed.ncbi.nlm.nih.gov/25614476/>). Miller et al. AJNR Am J Neuroradiol 2015;36:1580-8 [doi:10.3174/ajnr.A4215](https://doi.org/10.3174/ajnr.A4215)（核對依據：全文）
-100. <a id="r100"></a>[ACR Appropriateness Criteria® Hydrocephalus-Child](<https://pubmed.ncbi.nlm.nih.gov/41973891/>). Expert Panel on Pediatric Imaging et al. J Am Coll Radiol 2026;23:1738-1752 [doi:10.1016/j.jacr.2026.03.007](https://doi.org/10.1016/j.jacr.2026.03.007)（核對依據：摘要）
-101. <a id="r101"></a>[Multidisciplinary consensus guideline for the diagnosis and management of spontaneous intracranial hypotension](<https://pubmed.ncbi.nlm.nih.gov/37147116/>). Cheema et al. J Neurol Neurosurg Psychiatry 2023;94:835-843 [doi:10.1136/jnnp-2023-331166](https://doi.org/10.1136/jnnp-2023-331166)（核對依據：全文）
-102. <a id="r102"></a>[Spontaneous intracranial hypotension: diagnostic and therapeutic workup](<https://pubmed.ncbi.nlm.nih.gov/34297176/>). Luetzen et al. Neuroradiology 2021;63:1765-1772 [doi:10.1007/s00234-021-02766-z](https://doi.org/10.1007/s00234-021-02766-z)（核對依據：全文）
-103. <a id="r103"></a>[Spontaneous Intracranial Hypotension: A Systematic Imaging Approach for CSF Leak Localization and Management Based on MRI and Digital Subtraction Myelography](<https://pubmed.ncbi.nlm.nih.gov/30923083/>). Farb et al. AJNR Am J Neuroradiol 2019;40:745-753 [doi:10.3174/ajnr.A6016](https://doi.org/10.3174/ajnr.A6016)（核對依據：摘要）
-104. <a id="r104"></a>[MDCT imaging of traumatic brain injury](<https://pubmed.ncbi.nlm.nih.gov/26607650/>). Lolli et al. Br J Radiol 2016;89:20150849 [doi:10.1259/bjr.20150849](https://doi.org/10.1259/bjr.20150849)（核對依據：全文）
-105. <a id="r105"></a>[Neuroimaging of Traumatic Brain Injury](<https://pubmed.ncbi.nlm.nih.gov/30577545/>). Douglas et al. Med Sci (Basel) 2018;7: [doi:10.3390/medsci7010002](https://doi.org/10.3390/medsci7010002)（核對依據：全文）
-106. <a id="r106"></a>[Executive summary of the joint consensus statement from the European association of neurosurgical societies (EANS) and the world society of emergency surgery (WSES) on the management of the pregnant women with severe isolated traumatic brain injury](<https://pubmed.ncbi.nlm.nih.gov/43145426/>). Picetti et al. World J Emerg Surg 2026;21(1) [doi:10.1186/s13017-026-00728-5](https://doi.org/10.1186/s13017-026-00728-5)（核對依據：全文）
-107. <a id="r107"></a>[Neuroimaging Characterization of Acute Traumatic Brain Injury with Focus on Frontline Clinicians: Recommendations from the 2024 National Institute of Neurological Disorders and Stroke Traumatic Brain Injury Classification and Nomenclature Initiative Imaging Working Group](<https://pubmed.ncbi.nlm.nih.gov/40393517/>). Mac Donald CL et al. J Neurotrauma 2025;42:1056-1064 [doi:10.1089/neu.2025.0079](https://doi.org/10.1089/neu.2025.0079)（核對依據：摘要）
-108. <a id="r108"></a>[ACR Appropriateness Criteria® Low Back Pain: 2021 Update](<https://pubmed.ncbi.nlm.nih.gov/34794594/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2021;18:S361-S379 [doi:10.1016/j.jacr.2021.08.002](https://doi.org/10.1016/j.jacr.2021.08.002)（核對依據：摘要）
-109. <a id="r109"></a>[ACR Appropriateness Criteria® Thoracic Back Pain](<https://pubmed.ncbi.nlm.nih.gov/39488357/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2024;21:S504-S517 [doi:10.1016/j.jacr.2024.08.016](https://doi.org/10.1016/j.jacr.2024.08.016)（核對依據：摘要）
-110. <a id="r110"></a>[Clinical Practice Guideline: Nonspecific Neck Pain](<https://pubmed.ncbi.nlm.nih.gov/40665902/>). El-Allawy A et al. Dtsch Arztebl Int 2025;122:552-557 [doi:10.3238/arztebl.m2025.0119](https://doi.org/10.3238/arztebl.m2025.0119)（核對依據：摘要）
-111. <a id="r111"></a>[ACR Appropriateness Criteria® Back Pain-Child: 2024 Update](<https://pubmed.ncbi.nlm.nih.gov/40409897/>). Expert Panel on Pediatric Imaging et al. J Am Coll Radiol 2025;22:S79-S107 [doi:10.1016/j.jacr.2025.02.037](https://doi.org/10.1016/j.jacr.2025.02.037)（核對依據：摘要）
-112. <a id="r112"></a>[Lumbar disc nomenclature: version 2.0: Recommendations of the combined task forces of the North American Spine Society, the American Society of Spine Radiology and the American Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/24768732/>). Fardon et al. Spine J 2014;14:2525-45 [doi:10.1016/j.spinee.2014.04.022](https://doi.org/10.1016/j.spinee.2014.04.022)（核對依據：摘要）
-113. <a id="r113"></a>[Consensus practice guidelines on sacroiliac joint complex pain from a multispecialty, international working group](<https://pubmed.ncbi.nlm.nih.gov/41318933/>). McCormick ZL et al. Pain Med 2025;26:817-917 [doi:10.1093/pm/pnaf129](https://doi.org/10.1093/pm/pnaf129)（核對依據：摘要）
-114. <a id="r114"></a>[Advanced Spine Imaging: Technical Updates and Practice Recommendations](<https://pubmed.ncbi.nlm.nih.gov/41887744/>). Madhavan AA et al. AJNR Am J Neuroradiol 2026;47:2689-2701 [doi:10.3174/ajnr.A9314](https://doi.org/10.3174/ajnr.A9314)（核對依據：摘要）
-115. <a id="r115"></a>[ACR Appropriateness Criteria® Acute Spinal Trauma: 2024 Update](<https://pubmed.ncbi.nlm.nih.gov/40409895/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2025;22:S48-S66 [doi:10.1016/j.jacr.2025.02.013](https://doi.org/10.1016/j.jacr.2025.02.013)（核對依據：摘要）
-116. <a id="r116"></a>[AO Spine Clinical Practice Recommendations for the Management of Subaxial Spine Fractures](<https://pubmed.ncbi.nlm.nih.gov/41580985/>). Camino-Willhuber G et al. Global Spine J 2026;16:1411-1417 [doi:10.1177/21925682261421911](https://doi.org/10.1177/21925682261421911)（核對依據：摘要）
-117. <a id="r117"></a>[Cervical spine clearance in pediatric trauma patients - Consensus algorithm of the Pediatric Spinal Trauma Group of the Spine Section of the German Society for Orthopedic and Trauma Surgery (DGOU)](<https://pubmed.ncbi.nlm.nih.gov/42301328/>). Bolte J et al. Eur J Trauma Emerg Surg 2026;52 [doi:10.1007/s00068-026-03088-6](https://doi.org/10.1007/s00068-026-03088-6)（核對依據：摘要）
-118. <a id="r118"></a>[The craniocervical junction: embryology, anatomy, biomechanics and imaging in blunt trauma](<https://pubmed.ncbi.nlm.nih.gov/27815845/>). Offiah et al. Insights Imaging 2017;8:29-47 [doi:10.1007/s13244-016-0530-5](https://doi.org/10.1007/s13244-016-0530-5)（核對依據：全文）
-119. <a id="r119"></a>[MDCT and MRI evaluation of cervical spine trauma](<https://pubmed.ncbi.nlm.nih.gov/24338595/>). Utz et al. Insights Imaging 2014;5:67-75 [doi:10.1007/s13244-013-0304-2](https://doi.org/10.1007/s13244-013-0304-2)（核對依據：全文）
-120. <a id="r120"></a>[MDCT of acute subaxial cervical spine trauma: a mechanism-based approach](<https://pubmed.ncbi.nlm.nih.gov/24554380/>). Raniga et al. Insights Imaging 2014;5:321-38 [doi:10.1007/s13244-014-0311-y](https://doi.org/10.1007/s13244-014-0311-y)（核對依據：全文）
-121. <a id="r121"></a>[Towards a standardized reporting of the impact of magnetic resonance imaging on the decision-making of thoracolumbar fractures without neurological deficit: Conceptual framework and proposed methodology](<https://pubmed.ncbi.nlm.nih.gov/38590587/>). Aly et al. Brain Spine 2024;4:102787 [doi:10.1016/j.bas.2024.102787](https://doi.org/10.1016/j.bas.2024.102787)（核對依據：全文）
-122. <a id="r122"></a>[Basilar Invagination Diagnosis, Classification, and Radiology: WFNS Spine Committee Recommendations](<https://pubmed.ncbi.nlm.nih.gov/40331793/>). Yaman O et al. Spine (Phila Pa 1976) 2025;50:E200-E207 [doi:10.1097/BRS.0000000000005308](https://doi.org/10.1097/BRS.0000000000005308)（核對依據：摘要）
-123. <a id="r123"></a>[AO Spine Clinical Practice Recommendations for Mild Degenerative Cervical Myelopathy: Contemporary Concepts](<https://pubmed.ncbi.nlm.nih.gov/42784504/>). Neal CJ et al. Global Spine J 2026 [doi:10.1177/21925682261492222](https://doi.org/10.1177/21925682261492222)（核對依據：摘要）
-124. <a id="r124"></a>[AO Spine Clinical Practice Recommendations for Diagnosis and Management of Degenerative Cervical Myelopathy: Evidence Based Decision Making - A Review of Cutting Edge Recent Literature Related to Degenerative Cervical Myelopathy](<https://pubmed.ncbi.nlm.nih.gov/40257837/>). Fehlings MG et al. Global Spine J 2025;15:2585-2593 [doi:10.1177/21925682251331050](https://doi.org/10.1177/21925682251331050)（核對依據：摘要）
-125. <a id="r125"></a>[Developing Consensus on the Diagnosis and Management of Cauda Equina Syndrome: A Modified Delphi Study](<https://pubmed.ncbi.nlm.nih.gov/42933725/>). Kathawate VG et al. World Neurosurg 2026;216:125446 [doi:10.1016/j.wneu.2026.125446](https://doi.org/10.1016/j.wneu.2026.125446)（核對依據：摘要）
-126. <a id="r126"></a>[Imaging of intramedullary tumours of the spinal cord](<https://pubmed.ncbi.nlm.nih.gov/39777329/>). Sąsiadek et al. Pol J Radiol 2024;89:e531-e540 [doi:10.5114/pjr/192424](https://doi.org/10.5114/pjr/192424)（核對依據：全文）
-127. <a id="r127"></a>[Location, length, and enhancement: systematic approach to differentiating intramedullary spinal cord lesions](<https://pubmed.ncbi.nlm.nih.gov/29949034/>). Mohajeri Moghaddam et al. Insights Imaging 2018;9:511-526 [doi:10.1007/s13244-018-0608-3](https://doi.org/10.1007/s13244-018-0608-3)（核對依據：全文）
-128. <a id="r128"></a>[Chiari Malformation: Diagnosis, Classifications, Natural History, and Conservative Management. World Federation of Neurosurgical Societies Spine Committee Recommendations](<https://pubmed.ncbi.nlm.nih.gov/39925305/>). Costa F et al. Spine (Phila Pa 1976) 2025;50:767-778 [doi:10.1097/BRS.0000000000005289](https://doi.org/10.1097/BRS.0000000000005289)（核對依據：摘要）
-129. <a id="r129"></a>[Imaging of Spondylodiscitis: A Comprehensive Updated Review-Multimodality Imaging Findings, Differential Diagnosis, and Specific Microorganisms Detection](<https://pubmed.ncbi.nlm.nih.gov/38792723/>). Crombé et al. Microorganisms 2024;12: [doi:10.3390/microorganisms12050893](https://doi.org/10.3390/microorganisms12050893)（核對依據：全文）
-130. <a id="r130"></a>[Recommendations of the International Consensus Meeting (ICM) 2025 on Spinal Infections: Part A Pyogenic Spondylodiscitis](<https://pubmed.ncbi.nlm.nih.gov/42678285/>). Rajasekaran S et al. Global Spine J 2026;16:27S-70S [doi:10.1177/21925682261454361](https://doi.org/10.1177/21925682261454361)（核對依據：摘要）
-131. <a id="r131"></a>[Recommendations of the International Consensus Meeting (ICM) 2025 on Spinal Infections: Part B Tubercular Spondylodiscitis](<https://pubmed.ncbi.nlm.nih.gov/42678288/>). Rajasekaran S et al. Global Spine J 2026;16:71S-107S [doi:10.1177/21925682261454366](https://doi.org/10.1177/21925682261454366)（核對依據：摘要）
-132. <a id="r132"></a>[AO Spine Clinical Practice Recommendations for the Management of Spinal Tuberculosis](<https://pubmed.ncbi.nlm.nih.gov/42533326/>). Scherer J et al. Global Spine J 2026;16:3716-3725 [doi:10.1177/21925682261474130](https://doi.org/10.1177/21925682261474130)（核對依據：摘要）
-133. <a id="r133"></a>[Evidence-based management of metastatic spinal cord compression (MSCC): expert recommendations for standardizing care in Spain](<https://pubmed.ncbi.nlm.nih.gov/42228280/>). Conde-Moreno AJ et al. Clin Transl Oncol 2026;28:5173-5189 [doi:10.1007/s12094-026-04345-1](https://doi.org/10.1007/s12094-026-04345-1)（核對依據：摘要）
-134. <a id="r134"></a>[Radiological diagnosis of malignant spinal cord compression syndrome: Consensus document from SENR, SERAU, SERME, SERAM](<https://pubmed.ncbi.nlm.nih.gov/40412852/>). Pérez Lara et al. Radiologia (Engl Ed) 2025;67:384-394 [doi:10.1016/j.rxeng.2024.12.001](https://doi.org/10.1016/j.rxeng.2024.12.001)（核對依據：摘要）
-135. <a id="r135"></a>[Practical Guidelines for Spinal Stereotactic Body Radiation Therapy Posttreatment Follow-Up: Empirical Consensus From Quebec Oncology Centers](<https://pubmed.ncbi.nlm.nih.gov/42009281/>). Fabi F et al. Pract Radiat Oncol 2026 [doi:10.1016/j.prro.2026.03.011](https://doi.org/10.1016/j.prro.2026.03.011)（核對依據：摘要）
-136. <a id="r136"></a>[Global Consensus on the Management of Primary Localized Chordoma](<https://pubmed.ncbi.nlm.nih.gov/42424068/>). Radaelli S et al. JAMA Oncol 2026;12:1018-1026 [doi:10.1001/jamaoncol.2026.2054](https://doi.org/10.1001/jamaoncol.2026.2054)（核對依據：摘要）
-137. <a id="r137"></a>[Imaging diagnosis in peripheral nerve injury](<https://pubmed.ncbi.nlm.nih.gov/37780718/>). Dong et al. Front Neurol 2023;14:1250808 [doi:10.3389/fneur.2023.1250808](https://doi.org/10.3389/fneur.2023.1250808)（核對依據：全文）
-138. <a id="r138"></a>[Peripheral nerve magnetic resonance imaging](<https://pubmed.ncbi.nlm.nih.gov/31700612/>). Chen et al. F1000Res 2019;8: [doi:10.12688/f1000research.19695.1](https://doi.org/10.12688/f1000research.19695.1)（核對依據：全文）
-139. <a id="r139"></a>[High-Resolution Ultrasound for Diagnosing Severity of Traumatic Peripheral Nerve Injuries-in-Continuity: A Systematic Review, Meta-Analysis of Individual Participants' Data, and Illustrative Patient Series](<https://pubmed.ncbi.nlm.nih.gov/42706744/>). Cathey JM et al. Muscle Nerve 2026;74:1406-1414 [doi:10.1002/mus.70393](https://doi.org/10.1002/mus.70393)（核對依據：摘要）
-140. <a id="r140"></a>[AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice Implications](<https://pubmed.ncbi.nlm.nih.gov/42970225/>). Wright JL et al. J Gen Intern Med 2026 [doi:10.1007/s11606-026-10968-5](https://doi.org/10.1007/s11606-026-10968-5)（核對依據：摘要）
-141. <a id="r141"></a>[Ultrasound-guided versus landmark-guided corticosteroid injections for carpal tunnel syndrome: an overview and cross-sectional analysis of overlapping meta-analyses of randomized controlled trials](<https://pubmed.ncbi.nlm.nih.gov/42803940/>). Zhang S et al. Eur Radiol 2027;37:230-240 [doi:10.1007/s00330-026-12858-0](https://doi.org/10.1007/s00330-026-12858-0)（核對依據：摘要）
-142. <a id="r142"></a>[Ultrasound assessment of peripheral nerve size in Guillain-Barré syndrome: A systematic review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/40782205/>). Alomari O et al. Neuroradiology 2026;68:181-208 [doi:10.1007/s00234-025-03728-5](https://doi.org/10.1007/s00234-025-03728-5)（核對依據：摘要）
-143. <a id="r143"></a>[Defining and managing NF1-related peripheral nerve sheath tumors at risk for malignant transformation: Consensus from the Atypical Neurofibroma Symposium](<https://pubmed.ncbi.nlm.nih.gov/43021633/>). Romo CG et al. Neuro Oncol 2026 [doi:10.1093/neuonc/noag275](https://doi.org/10.1093/neuonc/noag275)（核對依據：摘要）
-144. <a id="r144"></a>[Mechanical Thrombectomy in Ischemic Stroke With a Medium or Distal Arterial Occlusion: The DISCOUNT Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42485024/>). Clarençon F et al. JAMA 2026;336:755-764 [doi:10.1001/jama.2026.8977](https://doi.org/10.1001/jama.2026.8977)（核對依據：摘要）
-145. <a id="r145"></a>[Endovascular treatment for medium or distal vessel occlusion stroke (DISTAL): 12-month outcomes of a multicentre, open-label, randomised trial](<https://pubmed.ncbi.nlm.nih.gov/42105785/>). Fischer U et al. Lancet Neurol 2026;25:571-580 [doi:10.1016/S1474-4422(26)00169-9](https://doi.org/10.1016/S1474-4422(26)00169-9)（核對依據：摘要）
-146. <a id="r146"></a>[Endovascular Thrombectomy in Medium and Distal Vessel Occlusions: A Focused Guideline From the Society of Vascular and Interventional Neurology Guidelines and Practice Standards Committee](<https://pubmed.ncbi.nlm.nih.gov/42404835/>). Majidi S et al. Stroke Vasc Interv Neurol 2026;6:e002314 [doi:10.1161/SVIN.125.002314](https://doi.org/10.1161/SVIN.125.002314)（核對依據：全文節錄）
-147. <a id="r147"></a>[Endovascular Thrombectomy in Patients With Largest Baseline Infarcts (ASPECTS 0-2): An Ancillary Analysis of the LASTE Trial](<https://pubmed.ncbi.nlm.nih.gov/41979451/>). Lapergue B et al. Stroke 2026;57:1504-1512 [doi:10.1161/STROKEAHA.125.054161](https://doi.org/10.1161/STROKEAHA.125.054161)（核對依據：摘要）
-148. <a id="r148"></a>[Trial of Endovascular Therapy for Mild Stroke with Large-Vessel Occlusion](<https://pubmed.ncbi.nlm.nih.gov/42929671/>). Liu J et al. N Engl J Med 2026;395:2015-2026 [doi:10.1056/NEJMoa2609149](https://doi.org/10.1056/NEJMoa2609149)（核對依據：摘要）
-149. <a id="r149"></a>[Endovascular vs Medical Treatment of Basilar Artery Occlusion: 3-Year Outcomes of the ATTENTION Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/41460644/>). Hu W et al. JAMA Neurol 2026;83:107-114 [doi:10.1001/jamaneurol.2025.5077](https://doi.org/10.1001/jamaneurol.2025.5077)（核對依據：摘要）
-150. <a id="r150"></a>[Decision-Making for Endovascular Thrombectomy in Patients With Large Vessel Occlusions and Mild Neurological Deficit: A Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/41084289/>). Bosshart SL et al. J Stroke 2025;27:338-349 [doi:10.5853/jos.2025.00304](https://doi.org/10.5853/jos.2025.00304)（核對依據：摘要）
-151. <a id="r151"></a>[Adjunctive Intra-Arterial Alteplase After Successful Thrombectomy for Acute Ischemic Stroke: The CHOICE-2 Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42096239/>). Renú A et al. JAMA 2026;335:1859-1869 [doi:10.1001/jama.2026.5164](https://doi.org/10.1001/jama.2026.5164)（核對依據：摘要）
-152. <a id="r152"></a>[Efficacy and safety of tirofiban after successful endovascular reperfusion in acute ischaemic stroke (ATTRACTION) in China: a multicentre, double-blind, randomised controlled trial](<https://pubmed.ncbi.nlm.nih.gov/42341797/>). Huang H et al. Lancet 2026;408:263-274 [doi:10.1016/S0140-6736(26)00983-9](https://doi.org/10.1016/S0140-6736(26)00983-9)（核對依據：摘要）
-153. <a id="r153"></a>[Personalized Blood Pressure Targeting After Endovascular Therapy for Acute Ischemic Stroke: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42258192/>). Camps-Renom P et al. JAMA Neurol 2026;83:788-797 [doi:10.1001/jamaneurol.2026.1706](https://doi.org/10.1001/jamaneurol.2026.1706)（核對依據：摘要）
-154. <a id="r154"></a>[Cerebral No-Reflow after Thrombectomy: International Delphi Consensus on Definition and Imaging Assessment](<https://pubmed.ncbi.nlm.nih.gov/42861924/>). Mujanovic A et al. Ann Neurol 2026;100:1188-1200 [doi:10.1002/ana.78387](https://doi.org/10.1002/ana.78387)（核對依據：摘要）
-155. <a id="r155"></a>[Endovascular Therapy in Intracranial Atherosclerotic Stenosis-Related Large Vessel Occlusion Stroke: A Brief Practice Update and Consensus Statement From the SVIN](<https://pubmed.ncbi.nlm.nih.gov/42974351/>). Al Kasab S et al. Stroke Vasc Interv Neurol 2026;6:e002529 [doi:10.1161/SVIN.126.002529](https://doi.org/10.1161/SVIN.126.002529)（核對依據：摘要）
-156. <a id="r156"></a>[Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines committee, endorsed by ANZSNR and ESMINT](<https://pubmed.ncbi.nlm.nih.gov/43212077/>). Prestigiacomo et al. J Neurointerv Surg 2026;: [doi:10.1136/jnis-2026-026362](https://doi.org/10.1136/jnis-2026-026362)（核對依據：摘要）
-157. <a id="r157"></a>[A Review of Intracranial Aneurysm Imaging Modalities, from CT to State-of-the-Art MR](<https://pubmed.ncbi.nlm.nih.gov/39443148/>). Allaw et al. AJNR Am J Neuroradiol 2025;46:1082-1092 [doi:10.3174/ajnr.A8549](https://doi.org/10.3174/ajnr.A8549)（核對依據：全文）
-158. <a id="r158"></a>[Grades of brain arteriovenous malformations and risk of hemorrhage and death](<https://pubmed.ncbi.nlm.nih.gov/30911574/>). Stefani et al. Ann Clin Transl Neurol 2019;6:508-514 [doi:10.1002/acn3.723](https://doi.org/10.1002/acn3.723)（核對依據：全文）
-159. <a id="r159"></a>[European Stroke Organisation (ESO), European Association of Neurosurgical Societies (EANS) and European Society for Minimally Invasive Neurological Therapy (ESMINT) guideline on aneurysmal subarachnoid haemorrhage](<https://pubmed.ncbi.nlm.nih.gov/42095754/>). Vergouwen MDI et al. Eur Stroke J 2026;11 [doi:10.1093/esj/aakag043](https://doi.org/10.1093/esj/aakag043)（核對依據：摘要）
-160. <a id="r160"></a>[Conservative management of brain arteriovenous malformations: results of the prospective observation registry of a pragmatic trial](<https://pubmed.ncbi.nlm.nih.gov/39393100/>). Darsaut TE et al. J Neurosurg 2025;142:637-646 [doi:10.3171/2024.5.JNS24623](https://doi.org/10.3171/2024.5.JNS24623)（核對依據：摘要）
-161. <a id="r161"></a>[Outcomes following stereotactic radiosurgery for high-grade brain arteriovenous malformations: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/39919274/>). Farhad I et al. J Neurosurg 2025;142:1763-1775 [doi:10.3171/2024.9.JNS241110](https://doi.org/10.3171/2024.9.JNS241110)（核對依據：摘要）
-162. <a id="r162"></a>[Comparative Efficacy and Safety of Endovascular Versus Surgical Treatment in Spinal Dural Arteriovenous Fistulas : A Systematic Review and Meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/39835409/>). Musmar B et al. Spine (Phila Pa 1976) 2025;50:562-574 [doi:10.1097/BRS.0000000000005226](https://doi.org/10.1097/BRS.0000000000005226)（核對依據：摘要）
-163. <a id="r163"></a>[European Stroke Organisation guidelines on treatment of patients with intracranial atherosclerotic disease](<https://pubmed.ncbi.nlm.nih.gov/36082254/>). Psychogios M et al. Eur Stroke J 2022;7:III-IV [doi:10.1177/23969873221099715](https://doi.org/10.1177/23969873221099715)（核對依據：摘要）
-164. <a id="r164"></a>[Drug-coated Balloon for Endovascular Treatment of Symptomatic Intracranial Stenotic Disease: A Multicenter Randomized Controlled Trial](<https://pubmed.ncbi.nlm.nih.gov/41557900/>). Guan S et al. Radiology 2026;318:e250893 [doi:10.1148/radiol.250893](https://doi.org/10.1148/radiol.250893)（核對依據：摘要）
-165. <a id="r165"></a>[Optimised medical therapy alone versus optimised medical therapy plus revascularisation for asymptomatic or low-to-intermediate risk symptomatic carotid stenosis (ECST-2): 2-year interim results of a multicentre randomised trial](<https://pubmed.ncbi.nlm.nih.gov/40252662/>). Donners SJA et al. Lancet Neurol 2025;24:389-399 [doi:10.1016/S1474-4422(25)00107-3](https://doi.org/10.1016/S1474-4422(25)00107-3)（核對依據：摘要）
-166. <a id="r166"></a>[Recommendations from the International Paediatric Stroke Organization on pediatric neurointerventional best practices based on Delphi consensus](<https://pubmed.ncbi.nlm.nih.gov/40500125/>). Bhatia KD et al. J Neurointerv Surg 2026;18:1184-1189 [doi:10.1136/jnis-2025-023345](https://doi.org/10.1136/jnis-2025-023345)（核對依據：摘要）
-167. <a id="r167"></a>[Middle meningeal artery as a pathway to innovative treatments: ARISE III consensus recommendations](<https://pubmed.ncbi.nlm.nih.gov/42097871/>). Samaniego EA et al. J Neurointerv Surg 2026 [doi:10.1136/jnis-2026-025150](https://doi.org/10.1136/jnis-2026-025150)（核對依據：摘要）
-168. <a id="r168"></a>[Consensus Statement on Middle Meningeal Artery Embolization in Chronic Subdural Hematoma Treatment: A Guideline from the Society of Vascular and Interventional Neurology Guidelines and Practice Standards Committee](<https://pubmed.ncbi.nlm.nih.gov/41608698/>). Siddiq F et al. Stroke Vasc Interv Neurol 2025;5:e001814 [doi:10.1161/SVIN.125.001814](https://doi.org/10.1161/SVIN.125.001814)（核對依據：摘要）
-169. <a id="r169"></a>[Management of Chronic Subdural Hematoma With Adjunctive Embolization of Middle Meningeal Artery: The EMMA-Can Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42060283/>). Shankar JJS et al. JAMA 2026;335:1787-1795 [doi:10.1001/jama.2026.4910](https://doi.org/10.1001/jama.2026.4910)（核對依據：摘要）
-170. <a id="r170"></a>[Middle Meningeal Artery Embolization With n-Butyl Cyanoacrylate in Patients With Chronic Subdural Hematoma: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42295790/>). Kellner CP et al. JAMA Neurol 2026;83:749-758 [doi:10.1001/jamaneurol.2026.1542](https://doi.org/10.1001/jamaneurol.2026.1542)（核對依據：摘要）
-171. <a id="r171"></a>[Meningeal Embolization for Preventing Chronic Subdural Hematoma Recurrence After Surgery: The EMPROTECT Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/40471557/>). Shotar E et al. JAMA 2025;334:127-135 [doi:10.1001/jama.2025.7583](https://doi.org/10.1001/jama.2025.7583)（核對依據：摘要）
-172. <a id="r172"></a>[Middle Meningeal Artery Embolization for Subdural Hematoma: CT/MRI End Points of the EMBOLISE Trial](<https://pubmed.ncbi.nlm.nih.gov/41591252/>). Kniep H et al. Radiology 2026;318:e251746 [doi:10.1148/radiol.251746](https://doi.org/10.1148/radiol.251746)（核對依據：摘要）
-173. <a id="r173"></a>[ESR Essentials: Vertebral augmentation for osteoporotic fractures-practice recommendations by the Cardiovascular and Interventional Radiological Society of Europe](<https://pubmed.ncbi.nlm.nih.gov/41184540/>). Moschovaki-Zeiger O et al. Eur Radiol 2026;36:3184-3191 [doi:10.1007/s00330-025-12119-6](https://doi.org/10.1007/s00330-025-12119-6)（核對依據：摘要）
-174. <a id="r174"></a>[Multidisciplinary management of acute osteoporotic vertebral fracture: results of a national Delphi consensus](<https://pubmed.ncbi.nlm.nih.gov/41699302/>). Alvarez-Galovich L et al. Arch Osteoporos 2026;21:38 [doi:10.1007/s11657-026-01670-4](https://doi.org/10.1007/s11657-026-01670-4)（核對依據：摘要）
-175. <a id="r175"></a>[Complications of Percutaneous Vertebroplasty: A Pictorial Review](<https://pubmed.ncbi.nlm.nih.gov/37763655/>). Cavka et al. Medicina (Kaunas) 2023;59: [doi:10.3390/medicina59091536](https://doi.org/10.3390/medicina59091536)（核對依據：全文）
-176. <a id="r176"></a>[Image-guided injections for facet joint pain: evidence-based Delphi conjoined consensus paper from the European Society of Musculoskeletal Radiology and European Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/40338342/>). Sconfienza LM et al. Eur Radiol 2025;35:6958-6966 [doi:10.1007/s00330-025-11651-9](https://doi.org/10.1007/s00330-025-11651-9)（核對依據：摘要）
-177. <a id="r177"></a>[Anticoagulation for IR Procedures（依 2019 SIR 共識）](<https://vimbook.vumc.org/radiology/anticoagulation-ir-procedures>). Vanderbilt University Medical Center（核對依據：網頁）
-178. <a id="r178"></a>[Periprocedural Anticoagulation Recommendations – 2019 SIR Guideline Update](<https://www.haltonhealthcare.on.ca/site_files/content/services/pdf/diagnostic_imaging/angiography/preprocedure-anticoagulation-management-guidelines.pdf>). Halton Healthcare（核對依據：網頁）
+11. <a id="r11"></a>[Magnetic resonance imaging of arterial stroke mimics: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/29934921/>). Adam G et al. Insights Imaging 2018;9:815-831 [doi:10.1007/s13244-018-0637-y](https://doi.org/10.1007/s13244-018-0637-y)（核對依據：全文節錄）
+12. <a id="r12"></a>[A Critical Review of Alberta Stroke Program Early CT Score for Evaluation of Acute Stroke Imaging](<https://pubmed.ncbi.nlm.nih.gov/28127292/>). Schröder et al. Front Neurol 2016;7:245 [doi:10.3389/fneur.2016.00245](https://doi.org/10.3389/fneur.2016.00245)（核對依據：全文）
+13. <a id="r13"></a>[Thrombectomy 6 to 24 Hours after Stroke with a Mismatch between Deficit and Infarct](<https://pubmed.ncbi.nlm.nih.gov/29129157/>). Nogueira et al. N Engl J Med 2018;378:11-21 [doi:10.1056/NEJMoa1706442](https://doi.org/10.1056/NEJMoa1706442)（核對依據：摘要）
+14. <a id="r14"></a>[Thrombectomy for Stroke at 6 to 16 Hours with Selection by Perfusion Imaging](<https://pubmed.ncbi.nlm.nih.gov/29364767/>). Albers et al. N Engl J Med 2018;378:708-718 [doi:10.1056/NEJMoa1713973](https://doi.org/10.1056/NEJMoa1713973)（核對依據：全文）
+15. <a id="r15"></a>[The Evolving Role of Neuroimaging in Stroke Care - A September 2026 Update from the Brain Attack Coalition](<https://pubmed.ncbi.nlm.nih.gov/43161039/>). Yedavalli et al. AJNR Am J Neuroradiol 2026;: [doi:10.3174/ajnr.A9753](https://doi.org/10.3174/ajnr.A9753)（核對依據：摘要）
+16. <a id="r16"></a>[ACR-ASNR-SPR Practice Parameter for the Performance of Computed Tomography (CT) of the Head](<https://pubmed.ncbi.nlm.nih.gov/41748436/>). Ho ML et al. AJNR Am J Neuroradiol 2026;47:853-862 [doi:10.3174/ajnr.A9106](https://doi.org/10.3174/ajnr.A9106)（核對依據：摘要）
+17. <a id="r17"></a>[Net Water Uptake at CT Predicts the Treatment Effect of Thrombectomy for Low ASPECTS Stroke](<https://pubmed.ncbi.nlm.nih.gov/41186468/>). Broocks G et al. Radiology 2025;317:e250708 [doi:10.1148/radiol.250708](https://doi.org/10.1148/radiol.250708)（核對依據：摘要）
+18. <a id="r18"></a>[Time-Dependent Impact of Mismatch Profiles on Outcomes Following Endovascular Thrombectomy for Large Ischemic Stroke](<https://pubmed.ncbi.nlm.nih.gov/41439308/>). Chen J et al. Stroke 2026;57:641-649 [doi:10.1161/STROKEAHA.125.052698](https://doi.org/10.1161/STROKEAHA.125.052698)（核對依據：摘要）
+19. <a id="r19"></a>[Tenecteplase for Acute Non-Large Vessel Occlusion 4.5 to 24 Hours After Ischemic Stroke: The OPTION Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/41642827/>). Ma G et al. JAMA 2026;335:1137-1147 [doi:10.1001/jama.2026.0210](https://doi.org/10.1001/jama.2026.0210)（核對依據：摘要）
+20. <a id="r20"></a>[Tenecteplase versus standard medical treatment for basilar artery occlusion within 24 h (TRACE-5): a multicentre, prospective, randomised, open-label, blinded-endpoint, superiority, phase 3 trial](<https://pubmed.ncbi.nlm.nih.gov/41655588/>). Xiong Y et al. Lancet 2026;407:763-772 [doi:10.1016/S0140-6736(25)02633-9](https://doi.org/10.1016/S0140-6736(25)02633-9)（核對依據：摘要）
+21. <a id="r21"></a>[Intravenous Tenecteplase Prior to Endovascular Treatment for Ischemic Stroke at 4.5 to 24 Hours: The TNK-PLUS Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42099212/>). Xiong Y et al. JAMA 2026;335:1849-1858 [doi:10.1001/jama.2026.4292](https://doi.org/10.1001/jama.2026.4292)（核對依據：摘要）
+22. <a id="r22"></a>[Tenecteplase Before Thrombectomy at 4.5 to 24 Hours for Basilar Artery Occlusion: The ATTENTION LATE Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42776543/>). Li R et al. JAMA 2026;336:1529-1538 [doi:10.1001/jama.2026.15496](https://doi.org/10.1001/jama.2026.15496)（核對依據：摘要）
+23. <a id="r23"></a>[Imaging spectrum of sporadic cerebral amyloid angiopathy: multifaceted features of a single pathological condition](<https://pubmed.ncbi.nlm.nih.gov/24519790/>). Sakurai K et al. Insights Imaging 2014;5:375-85 [doi:10.1007/s13244-014-0312-x](https://doi.org/10.1007/s13244-014-0312-x)（核對依據：全文節錄）
+24. <a id="r24"></a>[Brain stones revisited-between a rock and a hard place](<https://pubmed.ncbi.nlm.nih.gov/24022617/>). Celzo FG et al. Insights Imaging 2013;4:625-35 [doi:10.1007/s13244-013-0279-z](https://doi.org/10.1007/s13244-013-0279-z)（核對依據：全文節錄）
+25. <a id="r25"></a>[Susceptibility-weighted imaging in intracranial hemorrhage: not all bleeds are black](<https://pubmed.ncbi.nlm.nih.gov/35766940/>). Weerink et al. Br J Radiol 2023;96:20220304 [doi:10.1259/bjr.20220304](https://doi.org/10.1259/bjr.20220304)（核對依據：全文）
+26. <a id="r26"></a>[Neuro-imaging in intracerebral hemorrhage: updates and knowledge gaps](<https://pubmed.ncbi.nlm.nih.gov/38784090/>). Penckofer et al. Front Neurosci 2024;18:1408288 [doi:10.3389/fnins.2024.1408288](https://doi.org/10.3389/fnins.2024.1408288)（核對依據：全文）
+27. <a id="r27"></a>[MRI appearance of intracranial hemorrhage](<https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/1-cns/mri-appearance-of-intracranial-hemorrhage>). University of Washington（核對依據：網頁）
+28. <a id="r28"></a>[Imaging of Spontaneous Intracerebral Hemorrhage](<https://pubmed.ncbi.nlm.nih.gov/33902874/>). Jain et al. Neuroimaging Clin N Am 2021;31:193-203 [doi:10.1016/j.nic.2021.02.003](https://doi.org/10.1016/j.nic.2021.02.003)（核對依據：全文）
+29. <a id="r29"></a>[The Boston criteria version 2.0 for cerebral amyloid angiopathy: a multicentre, retrospective, MRI-neuropathology diagnostic accuracy study](<https://pubmed.ncbi.nlm.nih.gov/35841910/>). Charidimou et al. Lancet Neurol 2022;21:714-725 [doi:10.1016/S1474-4422(22)00208-3](https://doi.org/10.1016/S1474-4422(22)00208-3)（核對依據：全文）
+30. <a id="r30"></a>[Prediction of symptomatic vasospasm after subarachnoid hemorrhage: the modified fisher scale](<https://pubmed.ncbi.nlm.nih.gov/16823296/>). Frontera et al. Neurosurgery 2006;59:21-7; discussion 21-7 [doi:10.1227/01.neu.0000243277.86222.6c](https://doi.org/10.1227/01.neu.0000243277.86222.6c)（核對依據：摘要）
+31. <a id="r31"></a>[Imaging of Cerebral Venous Thrombosis](<https://pubmed.ncbi.nlm.nih.gov/36013394/>). Sadik et al. Life (Basel) 2022;12: [doi:10.3390/life12081215](https://doi.org/10.3390/life12081215)（核對依據：全文）
+32. <a id="r32"></a>[Spinal cord ischemia: practical imaging tips, pearls, and pitfalls](<https://pubmed.ncbi.nlm.nih.gov/25324492/>). Vargas et al. AJNR Am J Neuroradiol 2015;36:825-30 [doi:10.3174/ajnr.A4118](https://doi.org/10.3174/ajnr.A4118)（核對依據：摘要）
+33. <a id="r33"></a>[ESR Essentials: susceptibility-weighted imaging-practice recommendations by the European Society for Magnetic Resonance in Medicine and Biology](<https://pubmed.ncbi.nlm.nih.gov/42965692/>). Parillo M et al. Eur Radiol 2026 [doi:10.1007/s00330-026-12988-5](https://doi.org/10.1007/s00330-026-12988-5)（核對依據：摘要）
+34. <a id="r34"></a>[Intracranial Atherosclerotic Stenosis: Asian Recommendations on Standardized Definitions, Diagnosis, and Imaging - A Joint WSO, APSO, and PAVIN Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/42758665/>). Navarro JC et al. Cerebrovasc Dis 2026 [doi:10.1159/ced/accag025](https://doi.org/10.1159/ced/accag025)（核對依據：摘要）
+35. <a id="r35"></a>[Carotid artery stenosis: gray-scale and Doppler US diagnosis--Society of Radiologists in Ultrasound Consensus Conference](<https://pubmed.ncbi.nlm.nih.gov/14500855/>). Grant et al. Radiology 2003;229:340-6 [doi:10.1148/radiol.2292030516](https://doi.org/10.1148/radiol.2292030516)（核對依據：摘要）
+36. <a id="r36"></a>[Imaging of Carotid Stenosis: Where Are We Standing? Comparison of Multiparametric Ultrasound, CT Angiography, and MRI Angiography, with Recent Developments](<https://pubmed.ncbi.nlm.nih.gov/39202195/>). David et al. Diagnostics (Basel) 2024;14: [doi:10.3390/diagnostics14161708](https://doi.org/10.3390/diagnostics14161708)（核對依據：全文）
+37. <a id="r37"></a>[Diagnosis and management of cerebral amyloid angiopathy: a scientific statement from the International CAA Association and the World Stroke Organization](<https://pubmed.ncbi.nlm.nih.gov/40721902/>). Cordonnier C et al. Int J Stroke 2025;20:949-967 [doi:10.1177/17474930251365861](https://doi.org/10.1177/17474930251365861)（核對依據：摘要）
+38. <a id="r38"></a>[Diagnosis and Management of Cerebral Venous Thrombosis: A Scientific Statement From the American Heart Association](<https://pubmed.ncbi.nlm.nih.gov/38284265/>). Saposnik G et al. Stroke 2024;55:e77-e90 [doi:10.1161/STR.0000000000000456](https://doi.org/10.1161/STR.0000000000000456)（核對依據：摘要）
+39. <a id="r39"></a>[Guidelines for the Diagnosis and Clinical Management of Cavernous Malformations of the Brain and Spinal Cord: Consensus Recommendations Based on a Systematic Literature Review by the Alliance to Cure Cavernous Malformation Clinical Advisory Board Experts Panel](<https://pubmed.ncbi.nlm.nih.gov/40396744/>). Akers AL et al. Neurosurgery 2026;98:3-22 [doi:10.1227/neu.0000000000003459](https://doi.org/10.1227/neu.0000000000003459)（核對依據：摘要）
+40. <a id="r40"></a>[Chinese expert consensus on the treatment and diagnosis of moyamoya disease and moyamoya syndrome (2024)](<https://pubmed.ncbi.nlm.nih.gov/41344724/>). Ni W et al. Stroke Vasc Neurol 2026;11:406-414 [doi:10.1136/svn-2024-003925](https://doi.org/10.1136/svn-2024-003925)（核對依據：摘要）
+41. <a id="r41"></a>[Multiparametric MRI: practical approach and pictorial review of a useful tool in the evaluation of brain tumours and tumour-like lesions](<https://pubmed.ncbi.nlm.nih.gov/32681296/>). Sawlani V et al. Insights Imaging 2020;11:84 [doi:10.1186/s13244-020-00888-1](https://doi.org/10.1186/s13244-020-00888-1)（核對依據：全文節錄）
+42. <a id="r42"></a>[Assessing brain metastasis response to immunotherapy: a pictorial review of atypical responses and intracranial adverse events](<https://pubmed.ncbi.nlm.nih.gov/41258375/>). Amseian G et al. Insights Imaging 2025;16:258 [doi:10.1186/s13244-025-02125-z](https://doi.org/10.1186/s13244-025-02125-z)（核對依據：全文節錄）
+43. <a id="r43"></a>[The T2-FLAIR mismatch sign as an imaging marker for non-enhancing IDH-mutant, 1p/19q-intact lower-grade glioma: a validation study](<https://pubmed.ncbi.nlm.nih.gov/29590424/>). Broen et al. Neuro Oncol 2018;20:1393-1399 [doi:10.1093/neuonc/noy048](https://doi.org/10.1093/neuonc/noy048)（核對依據：摘要）
+44. <a id="r44"></a>[The 2021 WHO Classification of Tumors of the Central Nervous System: a summary](<https://pubmed.ncbi.nlm.nih.gov/34185076/>). Louis et al. Neuro Oncol 2021;23:1231-1251 [doi:10.1093/neuonc/noab106](https://doi.org/10.1093/neuonc/noab106)（核對依據：摘要）
+45. <a id="r45"></a>[Imaging of pituitary tumors: an update with the 5th WHO Classifications-part 1. Pituitary neuroendocrine tumor (PitNET)/pituitary adenoma](<https://pubmed.ncbi.nlm.nih.gov/36826759/>). Tsukamoto et al. Jpn J Radiol 2023;41:789-806 [doi:10.1007/s11604-023-01400-7](https://doi.org/10.1007/s11604-023-01400-7)（核對依據：全文）
+46. <a id="r46"></a>[Meningioma: Molecular Updates from the 2021 World Health Organization Classification of CNS Tumors and Imaging Correlates](<https://pubmed.ncbi.nlm.nih.gov/38844366/>). Soni et al. AJNR Am J Neuroradiol 2025;46:240-250 [doi:10.3174/ajnr.A8368](https://doi.org/10.3174/ajnr.A8368)（核對依據：全文）
+47. <a id="r47"></a>[Advanced Magnetic Resonance Imaging Techniques in Management of Brain Metastases](<https://pubmed.ncbi.nlm.nih.gov/31214496/>). Mehrabian et al. Front Oncol 2019;9:440 [doi:10.3389/fonc.2019.00440](https://doi.org/10.3389/fonc.2019.00440)（核對依據：全文）
+48. <a id="r48"></a>[Volumetric Postcontrast T1 Turbo Spin-Echo vs Gradient-Recalled Echo MR Sequences for Detecting Brain Metastases: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/41819794/>). Benomar A et al. AJNR Am J Neuroradiol 2026;47:2572-2579 [doi:10.3174/ajnr.A9294](https://doi.org/10.3174/ajnr.A9294)（核對依據：摘要）
+49. <a id="r49"></a>[Conventional and advanced magnetic resonance imaging in patients with high-grade glioma](<https://pubmed.ncbi.nlm.nih.gov/29696946/>). Pope et al. Q J Nucl Med Mol Imaging 2018;62:239-253 [doi:10.23736/S1824-4785.18.03086-8](https://doi.org/10.23736/S1824-4785.18.03086-8)（核對依據：全文）
+50. <a id="r50"></a>[Brain tumour post-treatment imaging and treatment-related complications](<https://pubmed.ncbi.nlm.nih.gov/30411280/>). Kessler et al. Insights Imaging 2018;9:1057-1075 [doi:10.1007/s13244-018-0661-y](https://doi.org/10.1007/s13244-018-0661-y)（核對依據：全文）
+51. <a id="r51"></a>[Radiation Necrosis, Pseudoprogression, Pseudoresponse, and Tumor Recurrence: Imaging Challenges for the Evaluation of Treated Gliomas](<https://pubmed.ncbi.nlm.nih.gov/30627060/>). Zikou et al. Contrast Media Mol Imaging 2018;2018:6828396 [doi:10.1155/2018/6828396](https://doi.org/10.1155/2018/6828396)（核對依據：全文）
+52. <a id="r52"></a>[PET RANO 1.0 vs RANO 2.0 criteria for trial eligibility in IDH-wildtype glioblastoma: A retrospective, comparative study](<https://pubmed.ncbi.nlm.nih.gov/42599218/>). Schmidbauer KJ et al. Neuro Oncol 2026;28:2962-2974 [doi:10.1093/neuonc/noag182](https://doi.org/10.1093/neuonc/noag182)（核對依據：摘要）
+53. <a id="r53"></a>[The European Association of Neuro-Oncology consensus statement on radiation necrosis](<https://pubmed.ncbi.nlm.nih.gov/42423280/>). Duerinck J et al. Neuro Oncol 2026;28:2563-2579 [doi:10.1093/neuonc/noag153](https://doi.org/10.1093/neuonc/noag153)（核對依據：摘要）
+54. <a id="r54"></a>[Pituitary incidentaloma: a Pituitary Society international consensus guideline statement](<https://pubmed.ncbi.nlm.nih.gov/40555795/>). Fleseriu M et al. Nat Rev Endocrinol 2025;21:638-655 [doi:10.1038/s41574-025-01134-8](https://doi.org/10.1038/s41574-025-01134-8)（核對依據：摘要）
+55. <a id="r55"></a>[A prognostic classification system for extent of resection in IDH-mutant grade 2 glioma: an international, multicentre, retrospective cohort study with external validation by the RANO resect group](<https://pubmed.ncbi.nlm.nih.gov/41308678/>). Karschnia P et al. Lancet Oncol 2025;26:1638-1650 [doi:10.1016/S1470-2045(25)00534-0](https://doi.org/10.1016/S1470-2045(25)00534-0)（核對依據：摘要）
+56. <a id="r56"></a>[Multidisciplinary recommendations for routine follow-up of isocitrate dehydrogenase‑mutant glioma in 2026: Adapting clinical practice to the molecular era](<https://pubmed.ncbi.nlm.nih.gov/42750913/>). Lim-Fat MJ et al. Neurooncol Pract 2026;13:854-866 [doi:10.1093/nop/npag032](https://doi.org/10.1093/nop/npag032)（核對依據：摘要）
+57. <a id="r57"></a>[Diagnosis of multiple sclerosis: 2024 revisions of the McDonald criteria](<https://pubmed.ncbi.nlm.nih.gov/40975101/>). Montalban et al. Lancet Neurol 2025;24:850-865 [doi:10.1016/S1474-4422(25)00270-4](https://doi.org/10.1016/S1474-4422(25)00270-4)（核對依據：摘要）
+58. <a id="r58"></a>[Structural MR Imaging in the Diagnosis of Alzheimer's Disease and Other Neurodegenerative Dementia: Current Imaging Approach and Future Perspectives](<https://pubmed.ncbi.nlm.nih.gov/27833399/>). Park et al. Korean J Radiol 2016;17:827-845 [doi:10.3348/kjr.2016.17.6.827](https://doi.org/10.3348/kjr.2016.17.6.827)（核對依據：全文）
+59. <a id="r59"></a>[Multimodality imaging of neurodegenerative disorders with a focus on multiparametric magnetic resonance and molecular imaging](<https://pubmed.ncbi.nlm.nih.gov/36645560/>). Loftus et al. Insights Imaging 2023;14:8 [doi:10.1186/s13244-022-01358-6](https://doi.org/10.1186/s13244-022-01358-6)（核對依據：全文）
+60. <a id="r60"></a>[Alzheimer Disease Anti-Amyloid Immunotherapies: Imaging Recommendations and Practice Considerations for Monitoring of Amyloid-Related Imaging Abnormalities](<https://pubmed.ncbi.nlm.nih.gov/39179297/>). Cogswell et al. AJNR Am J Neuroradiol 2025;46:24-32 [doi:10.3174/ajnr.A8469](https://doi.org/10.3174/ajnr.A8469)（核對依據：摘要）
+61. <a id="r61"></a>[Practical Brain MRI Guidelines for Anti-Aβ Antibody Treatment in Early Symptomatic Alzheimer's Disease](<https://pubmed.ncbi.nlm.nih.gov/40189284/>). Kakeda S et al. Magn Reson Med Sci 2025;24 [doi:10.2463/mrms.gl.2025-1000](https://doi.org/10.2463/mrms.gl.2025-1000)（核對依據：全文節錄）
+62. <a id="r62"></a>[The Role of Amyloid PET in Imaging Neurodegenerative Disorders: A Review](<https://pubmed.ncbi.nlm.nih.gov/35649652/>). Chapleau et al. J Nucl Med 2022;63:13S-19S [doi:10.2967/jnumed.121.263195](https://doi.org/10.2967/jnumed.121.263195)（核對依據：全文）
+63. <a id="r63"></a>[The role of brain MR and FDG-PET in the diagnosis of neurodegenerative disease](<https://pubmed.ncbi.nlm.nih.gov/40903623/>). Anzai et al. Eur Radiol 2026;36:1746-1757 [doi:10.1007/s00330-025-11940-3](https://doi.org/10.1007/s00330-025-11940-3)（核對依據：全文）
+64. <a id="r64"></a>[Delphi consensus guidelines for the use of striatal dopaminergic imaging and cardiac metaiodobenzylguanidine (MIBG) scintigraphy for the diagnosis of dementia and mild cognitive impairment with Lewy bodies](<https://pubmed.ncbi.nlm.nih.gov/41797866/>). Donaghy PC et al. Alzheimers Dement (Amst) 2026;18:e70296 [doi:10.1002/dad2.70296](https://doi.org/10.1002/dad2.70296)（核對依據：摘要）
+65. <a id="r65"></a>[Characteristics of MRI lesions in AQP4 antibody-positive NMOSD, MOGAD, and multiple sclerosis: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/40773034/>). Leitner et al. J Neurol 2025;272:560 [doi:10.1007/s00415-025-13303-w](https://doi.org/10.1007/s00415-025-13303-w)（核對依據：全文）
+66. <a id="r66"></a>[Myelin Oligodendrocyte Glycoprotein Antibody-Associated Disease (MOGAD): A Review of Clinical and MRI Features, Diagnosis, and Management](<https://pubmed.ncbi.nlm.nih.gov/35785363/>). Sechi et al. Front Neurol 2022;13:885218 [doi:10.3389/fneur.2022.885218](https://doi.org/10.3389/fneur.2022.885218)（核對依據：全文）
+67. <a id="r67"></a>[Magnetic resonance imaging in neuromyelitis optica spectrum disorder](<https://pubmed.ncbi.nlm.nih.gov/34080180/>). Clarke et al. Clin Exp Immunol 2021;206:251-265 [doi:10.1111/cei.13630](https://doi.org/10.1111/cei.13630)（核對依據：摘要）
+68. <a id="r68"></a>[Updated French OFSEP recommendations for multiple sclerosis MRI: alignment with the 2024 McDonald criteria](<https://pubmed.ncbi.nlm.nih.gov/42250869/>). Lecler A et al. J Neuroradiol 2026;53:101576 [doi:10.1016/j.neurad.2026.101576](https://doi.org/10.1016/j.neurad.2026.101576)（核對依據：摘要）
+69. <a id="r69"></a>[ACR Appropriateness Criteria® Demyelinating Diseases](<https://pubmed.ncbi.nlm.nih.gov/41762178/>). Expert Panel on Neurologic Imaging et al. J Am Coll Radiol 2026;23:1183-1214 [doi:10.1016/j.jacr.2026.02.003](https://doi.org/10.1016/j.jacr.2026.02.003)（核對依據：摘要）
+70. <a id="r70"></a>[Latin American consensus recommendations on the role of magnetic resonance imaging in neuromyelitis optica spectrum disorder in clinical practice](<https://pubmed.ncbi.nlm.nih.gov/42956555/>). Carnero Contentti E et al. Mult Scler Relat Disord 2026;116:108027 [doi:10.1016/j.msard.2026.108027](https://doi.org/10.1016/j.msard.2026.108027)（核對依據：摘要）
+71. <a id="r71"></a>[Myelin oligodendrocyte glycoprotein antibody-associated disease (MOGAD): Practical recommendations for diagnosis and management](<https://pubmed.ncbi.nlm.nih.gov/41167090/>). Sechi E et al. J Neuroimmunol 2026;410:578781 [doi:10.1016/j.jneuroim.2025.578781](https://doi.org/10.1016/j.jneuroim.2025.578781)（核對依據：摘要）
+72. <a id="r72"></a>[Use of MRI in neuromyelitis optica spectrum disorder and myelin oligodendrocyte glycoprotein antibody-associated disease - MAGNIMS consensus recommendations](<https://pubmed.ncbi.nlm.nih.gov/42806097/>). Cortese R et al. Nat Rev Neurol 2026 [doi:10.1038/s41582-026-01271-2](https://doi.org/10.1038/s41582-026-01271-2)（核對依據：摘要）
+73. <a id="r73"></a>[Leukodystrophy Imaging: Insights for Diagnostic Dilemmas](<https://pubmed.ncbi.nlm.nih.gov/38390857/>). Thakkar et al. Med Sci (Basel) 2024;12: [doi:10.3390/medsci12010007](https://doi.org/10.3390/medsci12010007)（核對依據：全文）
+74. <a id="r74"></a>[Partial epilepsy: A pictorial review of 3 TESLA magnetic resonance imaging features](<https://pubmed.ncbi.nlm.nih.gov/26375569/>). Abud et al. Clinics (Sao Paulo) 2015;70:654-61 [doi:10.6061/clinics/2015(09)10](https://doi.org/10.6061/clinics/2015(09)10)（核對依據：全文）
+75. <a id="r75"></a>[ESR Essentials: Image evaluation of patients with seizures and epilepsy-practice recommendations by the European Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/39699677/>). Bargalló N et al. Eur Radiol 2025;35:3385-3395 [doi:10.1007/s00330-024-11266-6](https://doi.org/10.1007/s00330-024-11266-6)（核對依據：摘要）
+76. <a id="r76"></a>[Recommendations for structural magnetic resonance imaging in infants with first afebrile seizure or new onset epilepsy: Evidence-based recommendations from the ILAE Neuroimaging Task Force](<https://pubmed.ncbi.nlm.nih.gov/41894169/>). Winston GP et al. Epilepsia 2026;67:2725-2738 [doi:10.1002/epi.70205](https://doi.org/10.1002/epi.70205)（核對依據：摘要）
+77. <a id="r77"></a>[Definitions and classification of malformations of cortical development: practical guidelines](<https://pubmed.ncbi.nlm.nih.gov/32779696/>). Severino et al. Brain 2020;143:2874-2894 [doi:10.1093/brain/awaa174](https://doi.org/10.1093/brain/awaa174)（核對依據：全文）
+78. <a id="r78"></a>[Magnetic resonance imaging in the clinical application of tuberous sclerosis complex](<https://pubmed.ncbi.nlm.nih.gov/43189763/>). Lin et al. Front Radiol 2026;6:2012147 [doi:10.3389/fradi.2026.2012147](https://doi.org/10.3389/fradi.2026.2012147)（核對依據：全文）
+79. <a id="r79"></a>[Magnetic Resonance Imaging in (Near-)Term Infants with Hypoxic-Ischemic Encephalopathy](<https://pubmed.ncbi.nlm.nih.gov/35328199/>). Parmentier et al. Diagnostics (Basel) 2022;12: [doi:10.3390/diagnostics12030645](https://doi.org/10.3390/diagnostics12030645)（核對依據：全文）
+80. <a id="r80"></a>[Cranial ultrasound for beginners](<https://pubmed.ncbi.nlm.nih.gov/34012859/>). Caro-Domínguez et al. Transl Pediatr 2021;10:1117-1137 [doi:10.21037/tp-20-399](https://doi.org/10.21037/tp-20-399)（核對依據：全文）
+81. <a id="r81"></a>[Cranial ultrasound findings in preterm germinal matrix haemorrhage, sequelae and outcome](<https://pubmed.ncbi.nlm.nih.gov/32218535/>). Parodi et al. Pediatr Res 2020;87:13-24 [doi:10.1038/s41390-020-0780-2](https://doi.org/10.1038/s41390-020-0780-2)（核對依據：全文）
+82. <a id="r82"></a>[Mechanical birth-related trauma to the neonate: An imaging perspective](<https://pubmed.ncbi.nlm.nih.gov/29356945/>). Chaturvedi et al. Insights Imaging 2018;9:103-118 [doi:10.1007/s13244-017-0586-x](https://doi.org/10.1007/s13244-017-0586-x)（核對依據：全文）
+83. <a id="r83"></a>[The Perplexity Surrounding Chiari Malformations - Are We Any Wiser Now?](<https://pubmed.ncbi.nlm.nih.gov/32943418/>). Hiremath et al. AJNR Am J Neuroradiol 2020;41:1975-1981 [doi:10.3174/ajnr.A6743](https://doi.org/10.3174/ajnr.A6743)（核對依據：全文）
+84. <a id="r84"></a>[Chiari Malformation (Update on Diagnosis and Treatment)](<https://pubmed.ncbi.nlm.nih.gov/35465876/>). Rosenblum et al. Neurol Clin 2022;40:297-307 [doi:10.1016/j.ncl.2021.11.007](https://doi.org/10.1016/j.ncl.2021.11.007)（核對依據：全文）
+85. <a id="r85"></a>[Quantitative fetal magnetic resonance imaging assessment of cystic posterior fossa malformations](<https://pubmed.ncbi.nlm.nih.gov/31595598/>). Dovjak et al. Ultrasound Obstet Gynecol 2020;56:78-85 [doi:10.1002/uog.21890](https://doi.org/10.1002/uog.21890)（核對依據：全文）
+86. <a id="r86"></a>[Evaluation of Posterior Fossa Biometric Measurements on Fetal MRI in the Evaluation of Dandy-Walker Continuum](<https://pubmed.ncbi.nlm.nih.gov/34266871/>). Nagaraj et al. AJNR Am J Neuroradiol 2021;42:1716-1721 [doi:10.3174/ajnr.A7215](https://doi.org/10.3174/ajnr.A7215)（核對依據：摘要）
+87. <a id="r87"></a>[Diffusion MRI in Evaluation of Pediatric Posterior Fossa Tumors](<https://pubmed.ncbi.nlm.nih.gov/33906305/>). Phuttharak et al. Asian Pac J Cancer Prev 2021;22:1129-1136 [doi:10.31557/APJCP.2021.22.4.1129](https://doi.org/10.31557/APJCP.2021.22.4.1129)（核對依據：全文）
+88. <a id="r88"></a>[Revised diagnostic criteria for neurofibromatosis type 1 and Legius syndrome: an international consensus recommendation](<https://pubmed.ncbi.nlm.nih.gov/34012067/>). Legius et al. Genet Med 2021;23:1506-1513 [doi:10.1038/s41436-021-01170-5](https://doi.org/10.1038/s41436-021-01170-5)（核對依據：全文）
+89. <a id="r89"></a>[ESR Essentials: neuroimaging of pediatric headaches in the emergent and non-emergent setting-practice recommendations by the European Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/41817704/>). Geraldo AF et al. Eur Radiol 2026;36:5962-5974 [doi:10.1007/s00330-026-12398-7](https://doi.org/10.1007/s00330-026-12398-7)（核對依據：摘要）
+90. <a id="r90"></a>[ESR Essentials: "Gadolinium-free" pediatric neuroimaging-practice recommendations by the European Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/42944874/>). Righini et al. Eur Radiol 2026;: [doi:10.1007/s00330-026-12973-y](https://doi.org/10.1007/s00330-026-12973-y)（核對依據：摘要）
+91. <a id="r91"></a>[ACR Appropriateness Criteria® Suspected Physical Abuse-Child: Update 2025](<https://pubmed.ncbi.nlm.nih.gov/41860516/>). Expert Panel on Pediatric Imaging et al. J Am Coll Radiol 2026;23:1613-1646 [doi:10.1016/j.jacr.2026.02.017](https://doi.org/10.1016/j.jacr.2026.02.017)（核對依據：摘要）
+92. <a id="r92"></a>[Imaging of Abusive Head Trauma : A Radiologists' Perspective](<https://pubmed.ncbi.nlm.nih.gov/35483021/>). Cheon et al. J Korean Neurosurg Soc 2022;65:397-407 [doi:10.3340/jkns.2021.0297](https://doi.org/10.3340/jkns.2021.0297)（核對依據：全文）
+93. <a id="r93"></a>[Clinical practice guideline for early detection of cerebral palsy: GRADE-based recommendations for Latin American health systems](<https://pubmed.ncbi.nlm.nih.gov/43155042/>). Ruiz Brunner M et al. Dev Med Child Neurol 2026 [doi:10.1111/dmcn.70640](https://doi.org/10.1111/dmcn.70640)（核對依據：摘要）
+94. <a id="r94"></a>[Neuroimaging of the Most Common Meningitis and Encephalitis of Adults: A Narrative Review](<https://pubmed.ncbi.nlm.nih.gov/38893591/>). Perillo T et al. Diagnostics (Basel) 2024;14 [doi:10.3390/diagnostics14111064](https://doi.org/10.3390/diagnostics14111064)（核對依據：全文節錄）
+95. <a id="r95"></a>[Magnetic resonance imaging patterns of paediatric brain infections: a pictorial review based on the Western Australian experience](<https://pubmed.ncbi.nlm.nih.gov/36194350/>). Yang CR et al. Insights Imaging 2022;13:160 [doi:10.1186/s13244-022-01298-1](https://doi.org/10.1186/s13244-022-01298-1)（核對依據：全文節錄）
+96. <a id="r96"></a>[Anti-N-methyl-D-aspartate receptor-associated encephalitis: A review of clinicopathologic hallmarks and multimodal imaging manifestations](<https://pubmed.ncbi.nlm.nih.gov/38312349/>). Beutler BD et al. World J Radiol 2024;16:1-8 [doi:10.4329/wjr.v16.i1.1](https://doi.org/10.4329/wjr.v16.i1.1)（核對依據：全文節錄）
+97. <a id="r97"></a>[Rhino-orbito-cerebral Mucormycosis: Pictorial Review](<https://pubmed.ncbi.nlm.nih.gov/34767092/>). Pai V et al. Insights Imaging 2021;12:167 [doi:10.1186/s13244-021-01109-z](https://doi.org/10.1186/s13244-021-01109-z)（核對依據：全文節錄）
+98. <a id="r98"></a>[Brain abscess and necrotic brain tumor: discrimination with proton MR spectroscopy and diffusion-weighted imaging](<https://pubmed.ncbi.nlm.nih.gov/12223380/>). Lai et al. AJNR Am J Neuroradiol 2002;23:1369-77（核對依據：摘要）
+99. <a id="r99"></a>[Magnetic Resonance Imaging Findings in Viral Encephalitis: A Pictorial Essay](<https://pubmed.ncbi.nlm.nih.gov/30271050/>). Jayaraman et al. J Neurosci Rural Pract 2018;9:556-560 [doi:10.4103/jnrp.jnrp_120_18](https://doi.org/10.4103/jnrp.jnrp_120_18)（核對依據：全文）
+100. <a id="r100"></a>[Autoimmune Encephalitis: Pathophysiology and Imaging Review of an Overlooked Diagnosis](<https://pubmed.ncbi.nlm.nih.gov/28183838/>). Kelley et al. AJNR Am J Neuroradiol 2017;38:1070-1078 [doi:10.3174/ajnr.A5086](https://doi.org/10.3174/ajnr.A5086)（核對依據：摘要）
+101. <a id="r101"></a>[European society of Clinical Microbiology and Infectious Diseases guidelines on diagnosis and treatment of brain abscess in children and adults](<https://pubmed.ncbi.nlm.nih.gov/37648062/>). Bodilsen J et al. Clin Microbiol Infect 2024;30:66-89 [doi:10.1016/j.cmi.2023.08.016](https://doi.org/10.1016/j.cmi.2023.08.016)（核對依據：摘要）
+102. <a id="r102"></a>[Clinical guidance for the diagnosis and management of neurosarcoidosis: recommendations from the UK Neurosarcoidosis Rare Disease Collaborative Network and the Association of British Neurologists](<https://pubmed.ncbi.nlm.nih.gov/43098727/>). Arun T et al. J Neurol Neurosurg Psychiatry 2026 [doi:10.1136/jnnp-2026-339813](https://doi.org/10.1136/jnnp-2026-339813)（核對依據：摘要）
+103. <a id="r103"></a>[Management of suspected infectious and autoimmune encephalitis in adults - National Guidelines from the United Kingdom Joint Societies](<https://pubmed.ncbi.nlm.nih.gov/42863638/>). Michael BD et al. J Infect 2026 [doi:10.1016/j.jinf.2026.106873](https://doi.org/10.1016/j.jinf.2026.106873)（核對依據：摘要）
+104. <a id="r104"></a>[Management of suspected infectious and autoimmune encephalitis in children - National Guidelines from the United Kingdom Joint Societies](<https://pubmed.ncbi.nlm.nih.gov/43025661/>). Ray ST et al. J Infect 2026 [doi:10.1016/j.jinf.2026.106890](https://doi.org/10.1016/j.jinf.2026.106890)（核對依據：摘要）
+105. <a id="r105"></a>[Imaging Markers for Normal Pressure Hydrocephalus: An Overview](<https://pubmed.ncbi.nlm.nih.gov/37238936/>). Pyrgelis et al. Biomedicines 2023;11: [doi:10.3390/biomedicines11051265](https://doi.org/10.3390/biomedicines11051265)（核對依據：全文）
+106. <a id="r106"></a>[Idiopathic intracranial hypertension: Imaging and clinical fundamentals](<https://pubmed.ncbi.nlm.nih.gov/39801664/>). Arkoudis et al. World J Radiol 2024;16:722-748 [doi:10.4329/wjr.v16.i12.722](https://doi.org/10.4329/wjr.v16.i12.722)（核對依據：全文）
+107. <a id="r107"></a>[Imaging of Atypical and Complicated Posterior Reversible Encephalopathy Syndrome](<https://pubmed.ncbi.nlm.nih.gov/31551919/>). Saad et al. Front Neurol 2019;10:964 [doi:10.3389/fneur.2019.00964](https://doi.org/10.3389/fneur.2019.00964)（核對依據：摘要）
+108. <a id="r108"></a>[Reversible Cerebral Vasoconstriction Syndrome, Part 2: Diagnostic Work-Up, Imaging Evaluation, and Differential Diagnosis](<https://pubmed.ncbi.nlm.nih.gov/25614476/>). Miller et al. AJNR Am J Neuroradiol 2015;36:1580-8 [doi:10.3174/ajnr.A4215](https://doi.org/10.3174/ajnr.A4215)（核對依據：全文）
+109. <a id="r109"></a>[ACR Appropriateness Criteria® Hydrocephalus-Child](<https://pubmed.ncbi.nlm.nih.gov/41973891/>). Expert Panel on Pediatric Imaging et al. J Am Coll Radiol 2026;23:1738-1752 [doi:10.1016/j.jacr.2026.03.007](https://doi.org/10.1016/j.jacr.2026.03.007)（核對依據：摘要）
+110. <a id="r110"></a>[Multidisciplinary consensus guideline for the diagnosis and management of spontaneous intracranial hypotension](<https://pubmed.ncbi.nlm.nih.gov/37147116/>). Cheema et al. J Neurol Neurosurg Psychiatry 2023;94:835-843 [doi:10.1136/jnnp-2023-331166](https://doi.org/10.1136/jnnp-2023-331166)（核對依據：全文）
+111. <a id="r111"></a>[Spontaneous intracranial hypotension: diagnostic and therapeutic workup](<https://pubmed.ncbi.nlm.nih.gov/34297176/>). Luetzen et al. Neuroradiology 2021;63:1765-1772 [doi:10.1007/s00234-021-02766-z](https://doi.org/10.1007/s00234-021-02766-z)（核對依據：全文）
+112. <a id="r112"></a>[Spontaneous Intracranial Hypotension: A Systematic Imaging Approach for CSF Leak Localization and Management Based on MRI and Digital Subtraction Myelography](<https://pubmed.ncbi.nlm.nih.gov/30923083/>). Farb et al. AJNR Am J Neuroradiol 2019;40:745-753 [doi:10.3174/ajnr.A6016](https://doi.org/10.3174/ajnr.A6016)（核對依據：摘要）
+113. <a id="r113"></a>[MDCT imaging of traumatic brain injury](<https://pubmed.ncbi.nlm.nih.gov/26607650/>). Lolli et al. Br J Radiol 2016;89:20150849 [doi:10.1259/bjr.20150849](https://doi.org/10.1259/bjr.20150849)（核對依據：全文）
+114. <a id="r114"></a>[Neuroimaging of Traumatic Brain Injury](<https://pubmed.ncbi.nlm.nih.gov/30577545/>). Douglas et al. Med Sci (Basel) 2018;7: [doi:10.3390/medsci7010002](https://doi.org/10.3390/medsci7010002)（核對依據：全文）
+115. <a id="r115"></a>[Executive summary of the joint consensus statement from the European association of neurosurgical societies (EANS) and the world society of emergency surgery (WSES) on the management of the pregnant women with severe isolated traumatic brain injury](<https://pubmed.ncbi.nlm.nih.gov/43145426/>). Picetti et al. World J Emerg Surg 2026;21(1) [doi:10.1186/s13017-026-00728-5](https://doi.org/10.1186/s13017-026-00728-5)（核對依據：全文）
+116. <a id="r116"></a>[Neuroimaging Characterization of Acute Traumatic Brain Injury with Focus on Frontline Clinicians: Recommendations from the 2024 National Institute of Neurological Disorders and Stroke Traumatic Brain Injury Classification and Nomenclature Initiative Imaging Working Group](<https://pubmed.ncbi.nlm.nih.gov/40393517/>). Mac Donald CL et al. J Neurotrauma 2025;42:1056-1064 [doi:10.1089/neu.2025.0079](https://doi.org/10.1089/neu.2025.0079)（核對依據：摘要）
+117. <a id="r117"></a>[Degenerative spine disease: Italian position paper on acquisition, interpretation and reporting of Magnetic Resonance Imaging](<https://pubmed.ncbi.nlm.nih.gov/33575851/>). Pizzini FB et al. Insights Imaging 2021;12:14 [doi:10.1186/s13244-020-00952-w](https://doi.org/10.1186/s13244-020-00952-w)（核對依據：全文節錄）
+118. <a id="r118"></a>[ABCs of the degenerative spine](<https://pubmed.ncbi.nlm.nih.gov/29569215/>). Kushchayev SV et al. Insights Imaging 2018;9:253-274 [doi:10.1007/s13244-017-0584-z](https://doi.org/10.1007/s13244-017-0584-z)（核對依據：全文節錄）
+119. <a id="r119"></a>[Imaging of lumbar spinal surgery complications](<https://pubmed.ncbi.nlm.nih.gov/26432098/>). Malhotra A et al. Insights Imaging 2015;6:579-90 [doi:10.1007/s13244-015-0435-8](https://doi.org/10.1007/s13244-015-0435-8)（核對依據：全文節錄）
+120. <a id="r120"></a>[ACR Appropriateness Criteria® Low Back Pain: 2021 Update](<https://pubmed.ncbi.nlm.nih.gov/34794594/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2021;18:S361-S379 [doi:10.1016/j.jacr.2021.08.002](https://doi.org/10.1016/j.jacr.2021.08.002)（核對依據：摘要）
+121. <a id="r121"></a>[ACR Appropriateness Criteria® Thoracic Back Pain](<https://pubmed.ncbi.nlm.nih.gov/39488357/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2024;21:S504-S517 [doi:10.1016/j.jacr.2024.08.016](https://doi.org/10.1016/j.jacr.2024.08.016)（核對依據：摘要）
+122. <a id="r122"></a>[Clinical Practice Guideline: Nonspecific Neck Pain](<https://pubmed.ncbi.nlm.nih.gov/40665902/>). El-Allawy A et al. Dtsch Arztebl Int 2025;122:552-557 [doi:10.3238/arztebl.m2025.0119](https://doi.org/10.3238/arztebl.m2025.0119)（核對依據：摘要）
+123. <a id="r123"></a>[ACR Appropriateness Criteria® Back Pain-Child: 2024 Update](<https://pubmed.ncbi.nlm.nih.gov/40409897/>). Expert Panel on Pediatric Imaging et al. J Am Coll Radiol 2025;22:S79-S107 [doi:10.1016/j.jacr.2025.02.037](https://doi.org/10.1016/j.jacr.2025.02.037)（核對依據：摘要）
+124. <a id="r124"></a>[Lumbar disc nomenclature: version 2.0: Recommendations of the combined task forces of the North American Spine Society, the American Society of Spine Radiology and the American Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/24768732/>). Fardon et al. Spine J 2014;14:2525-45 [doi:10.1016/j.spinee.2014.04.022](https://doi.org/10.1016/j.spinee.2014.04.022)（核對依據：摘要）
+125. <a id="r125"></a>[Consensus practice guidelines on sacroiliac joint complex pain from a multispecialty, international working group](<https://pubmed.ncbi.nlm.nih.gov/41318933/>). McCormick ZL et al. Pain Med 2025;26:817-917 [doi:10.1093/pm/pnaf129](https://doi.org/10.1093/pm/pnaf129)（核對依據：摘要）
+126. <a id="r126"></a>[Advanced Spine Imaging: Technical Updates and Practice Recommendations](<https://pubmed.ncbi.nlm.nih.gov/41887744/>). Madhavan AA et al. AJNR Am J Neuroradiol 2026;47:2689-2701 [doi:10.3174/ajnr.A9314](https://doi.org/10.3174/ajnr.A9314)（核對依據：摘要）
+127. <a id="r127"></a>[ACR Appropriateness Criteria® Acute Spinal Trauma: 2024 Update](<https://pubmed.ncbi.nlm.nih.gov/40409895/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2025;22:S48-S66 [doi:10.1016/j.jacr.2025.02.013](https://doi.org/10.1016/j.jacr.2025.02.013)（核對依據：摘要）
+128. <a id="r128"></a>[AO Spine Clinical Practice Recommendations for the Management of Subaxial Spine Fractures](<https://pubmed.ncbi.nlm.nih.gov/41580985/>). Camino-Willhuber G et al. Global Spine J 2026;16:1411-1417 [doi:10.1177/21925682261421911](https://doi.org/10.1177/21925682261421911)（核對依據：摘要）
+129. <a id="r129"></a>[Cervical spine clearance in pediatric trauma patients - Consensus algorithm of the Pediatric Spinal Trauma Group of the Spine Section of the German Society for Orthopedic and Trauma Surgery (DGOU)](<https://pubmed.ncbi.nlm.nih.gov/42301328/>). Bolte J et al. Eur J Trauma Emerg Surg 2026;52 [doi:10.1007/s00068-026-03088-6](https://doi.org/10.1007/s00068-026-03088-6)（核對依據：摘要）
+130. <a id="r130"></a>[The craniocervical junction: embryology, anatomy, biomechanics and imaging in blunt trauma](<https://pubmed.ncbi.nlm.nih.gov/27815845/>). Offiah et al. Insights Imaging 2017;8:29-47 [doi:10.1007/s13244-016-0530-5](https://doi.org/10.1007/s13244-016-0530-5)（核對依據：全文）
+131. <a id="r131"></a>[MDCT and MRI evaluation of cervical spine trauma](<https://pubmed.ncbi.nlm.nih.gov/24338595/>). Utz et al. Insights Imaging 2014;5:67-75 [doi:10.1007/s13244-013-0304-2](https://doi.org/10.1007/s13244-013-0304-2)（核對依據：全文）
+132. <a id="r132"></a>[MDCT of acute subaxial cervical spine trauma: a mechanism-based approach](<https://pubmed.ncbi.nlm.nih.gov/24554380/>). Raniga et al. Insights Imaging 2014;5:321-38 [doi:10.1007/s13244-014-0311-y](https://doi.org/10.1007/s13244-014-0311-y)（核對依據：全文）
+133. <a id="r133"></a>[Towards a standardized reporting of the impact of magnetic resonance imaging on the decision-making of thoracolumbar fractures without neurological deficit: Conceptual framework and proposed methodology](<https://pubmed.ncbi.nlm.nih.gov/38590587/>). Aly et al. Brain Spine 2024;4:102787 [doi:10.1016/j.bas.2024.102787](https://doi.org/10.1016/j.bas.2024.102787)（核對依據：全文）
+134. <a id="r134"></a>[Basilar Invagination Diagnosis, Classification, and Radiology: WFNS Spine Committee Recommendations](<https://pubmed.ncbi.nlm.nih.gov/40331793/>). Yaman O et al. Spine (Phila Pa 1976) 2025;50:E200-E207 [doi:10.1097/BRS.0000000000005308](https://doi.org/10.1097/BRS.0000000000005308)（核對依據：摘要）
+135. <a id="r135"></a>[Location, length, and enhancement: systematic approach to differentiating intramedullary spinal cord lesions](<https://pubmed.ncbi.nlm.nih.gov/29949034/>). Mohajeri Moghaddam et al. Insights Imaging 2018;9:511-526 [doi:10.1007/s13244-018-0608-3](https://doi.org/10.1007/s13244-018-0608-3)（核對依據：全文）
+136. <a id="r136"></a>[Intradural Pediatric Spinal Tumors: An Overview from Imaging to Novel Molecular Findings](<https://pubmed.ncbi.nlm.nih.gov/34574050/>). Marrazzo A et al. Diagnostics (Basel) 2021;11 [doi:10.3390/diagnostics11091710](https://doi.org/10.3390/diagnostics11091710)（核對依據：全文節錄）
+137. <a id="r137"></a>[AO Spine Clinical Practice Recommendations for Mild Degenerative Cervical Myelopathy: Contemporary Concepts](<https://pubmed.ncbi.nlm.nih.gov/42784504/>). Neal CJ et al. Global Spine J 2026 [doi:10.1177/21925682261492222](https://doi.org/10.1177/21925682261492222)（核對依據：摘要）
+138. <a id="r138"></a>[AO Spine Clinical Practice Recommendations for Diagnosis and Management of Degenerative Cervical Myelopathy: Evidence Based Decision Making - A Review of Cutting Edge Recent Literature Related to Degenerative Cervical Myelopathy](<https://pubmed.ncbi.nlm.nih.gov/40257837/>). Fehlings MG et al. Global Spine J 2025;15:2585-2593 [doi:10.1177/21925682251331050](https://doi.org/10.1177/21925682251331050)（核對依據：摘要）
+139. <a id="r139"></a>[Developing Consensus on the Diagnosis and Management of Cauda Equina Syndrome: A Modified Delphi Study](<https://pubmed.ncbi.nlm.nih.gov/42933725/>). Kathawate VG et al. World Neurosurg 2026;216:125446 [doi:10.1016/j.wneu.2026.125446](https://doi.org/10.1016/j.wneu.2026.125446)（核對依據：摘要）
+140. <a id="r140"></a>[Imaging of intramedullary tumours of the spinal cord](<https://pubmed.ncbi.nlm.nih.gov/39777329/>). Sąsiadek et al. Pol J Radiol 2024;89:e531-e540 [doi:10.5114/pjr/192424](https://doi.org/10.5114/pjr/192424)（核對依據：全文）
+141. <a id="r141"></a>[Chiari Malformation: Diagnosis, Classifications, Natural History, and Conservative Management. World Federation of Neurosurgical Societies Spine Committee Recommendations](<https://pubmed.ncbi.nlm.nih.gov/39925305/>). Costa F et al. Spine (Phila Pa 1976) 2025;50:767-778 [doi:10.1097/BRS.0000000000005289](https://doi.org/10.1097/BRS.0000000000005289)（核對依據：摘要）
+142. <a id="r142"></a>[Spinal disorders mimicking infection](<https://pubmed.ncbi.nlm.nih.gov/34862958/>). Boudabbous S et al. Insights Imaging 2021;12:176 [doi:10.1186/s13244-021-01103-5](https://doi.org/10.1186/s13244-021-01103-5)（核對依據：全文節錄）
+143. <a id="r143"></a>[Imaging of Spondylodiscitis: A Comprehensive Updated Review-Multimodality Imaging Findings, Differential Diagnosis, and Specific Microorganisms Detection](<https://pubmed.ncbi.nlm.nih.gov/38792723/>). Crombé et al. Microorganisms 2024;12: [doi:10.3390/microorganisms12050893](https://doi.org/10.3390/microorganisms12050893)（核對依據：全文）
+144. <a id="r144"></a>[Recommendations of the International Consensus Meeting (ICM) 2025 on Spinal Infections: Part B Tubercular Spondylodiscitis](<https://pubmed.ncbi.nlm.nih.gov/42678288/>). Rajasekaran S et al. Global Spine J 2026;16:71S-107S [doi:10.1177/21925682261454366](https://doi.org/10.1177/21925682261454366)（核對依據：摘要）
+145. <a id="r145"></a>[AO Spine Clinical Practice Recommendations for the Management of Spinal Tuberculosis](<https://pubmed.ncbi.nlm.nih.gov/42533326/>). Scherer J et al. Global Spine J 2026;16:3716-3725 [doi:10.1177/21925682261474130](https://doi.org/10.1177/21925682261474130)（核對依據：摘要）
+146. <a id="r146"></a>[Recommendations of the International Consensus Meeting (ICM) 2025 on Spinal Infections: Part A Pyogenic Spondylodiscitis](<https://pubmed.ncbi.nlm.nih.gov/42678285/>). Rajasekaran S et al. Global Spine J 2026;16:27S-70S [doi:10.1177/21925682261454361](https://doi.org/10.1177/21925682261454361)（核對依據：摘要）
+147. <a id="r147"></a>[Bone up on spinal osseous lesions: a case review series](<https://pubmed.ncbi.nlm.nih.gov/32601958/>). Nguyen TT et al. Insights Imaging 2020;11:80 [doi:10.1186/s13244-020-00883-6](https://doi.org/10.1186/s13244-020-00883-6)（核對依據：全文節錄）
+148. <a id="r148"></a>[Evidence-based management of metastatic spinal cord compression (MSCC): expert recommendations for standardizing care in Spain](<https://pubmed.ncbi.nlm.nih.gov/42228280/>). Conde-Moreno AJ et al. Clin Transl Oncol 2026;28:5173-5189 [doi:10.1007/s12094-026-04345-1](https://doi.org/10.1007/s12094-026-04345-1)（核對依據：摘要）
+149. <a id="r149"></a>[Radiological diagnosis of malignant spinal cord compression syndrome: Consensus document from SENR, SERAU, SERME, SERAM](<https://pubmed.ncbi.nlm.nih.gov/40412852/>). Pérez Lara et al. Radiologia (Engl Ed) 2025;67:384-394 [doi:10.1016/j.rxeng.2024.12.001](https://doi.org/10.1016/j.rxeng.2024.12.001)（核對依據：摘要）
+150. <a id="r150"></a>[Practical Guidelines for Spinal Stereotactic Body Radiation Therapy Posttreatment Follow-Up: Empirical Consensus From Quebec Oncology Centers](<https://pubmed.ncbi.nlm.nih.gov/42009281/>). Fabi F et al. Pract Radiat Oncol 2026 [doi:10.1016/j.prro.2026.03.011](https://doi.org/10.1016/j.prro.2026.03.011)（核對依據：摘要）
+151. <a id="r151"></a>[Global Consensus on the Management of Primary Localized Chordoma](<https://pubmed.ncbi.nlm.nih.gov/42424068/>). Radaelli S et al. JAMA Oncol 2026;12:1018-1026 [doi:10.1001/jamaoncol.2026.2054](https://doi.org/10.1001/jamaoncol.2026.2054)（核對依據：摘要）
+152. <a id="r152"></a>[Nerve entrapment syndromes of the upper limb: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/36224295/>). Mangi MD et al. Insights Imaging 2022;13:166 [doi:10.1186/s13244-022-01305-5](https://doi.org/10.1186/s13244-022-01305-5)（核對依據：全文節錄）
+153. <a id="r153"></a>[Nerve entrapment syndromes of the lower limb: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/37782348/>). Kumar S et al. Insights Imaging 2023;14:166 [doi:10.1186/s13244-023-01514-6](https://doi.org/10.1186/s13244-023-01514-6)（核對依據：全文節錄）
+154. <a id="r154"></a>[Imaging diagnosis in peripheral nerve injury](<https://pubmed.ncbi.nlm.nih.gov/37780718/>). Dong et al. Front Neurol 2023;14:1250808 [doi:10.3389/fneur.2023.1250808](https://doi.org/10.3389/fneur.2023.1250808)（核對依據：全文）
+155. <a id="r155"></a>[Peripheral nerve magnetic resonance imaging](<https://pubmed.ncbi.nlm.nih.gov/31700612/>). Chen et al. F1000Res 2019;8: [doi:10.12688/f1000research.19695.1](https://doi.org/10.12688/f1000research.19695.1)（核對依據：全文）
+156. <a id="r156"></a>[High-Resolution Ultrasound for Diagnosing Severity of Traumatic Peripheral Nerve Injuries-in-Continuity: A Systematic Review, Meta-Analysis of Individual Participants' Data, and Illustrative Patient Series](<https://pubmed.ncbi.nlm.nih.gov/42706744/>). Cathey JM et al. Muscle Nerve 2026;74:1406-1414 [doi:10.1002/mus.70393](https://doi.org/10.1002/mus.70393)（核對依據：摘要）
+157. <a id="r157"></a>[AAOS Clinical Practice Guidelines for Carpal Tunnel Syndrome: Synopsis and Practice Implications](<https://pubmed.ncbi.nlm.nih.gov/42970225/>). Wright JL et al. J Gen Intern Med 2026 [doi:10.1007/s11606-026-10968-5](https://doi.org/10.1007/s11606-026-10968-5)（核對依據：摘要）
+158. <a id="r158"></a>[Ultrasound-guided versus landmark-guided corticosteroid injections for carpal tunnel syndrome: an overview and cross-sectional analysis of overlapping meta-analyses of randomized controlled trials](<https://pubmed.ncbi.nlm.nih.gov/42803940/>). Zhang S et al. Eur Radiol 2027;37:230-240 [doi:10.1007/s00330-026-12858-0](https://doi.org/10.1007/s00330-026-12858-0)（核對依據：摘要）
+159. <a id="r159"></a>[Ultrasound assessment of peripheral nerve size in Guillain-Barré syndrome: A systematic review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/40782205/>). Alomari O et al. Neuroradiology 2026;68:181-208 [doi:10.1007/s00234-025-03728-5](https://doi.org/10.1007/s00234-025-03728-5)（核對依據：摘要）
+160. <a id="r160"></a>[Defining and managing NF1-related peripheral nerve sheath tumors at risk for malignant transformation: Consensus from the Atypical Neurofibroma Symposium](<https://pubmed.ncbi.nlm.nih.gov/43021633/>). Romo CG et al. Neuro Oncol 2026 [doi:10.1093/neuonc/noag275](https://doi.org/10.1093/neuonc/noag275)（核對依據：摘要）
+161. <a id="r161"></a>[Mechanical Thrombectomy in Ischemic Stroke With a Medium or Distal Arterial Occlusion: The DISCOUNT Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42485024/>). Clarençon F et al. JAMA 2026;336:755-764 [doi:10.1001/jama.2026.8977](https://doi.org/10.1001/jama.2026.8977)（核對依據：摘要）
+162. <a id="r162"></a>[Endovascular treatment for medium or distal vessel occlusion stroke (DISTAL): 12-month outcomes of a multicentre, open-label, randomised trial](<https://pubmed.ncbi.nlm.nih.gov/42105785/>). Fischer U et al. Lancet Neurol 2026;25:571-580 [doi:10.1016/S1474-4422(26)00169-9](https://doi.org/10.1016/S1474-4422(26)00169-9)（核對依據：摘要）
+163. <a id="r163"></a>[Endovascular Thrombectomy in Medium and Distal Vessel Occlusions: A Focused Guideline From the Society of Vascular and Interventional Neurology Guidelines and Practice Standards Committee](<https://pubmed.ncbi.nlm.nih.gov/42404835/>). Majidi S et al. Stroke Vasc Interv Neurol 2026;6:e002314 [doi:10.1161/SVIN.125.002314](https://doi.org/10.1161/SVIN.125.002314)（核對依據：全文節錄）
+164. <a id="r164"></a>[Endovascular Thrombectomy in Patients With Largest Baseline Infarcts (ASPECTS 0-2): An Ancillary Analysis of the LASTE Trial](<https://pubmed.ncbi.nlm.nih.gov/41979451/>). Lapergue B et al. Stroke 2026;57:1504-1512 [doi:10.1161/STROKEAHA.125.054161](https://doi.org/10.1161/STROKEAHA.125.054161)（核對依據：摘要）
+165. <a id="r165"></a>[Trial of Endovascular Therapy for Mild Stroke with Large-Vessel Occlusion](<https://pubmed.ncbi.nlm.nih.gov/42929671/>). Liu J et al. N Engl J Med 2026;395:2015-2026 [doi:10.1056/NEJMoa2609149](https://doi.org/10.1056/NEJMoa2609149)（核對依據：摘要）
+166. <a id="r166"></a>[Endovascular vs Medical Treatment of Basilar Artery Occlusion: 3-Year Outcomes of the ATTENTION Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/41460644/>). Hu W et al. JAMA Neurol 2026;83:107-114 [doi:10.1001/jamaneurol.2025.5077](https://doi.org/10.1001/jamaneurol.2025.5077)（核對依據：摘要）
+167. <a id="r167"></a>[Decision-Making for Endovascular Thrombectomy in Patients With Large Vessel Occlusions and Mild Neurological Deficit: A Consensus Statement](<https://pubmed.ncbi.nlm.nih.gov/41084289/>). Bosshart SL et al. J Stroke 2025;27:338-349 [doi:10.5853/jos.2025.00304](https://doi.org/10.5853/jos.2025.00304)（核對依據：摘要）
+168. <a id="r168"></a>[Adjunctive Intra-Arterial Alteplase After Successful Thrombectomy for Acute Ischemic Stroke: The CHOICE-2 Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42096239/>). Renú A et al. JAMA 2026;335:1859-1869 [doi:10.1001/jama.2026.5164](https://doi.org/10.1001/jama.2026.5164)（核對依據：摘要）
+169. <a id="r169"></a>[Efficacy and safety of tirofiban after successful endovascular reperfusion in acute ischaemic stroke (ATTRACTION) in China: a multicentre, double-blind, randomised controlled trial](<https://pubmed.ncbi.nlm.nih.gov/42341797/>). Huang H et al. Lancet 2026;408:263-274 [doi:10.1016/S0140-6736(26)00983-9](https://doi.org/10.1016/S0140-6736(26)00983-9)（核對依據：摘要）
+170. <a id="r170"></a>[Personalized Blood Pressure Targeting After Endovascular Therapy for Acute Ischemic Stroke: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42258192/>). Camps-Renom P et al. JAMA Neurol 2026;83:788-797 [doi:10.1001/jamaneurol.2026.1706](https://doi.org/10.1001/jamaneurol.2026.1706)（核對依據：摘要）
+171. <a id="r171"></a>[Cerebral No-Reflow after Thrombectomy: International Delphi Consensus on Definition and Imaging Assessment](<https://pubmed.ncbi.nlm.nih.gov/42861924/>). Mujanovic A et al. Ann Neurol 2026;100:1188-1200 [doi:10.1002/ana.78387](https://doi.org/10.1002/ana.78387)（核對依據：摘要）
+172. <a id="r172"></a>[Endovascular Therapy in Intracranial Atherosclerotic Stenosis-Related Large Vessel Occlusion Stroke: A Brief Practice Update and Consensus Statement From the SVIN](<https://pubmed.ncbi.nlm.nih.gov/42974351/>). Al Kasab S et al. Stroke Vasc Interv Neurol 2026;6:e002529 [doi:10.1161/SVIN.126.002529](https://doi.org/10.1161/SVIN.126.002529)（核對依據：摘要）
+173. <a id="r173"></a>[Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines committee, endorsed by ANZSNR and ESMINT](<https://pubmed.ncbi.nlm.nih.gov/43212077/>). Prestigiacomo et al. J Neurointerv Surg 2026;: [doi:10.1136/jnis-2026-026362](https://doi.org/10.1136/jnis-2026-026362)（核對依據：摘要）
+174. <a id="r174"></a>[A Review of Intracranial Aneurysm Imaging Modalities, from CT to State-of-the-Art MR](<https://pubmed.ncbi.nlm.nih.gov/39443148/>). Allaw et al. AJNR Am J Neuroradiol 2025;46:1082-1092 [doi:10.3174/ajnr.A8549](https://doi.org/10.3174/ajnr.A8549)（核對依據：全文）
+175. <a id="r175"></a>[Grades of brain arteriovenous malformations and risk of hemorrhage and death](<https://pubmed.ncbi.nlm.nih.gov/30911574/>). Stefani et al. Ann Clin Transl Neurol 2019;6:508-514 [doi:10.1002/acn3.723](https://doi.org/10.1002/acn3.723)（核對依據：全文）
+176. <a id="r176"></a>[European Stroke Organisation (ESO), European Association of Neurosurgical Societies (EANS) and European Society for Minimally Invasive Neurological Therapy (ESMINT) guideline on aneurysmal subarachnoid haemorrhage](<https://pubmed.ncbi.nlm.nih.gov/42095754/>). Vergouwen MDI et al. Eur Stroke J 2026;11 [doi:10.1093/esj/aakag043](https://doi.org/10.1093/esj/aakag043)（核對依據：摘要）
+177. <a id="r177"></a>[Conservative management of brain arteriovenous malformations: results of the prospective observation registry of a pragmatic trial](<https://pubmed.ncbi.nlm.nih.gov/39393100/>). Darsaut TE et al. J Neurosurg 2025;142:637-646 [doi:10.3171/2024.5.JNS24623](https://doi.org/10.3171/2024.5.JNS24623)（核對依據：摘要）
+178. <a id="r178"></a>[Outcomes following stereotactic radiosurgery for high-grade brain arteriovenous malformations: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/39919274/>). Farhad I et al. J Neurosurg 2025;142:1763-1775 [doi:10.3171/2024.9.JNS241110](https://doi.org/10.3171/2024.9.JNS241110)（核對依據：摘要）
+179. <a id="r179"></a>[Comparative Efficacy and Safety of Endovascular Versus Surgical Treatment in Spinal Dural Arteriovenous Fistulas : A Systematic Review and Meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/39835409/>). Musmar B et al. Spine (Phila Pa 1976) 2025;50:562-574 [doi:10.1097/BRS.0000000000005226](https://doi.org/10.1097/BRS.0000000000005226)（核對依據：摘要）
+180. <a id="r180"></a>[European Stroke Organisation guidelines on treatment of patients with intracranial atherosclerotic disease](<https://pubmed.ncbi.nlm.nih.gov/36082254/>). Psychogios M et al. Eur Stroke J 2022;7:III-IV [doi:10.1177/23969873221099715](https://doi.org/10.1177/23969873221099715)（核對依據：摘要）
+181. <a id="r181"></a>[Drug-coated Balloon for Endovascular Treatment of Symptomatic Intracranial Stenotic Disease: A Multicenter Randomized Controlled Trial](<https://pubmed.ncbi.nlm.nih.gov/41557900/>). Guan S et al. Radiology 2026;318:e250893 [doi:10.1148/radiol.250893](https://doi.org/10.1148/radiol.250893)（核對依據：摘要）
+182. <a id="r182"></a>[Optimised medical therapy alone versus optimised medical therapy plus revascularisation for asymptomatic or low-to-intermediate risk symptomatic carotid stenosis (ECST-2): 2-year interim results of a multicentre randomised trial](<https://pubmed.ncbi.nlm.nih.gov/40252662/>). Donners SJA et al. Lancet Neurol 2025;24:389-399 [doi:10.1016/S1474-4422(25)00107-3](https://doi.org/10.1016/S1474-4422(25)00107-3)（核對依據：摘要）
+183. <a id="r183"></a>[Recommendations from the International Paediatric Stroke Organization on pediatric neurointerventional best practices based on Delphi consensus](<https://pubmed.ncbi.nlm.nih.gov/40500125/>). Bhatia KD et al. J Neurointerv Surg 2026;18:1184-1189 [doi:10.1136/jnis-2025-023345](https://doi.org/10.1136/jnis-2025-023345)（核對依據：摘要）
+184. <a id="r184"></a>[Middle meningeal artery as a pathway to innovative treatments: ARISE III consensus recommendations](<https://pubmed.ncbi.nlm.nih.gov/42097871/>). Samaniego EA et al. J Neurointerv Surg 2026 [doi:10.1136/jnis-2026-025150](https://doi.org/10.1136/jnis-2026-025150)（核對依據：摘要）
+185. <a id="r185"></a>[Consensus Statement on Middle Meningeal Artery Embolization in Chronic Subdural Hematoma Treatment: A Guideline from the Society of Vascular and Interventional Neurology Guidelines and Practice Standards Committee](<https://pubmed.ncbi.nlm.nih.gov/41608698/>). Siddiq F et al. Stroke Vasc Interv Neurol 2025;5:e001814 [doi:10.1161/SVIN.125.001814](https://doi.org/10.1161/SVIN.125.001814)（核對依據：摘要）
+186. <a id="r186"></a>[Management of Chronic Subdural Hematoma With Adjunctive Embolization of Middle Meningeal Artery: The EMMA-Can Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42060283/>). Shankar JJS et al. JAMA 2026;335:1787-1795 [doi:10.1001/jama.2026.4910](https://doi.org/10.1001/jama.2026.4910)（核對依據：摘要）
+187. <a id="r187"></a>[Middle Meningeal Artery Embolization With n-Butyl Cyanoacrylate in Patients With Chronic Subdural Hematoma: A Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/42295790/>). Kellner CP et al. JAMA Neurol 2026;83:749-758 [doi:10.1001/jamaneurol.2026.1542](https://doi.org/10.1001/jamaneurol.2026.1542)（核對依據：摘要）
+188. <a id="r188"></a>[Meningeal Embolization for Preventing Chronic Subdural Hematoma Recurrence After Surgery: The EMPROTECT Randomized Clinical Trial](<https://pubmed.ncbi.nlm.nih.gov/40471557/>). Shotar E et al. JAMA 2025;334:127-135 [doi:10.1001/jama.2025.7583](https://doi.org/10.1001/jama.2025.7583)（核對依據：摘要）
+189. <a id="r189"></a>[Middle Meningeal Artery Embolization for Subdural Hematoma: CT/MRI End Points of the EMBOLISE Trial](<https://pubmed.ncbi.nlm.nih.gov/41591252/>). Kniep H et al. Radiology 2026;318:e251746 [doi:10.1148/radiol.251746](https://doi.org/10.1148/radiol.251746)（核對依據：摘要）
+190. <a id="r190"></a>[ESR Essentials: Vertebral augmentation for osteoporotic fractures-practice recommendations by the Cardiovascular and Interventional Radiological Society of Europe](<https://pubmed.ncbi.nlm.nih.gov/41184540/>). Moschovaki-Zeiger O et al. Eur Radiol 2026;36:3184-3191 [doi:10.1007/s00330-025-12119-6](https://doi.org/10.1007/s00330-025-12119-6)（核對依據：摘要）
+191. <a id="r191"></a>[Multidisciplinary management of acute osteoporotic vertebral fracture: results of a national Delphi consensus](<https://pubmed.ncbi.nlm.nih.gov/41699302/>). Alvarez-Galovich L et al. Arch Osteoporos 2026;21:38 [doi:10.1007/s11657-026-01670-4](https://doi.org/10.1007/s11657-026-01670-4)（核對依據：摘要）
+192. <a id="r192"></a>[Complications of Percutaneous Vertebroplasty: A Pictorial Review](<https://pubmed.ncbi.nlm.nih.gov/37763655/>). Cavka et al. Medicina (Kaunas) 2023;59: [doi:10.3390/medicina59091536](https://doi.org/10.3390/medicina59091536)（核對依據：全文）
+193. <a id="r193"></a>[Image-guided injections for facet joint pain: evidence-based Delphi conjoined consensus paper from the European Society of Musculoskeletal Radiology and European Society of Neuroradiology](<https://pubmed.ncbi.nlm.nih.gov/40338342/>). Sconfienza LM et al. Eur Radiol 2025;35:6958-6966 [doi:10.1007/s00330-025-11651-9](https://doi.org/10.1007/s00330-025-11651-9)（核對依據：摘要）
+194. <a id="r194"></a>[Anticoagulation for IR Procedures（依 2019 SIR 共識）](<https://vimbook.vumc.org/radiology/anticoagulation-ir-procedures>). Vanderbilt University Medical Center（核對依據：網頁）
+195. <a id="r195"></a>[Periprocedural Anticoagulation Recommendations – 2019 SIR Guideline Update](<https://www.haltonhealthcare.on.ca/site_files/content/services/pdf/diagnostic_imaging/angiography/preprocedure-anticoagulation-management-guidelines.pdf>). Halton Healthcare（核對依據：網頁）
