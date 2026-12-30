@@ -50,7 +50,7 @@ chap("mj-elw", "關節｜肘、腕與手 Elbow, wrist and hand", "", [
    ["Vascularity of nonunion", "Contrast-enhanced MRI"],
    ["After surgery", "CT"]],
    "42277387", "2026 interdisciplinary Delphi"),
-  ("Radiographs miss 16–19% of scaphoid fractures. Pooled sensitivity is 94.2% for MRI and 81.5% for CT; specificity is 97.7% and 96.0%.", "42277387"),
+  ("Reported radiograph miss rates vary; this Delphi document cites 16–19%. Pooled sensitivity is 94.2% for MRI and 81.5% for CT; specificity is 97.7% and 96.0%.", "42277387"),
  ]),
  ("Wrist and distal radius", [
   ("Distal radius: report radial inclination, volar or dorsal tilt, intra-articular step or gap, and ulnar variance or radial shortening.", "26568715"),

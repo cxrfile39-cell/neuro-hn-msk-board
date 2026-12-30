@@ -94,7 +94,7 @@
 
 2026 interdisciplinary Delphi [[17]](#r17)
 
-- Radiographs miss 16–19% of scaphoid fractures. [[17]](#r17) Pooled sensitivity is 94.2% for MRI and 81.5% for CT; specificity is 97.7% and 96.0%. [[17]](#r17)
+- Reported radiograph miss rates vary; this Delphi document cites 16–19%. [[17]](#r17) Pooled sensitivity is 94.2% for MRI and 81.5% for CT; specificity is 97.7% and 96.0%. [[17]](#r17)
 
 ### Wrist and distal radius
 
