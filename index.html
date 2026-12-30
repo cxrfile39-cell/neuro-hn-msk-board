@@ -8,7 +8,7 @@
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png?v=1">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png?v=1">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#d3e0ef">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="神經頭頸骨肌">
@@ -19,7 +19,7 @@
   --bg:#0f1316; --panel:#161b1f; --line:#262d33; --ink:#e6e9eb; --mut:#8a959e; --dim:#5d6870;
   --acc:#b3a8f5; --acc2:#e3b26b; --new:#e3b26b;
 }
-html:not(.dk){--bg:#fbfbfe;--panel:#ffffff;--line:#e3e4ee;--ink:#25272e;--mut:#5c606c;--dim:#7d818e;--acc:#4b3fb5;--acc2:#a85c07;--new:#c26a00;}
+html:not(.dk){--bg:#e6eef7;--panel:#f3f7fc;--line:#c9d6e5;--ink:#22262e;--mut:#4f5766;--dim:#566070;--head:#d3e0ef;--acc:#4b3fb5;--acc2:#a85c07;--new:#c26a00;}
 
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.5 "IBM Plex Sans","Noto Sans TC",system-ui,sans-serif}
@@ -292,7 +292,7 @@ html:not(.dk) .panel{box-shadow:0 2px 10px -6px rgba(60,70,120,.22)}
 @media (min-width:1100px){.mg{padding:8px 6px 8px 8px}.pg{gap:3px 4px}.pk{font-size:13px;min-height:32px;padding:4px 5px;gap:6px}}
 
 /* 頁首：白底、單一深藍按鍵，強調色只用在目前選到的領域與科別 */
-header{background:var(--panel)}
+header{background:var(--head,var(--panel))}
 .topband,html:not(.dk) .topband,html.dk .topband{background:none;margin:0;padding:0;align-items:center;gap:11px;flex-wrap:nowrap}
 .topband::after{display:none}
 .logo{width:44px;height:44px;border-radius:11px;flex:none}
@@ -780,7 +780,7 @@ try{if(localStorage.getItem("nm_hdr2")==="0")document.querySelector("header").cl
   tip.addEventListener("click",e=>{ if(e.target===tip||e.target.id==="iosTipClose") tip.hidden=true; });
 })();
 {const h=document.documentElement,b=document.getElementById("themeBtn"),m=document.querySelector('meta[name="theme-color"]'),
-  f=()=>{const d=h.classList.contains("dk"); b.innerHTML=d?"☀️<span> 淺色</span>":"🌙<span> 深色</span>"; b.setAttribute("aria-label",d?"切換為淺色":"切換為深色"); m.content=d?"#161b1f":"#ffffff";};
+  f=()=>{const d=h.classList.contains("dk"); b.innerHTML=d?"☀️<span> 淺色</span>":"🌙<span> 深色</span>"; b.setAttribute("aria-label",d?"切換為淺色":"切換為深色"); m.content=d?"#161b1f":"#d3e0ef";};
   b.onclick=()=>{h.classList.toggle("dk"); try{localStorage.setItem("nm_theme",h.classList.contains("dk")?"dark":"light")}catch(e){} f();}; f();}
 readHash();
 Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; if(!state.sel){ state.part="n"; state.sel=D.panels.filter(s=>s.grp[0]==="n").map(s=>s.id); } /* 第一次打開先顯示神經，之後記住上次選擇 */ render();
