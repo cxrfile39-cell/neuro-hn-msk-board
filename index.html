@@ -349,7 +349,7 @@ header:not(.ctl) .ctrl{display:none}
     <span class="tools"><button id="favBtn" class="tbtn" type="button">⭐ 收藏 <b id="favN">0</b></button><button id="shareBtn" class="tbtn" type="button">🔗 分享此畫面</button><button id="installBtn" class="tbtn" type="button">📱 加到主畫面</button><button id="appReload" class="tbtn" type="button" hidden>↻ 重新整理</button></span>
     <span class="custom"><input id="kw" placeholder="自訂主題，如 schwannoma"><button id="add">+ 面板</button></span>
   </div>
-  <p class="stat"><span id="sub">讀取中…</span><span>製作者：JHC · Claude Opus 5.6</span><span id="views" class="views" hidden></span></p>
+  <p class="stat"><span id="sub">讀取中…</span><span>製作者：JHC · Claude Opus 5.6</span><span id="views" class="views" data-gc-today-text data-gc-today-box hidden></span></p>
 </header>
 <main id="grid"></main>
 <div id="iosTip" hidden><div class="box"><b>📱 把網站加到主畫面，像 App 一樣使用</b>
@@ -741,16 +741,18 @@ document.getElementById("kw").addEventListener("keydown",e=>{if(e.key==="Enter")
 /* 主題與篩選預設展開；按過收起就記住 */
 try{if(localStorage.getItem("nm_hdr2")==="0")document.querySelector("header").classList.remove("open"); if(localStorage.getItem("nm_ctl2")==="0")document.getElementById("ctlBtn").click()}catch(e){}
 /* ---------- 瀏覽人次：GoatCounter（cxrfile2.goatcounter.com）；顯示數字需在 GoatCounter 設定開啟「Allow adding visitor counts on your website」 ---------- */
-(()=>{
-  const GC="https://cxrfile2.goatcounter.com/counter/"+encodeURIComponent("/neuro-hn-msk-board/")+".json";
-  const day=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);   // 台北日期
-  const get=u=>fetch(u).then(r=>r.ok?r.json():null).catch(()=>null);
-  Promise.all([get(GC), get(GC+"?start="+day)]).then(([t,d])=>{
-    if(!t||!t.count) return;
-    const el=document.getElementById("views");
-    el.textContent=`瀏覽人次 ${t.count}`+(d&&d.count?` · 今日 ${d.count}`:"");
-    el.hidden=false;
-  });
+/* 今日本頁瀏覽人次：GoatCounter 本頁路徑、台北今天起算（數字最多延遲約 4 小時） */
+(function(){
+  var day=new Date(Date.now()+8*3600e3).toISOString().slice(0,10);
+  fetch("https://cxrfile2.goatcounter.com/counter/"+encodeURIComponent(location.pathname)+".json?start="+day)
+    .then(function(r){ return r.status===404 ? {count:"0"} : (r.ok ? r.json() : null); })
+    .then(function(j){
+      if(!j || j.count==null) return;
+      var n=String(j.count).trim();
+      document.querySelectorAll("[data-gc-today]").forEach(function(e){ e.textContent=n; });
+      document.querySelectorAll("[data-gc-today-text]").forEach(function(e){ e.textContent="今日本頁瀏覽人次 "+n; });
+      document.querySelectorAll("[data-gc-today-box]").forEach(function(e){ e.hidden=false; });
+    }).catch(function(){});
 })();
 /* ---------- 安裝成 App（PWA） ---------- */
 (()=>{
