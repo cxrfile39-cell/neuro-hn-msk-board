@@ -1,0 +1,32 @@
+{
+ "W_aha": {
+  "t": "2026 AHA/ASA Guideline for the Early Management of Acute Ischemic Stroke（全文；由公開副本核對建議表）",
+  "s": "Stroke 2026;57:e316–e436",
+  "u": "https://www.ahajournals.org/doi/pdf/10.1161/STR.0000000000000513"
+ },
+ "W_uw_ich": {
+  "t": "MRI appearance of intracranial hemorrhage",
+  "s": "University of Washington",
+  "u": "https://faculty.washington.edu/jeff8rob/trauma-radiology-reference-resource/1-cns/mri-appearance-of-intracranial-hemorrhage"
+ },
+ "W_sir": {
+  "t": "Anticoagulation for IR Procedures（依 2019 SIR 共識）",
+  "s": "Vanderbilt University Medical Center",
+  "u": "https://vimbook.vumc.org/radiology/anticoagulation-ir-procedures"
+ },
+ "W_sir2": {
+  "t": "Periprocedural Anticoagulation Recommendations – 2019 SIR Guideline Update",
+  "s": "Halton Healthcare",
+  "u": "https://www.haltonhealthcare.on.ca/site_files/content/services/pdf/diagnostic_imaging/angiography/preprocedure-anticoagulation-management-guidelines.pdf"
+ },
+ "W_om": {
+  "t": "The imaging of osteomyelitis（Lee 2016, Quant Imaging Med Surg 6:184）",
+  "s": "PubMed Central",
+  "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4858469/"
+ },
+ "W_iscd": {
+  "t": "2023 ISCD Official Positions: Adult",
+  "s": "International Society for Clinical Densitometry",
+  "u": "https://iscd.org/wp-content/uploads/2024/03/2023-ISCD-Adult-Positions.pdf"
+ }
+}
