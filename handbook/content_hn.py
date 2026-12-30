@@ -18,6 +18,28 @@ chap("h-new", "先看這裡 What changed in 2025–2026", "Changes most likely t
 ])
 
 chap("hc-npc", "腫瘤｜鼻咽癌 Nasopharyngeal carcinoma", "", [
+ ("Reading: tumor or adenoids, and what the oncologist needs", [
+  ("MRI: scan from above the skull base to C3. Include T1 without fat suppression, fat-suppressed T2, contrast T1 and DWI with b ≥800 s/mm².", "40214770"),
+  T(["Feature", "Nasopharyngeal carcinoma", "Adenoidal hyperplasia"], [
+   ["Symmetry", "Asymmetric size: the most accurate sign (89.5%)", "Symmetric"],
+   ["Deep mucosal white line", "Focal loss", "Preserved"],
+   ["Contrast pattern", "Septa absent or distorted", "Vertical stripes and septa"],
+   ["T2 signal", "Intermediate", "Cysts are common (41%)"]],
+   "40214770", "Tumor or adenoids"),
+  ("Tumor and adenoids can coexist, and adult smokers may have benign tissue in the nasopharynx.", "40214770"),
+  ("Report perineural spread, nodal necrosis and radiologic extranodal extension: they affect prognosis and the radiation field.", "40214770"),
+ ]),
+ ("Reading: after radiotherapy", [
+  T(["Finding", "Recurrence", "Mature fibrosis"], [
+   ["T2", "Intermediate", "Dark"],
+   ["Contrast", "Moderate", "None"],
+   ["Diffusion", "Restricted", "Not restricted"]],
+   "40214770", "Recurrence or scar"),
+  ("An ADC cutoff of 887 × 10⁻⁶ mm²/s separated recurrence from benign change with sensitivity 87.2% and specificity 94.1%.", "40214770"),
+  ("Retropharyngeal mimic: a hypertrophied superior cervical ganglion. It is elongated on coronal images, has a central dot in over 90%, and has higher ADC than a node (1.80 vs 0.73 × 10⁻³ mm²/s).", "40214770"),
+  ("New clival or skull base marrow signal can be radiation injury and may persist for years. It does not always mean tumor.", "40214770"),
+  ("Nasoseptal flap: a dark deep layer under a smooth, thin, T2-bright enhancing mucosal layer.", "40214770"),
+ ]),
  ("Imaging and nodes", [
   ("Nasopharyngeal carcinoma most often arises in the fossa of Rosenmüller and tends to extend up to the skull base.", "21161030"),
   ("Metastatic node by MRI short axis: lateral retropharyngeal ≥5 mm, jugulodigastric ≥11 mm, other neck nodes ≥10 mm. Necrosis or extracapsular spread counts whatever the size.", "21161030"),
@@ -44,6 +66,20 @@ chap("hc-npc", "腫瘤｜鼻咽癌 Nasopharyngeal carcinoma", "", [
 ])
 
 chap("hc-opc", "腫瘤｜口咽癌與口腔癌 Oropharyngeal and oral cavity cancer", "", [
+ ("Reading: oropharynx and oral cavity", [
+  T(["MRI feature", "HPV-positive", "HPV-negative"], [
+   ["Exophytic primary", "73%", "63%"],
+   ["Ulceration", "10%", "20%"],
+   ["Primary necrosis", "9%", "19%"],
+   ["Cystic nodes (two studies)", "45%; 39.4%", "32%; 18.5%"],
+   ["Clustered nodes", "38%", "28%"],
+   ["Mean ADC", "Lower", "Higher"]],
+   "38893224", "HPV status on MRI"),
+  ("These are group differences and they overlap. MRI can suggest HPV status but does not prove it.", "38893224"),
+  ("Depth of invasion is measured from a reference line along the adjacent normal epithelium. Unlike tumor thickness, it does not change with exophytic or endophytic growth.", "38273911"),
+  ("In tongue cancer, MRI overestimated depth by 1.90 mm on average compared with pathology. Mention this when the value is close to a T-stage cutoff.", "38273911"),
+  ("Most of the pooled depth-of-invasion studies had a high risk of bias.", "38273911"),
+ ]),
  ("HPV-associated oropharyngeal cancer", [
   ("HPV-positive primary tumors are smaller, more often exophytic, and less often ulcerated or necrotic than HPV-negative tumors.", "34455992"),
   ("Extranodal extension in HPV-positive disease: CT has a pooled sensitivity of 77% and specificity of 60%; no imaging gold standard exists.", "36071683"),
@@ -118,6 +154,18 @@ chap("hc-sal", "腫瘤｜唾液腺 Salivary glands", "", [
 ])
 
 chap("hc-fu", "腫瘤｜淋巴結與治療後追蹤 Nodes and post-treatment surveillance", "", [
+ ("Reading: post-treatment PET/CT pitfalls", [
+  T(["Looks like recurrence", "Clue that it is not"], [
+   ["Mucosal and muscle uptake in the radiation field", "Diffuse and symmetric; no mass on CT; falls over time"],
+   ["Focal uptake in the remaining tongue", "Physiologic after partial resection"],
+   ["Abscess or fistula", "Fluid with an air pocket; linear uptake along the tract"],
+   ["Osteoradionecrosis", "Bone erosion and fragmentation on CT; FDG avidity is not specific"],
+   ["Uptake at the flap donor site", "Chest or abdominal wall inflammation can mimic metastasis"]],
+   "25210280", "PET/CT traps"),
+  ("Wait about 12 weeks after radiotherapy: earlier scans can mislead, and later scans can make salvage surgery harder. No uptake at the primary and nodes has a high negative predictive value.", "25210280"),
+  ("Fat-containing flaps are expected. An enhancing, FDG-avid nodule in the flap or at its margin is suspicious.", "25210280"),
+  ("Review the whole body: second primaries and rare sites such as skin, muscle and the gastrostomy tract.", "25210280"),
+ ]),
  ("NI-RADS categories", [
   T(["Category", "Meaning", "Recurrence: primary / node", "Linked action"], [
    ["1", "No evidence of recurrence", "4.2% / 3.5%", "Routine surveillance"],
@@ -418,6 +466,24 @@ chap("hh-nod", "甲狀腺｜結節 Thyroid nodule", "", [
 ])
 
 chap("hh-ca", "甲狀腺｜甲狀腺癌與消融 Thyroid cancer and ablation", "", [
+ ("Reading: staging and follow-up of thyroid cancer", [
+  ("CT and MRI do not separate benign from malignant thyroid nodules. Use them for invasion, retrosternal extension and nodes that US cannot reach.", "33660459"),
+  T(["Situation", "KSThR 2020"], [
+   ["Before surgery", "US of the neck; add contrast CT for invasive disease or hidden nodes"],
+   ["Node biopsy before surgery", "Suspicious ≥3–5 mm; indeterminate >5 mm (short axis), if it changes surgery"],
+   ["Node biopsy after surgery", "≥8–10 mm short axis"],
+   ["First US after surgery", "6–12 months"],
+   ["Chest CT", "High-risk patients with Tg >10 ng/mL or rising anti-Tg antibodies"]],
+   "33660459", "Imaging steps"),
+  ("Metastatic node on CT: strong or heterogeneous enhancement, cystic change or calcification. Up to 61% are <10 mm, so do not rely on size.", "33660459"),
+  ("Iodinated contrast is not contraindicated, but it alters iodine uptake for months and may delay radioiodine.", "33660459"),
+ ]),
+ ("Reading: active surveillance by ultrasound", [
+  ("Ideal tumor: solitary papillary microcarcinoma inside the gland, away from the capsule, without nodal metastasis.", "40140733"),
+  ("Always report contact with the capsule, the angle with the trachea, and whether normal tissue separates the tumor from the tracheoesophageal groove. Surgery is advised for tumors >7 mm with an obtuse angle to the trachea or next to the recurrent laryngeal nerve.", "40140733"),
+  ("Growth: ≥3 mm in the largest diameter, or ≥2 mm in two dimensions.", "40140733"),
+  ("Consider surgery (KSThR 2024): 13 mm in diameter, or 12 mm in two dimensions, or a new feature that makes surveillance unsuitable.", "40140733"),
+ ]),
  ("Guidelines and follow-up", [
   ("Differentiated thyroid cancer (ATA 2025) is now published separately from the thyroid nodule guideline.", "40844370"),
   ("Active surveillance of locoregional recurrence: pooled progression was 23% over a mean of 51.6 months. After adjusting for loss to follow-up it could be 35–70%.", "41791888"),

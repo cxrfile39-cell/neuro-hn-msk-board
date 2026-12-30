@@ -1,6 +1,6 @@
 # 頭頸放射重點筆記
 
-更新：2026-12-31　內容 162 條、來源 91 筆。此檔由 `build.py` 產生，請改 `content_hn.py`。
+更新：2026-12-31　內容 188 條、來源 97 筆。此檔由 `build.py` 產生，請改 `content_hn.py`。
 
 個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻。
 
@@ -50,10 +50,42 @@
 
 ## 腫瘤｜鼻咽癌 Nasopharyngeal carcinoma
 
+### Reading: tumor or adenoids, and what the oncologist needs
+
+- MRI: scan from above the skull base to C3. [[8]](#r8) Include T1 without fat suppression, fat-suppressed T2, contrast T1 and DWI with b ≥800 s/mm². [[8]](#r8)
+
+| Feature | Nasopharyngeal carcinoma | Adenoidal hyperplasia |
+|---|---|---|
+| Symmetry | Asymmetric size: the most accurate sign (89.5%) | Symmetric |
+| Deep mucosal white line | Focal loss | Preserved |
+| Contrast pattern | Septa absent or distorted | Vertical stripes and septa |
+| T2 signal | Intermediate | Cysts are common (41%) |
+
+Tumor or adenoids [[8]](#r8)
+
+- Tumor and adenoids can coexist, and adult smokers may have benign tissue in the nasopharynx. [[8]](#r8)
+- Report perineural spread, nodal necrosis and radiologic extranodal extension: they affect prognosis and the radiation field. [[8]](#r8)
+
+### Reading: after radiotherapy
+
+
+| Finding | Recurrence | Mature fibrosis |
+|---|---|---|
+| T2 | Intermediate | Dark |
+| Contrast | Moderate | None |
+| Diffusion | Restricted | Not restricted |
+
+Recurrence or scar [[8]](#r8)
+
+- An ADC cutoff of 887 × 10⁻⁶ mm²/s separated recurrence from benign change with sensitivity 87.2% and specificity 94.1%. [[8]](#r8)
+- Retropharyngeal mimic: a hypertrophied superior cervical ganglion. [[8]](#r8) It is elongated on coronal images, has a central dot in over 90%, and has higher ADC than a node (1.80 vs 0.73 × 10⁻³ mm²/s). [[8]](#r8)
+- New clival or skull base marrow signal can be radiation injury and may persist for years. [[8]](#r8) It does not always mean tumor. [[8]](#r8)
+- Nasoseptal flap: a dark deep layer under a smooth, thin, T2-bright enhancing mucosal layer. [[8]](#r8)
+
 ### Imaging and nodes
 
-- Nasopharyngeal carcinoma most often arises in the fossa of Rosenmüller and tends to extend up to the skull base. [[8]](#r8)
-- Metastatic node by MRI short axis: lateral retropharyngeal ≥5 mm, jugulodigastric ≥11 mm, other neck nodes ≥10 mm. [[8]](#r8) Necrosis or extracapsular spread counts whatever the size. [[8]](#r8)
+- Nasopharyngeal carcinoma most often arises in the fossa of Rosenmüller and tends to extend up to the skull base. [[9]](#r9)
+- Metastatic node by MRI short axis: lateral retropharyngeal ≥5 mm, jugulodigastric ≥11 mm, other neck nodes ≥10 mm. [[9]](#r9) Necrosis or extracapsular spread counts whatever the size. [[9]](#r9)
 
 ### AJCC/UICC version 9
 
@@ -65,7 +97,7 @@
 | T3 | Unequivocal invasion of skull base (including pterygoid structures), sinuses or cervical vertebrae |
 | T4 | Intracranial extension, cranial nerves, hypopharynx, orbit (including inferior orbital fissure), parotid, or soft tissue beyond the lateral pterygoid muscle |
 
-[[9]](#r9)
+[[10]](#r10)
 
 
 | N and M | Definition |
@@ -75,28 +107,47 @@
 | N3 | >6 cm, below the cricoid, or advanced extranodal extension into muscle, skin or neurovascular structures |
 | M1a / M1b | ≤3 / >3 metastatic lesions |
 
-[[9]](#r9)
+[[10]](#r10)
 
-- Sclerosis alone no longer makes T3: look for cortical destruction, marrow extension or an intraosseous mass. [[9]](#r9)
-- Advanced extranodal extension of retropharyngeal nodes does not count as N3. [[9]](#r9) Irregular margins or matting alone are not enough either. [[9]](#r9)
+- Sclerosis alone no longer makes T3: look for cortical destruction, marrow extension or an intraosseous mass. [[10]](#r10)
+- Advanced extranodal extension of retropharyngeal nodes does not count as N3. [[10]](#r10) Irregular margins or matting alone are not enough either. [[10]](#r10)
 
 ### After treatment
 
-- MRI NI-RADS agreement was moderate (κ = 0.41). [[10]](#r10) On the first follow-up scan, enhancement was read inconsistently between an expert and residents, but DWI agreed well (κ = 0.79). [[10]](#r10)
+- MRI NI-RADS agreement was moderate (κ = 0.41). [[11]](#r11) On the first follow-up scan, enhancement was read inconsistently between an expert and residents, but DWI agreed well (κ = 0.79). [[11]](#r11)
 
 <a id="hc-opc"></a>
 
 ## 腫瘤｜口咽癌與口腔癌 Oropharyngeal and oral cavity cancer
 
+### Reading: oropharynx and oral cavity
+
+
+| MRI feature | HPV-positive | HPV-negative |
+|---|---|---|
+| Exophytic primary | 73% | 63% |
+| Ulceration | 10% | 20% |
+| Primary necrosis | 9% | 19% |
+| Cystic nodes (two studies) | 45%; 39.4% | 32%; 18.5% |
+| Clustered nodes | 38% | 28% |
+| Mean ADC | Lower | Higher |
+
+HPV status on MRI [[12]](#r12)
+
+- These are group differences and they overlap. [[12]](#r12) MRI can suggest HPV status but does not prove it. [[12]](#r12)
+- Depth of invasion is measured from a reference line along the adjacent normal epithelium. [[13]](#r13) Unlike tumor thickness, it does not change with exophytic or endophytic growth. [[13]](#r13)
+- In tongue cancer, MRI overestimated depth by 1.90 mm on average compared with pathology. [[13]](#r13) Mention this when the value is close to a T-stage cutoff. [[13]](#r13)
+- Most of the pooled depth-of-invasion studies had a high risk of bias. [[13]](#r13)
+
 ### HPV-associated oropharyngeal cancer
 
-- HPV-positive primary tumors are smaller, more often exophytic, and less often ulcerated or necrotic than HPV-negative tumors. [[11]](#r11)
-- Extranodal extension in HPV-positive disease: CT has a pooled sensitivity of 77% and specificity of 60%; no imaging gold standard exists. [[12]](#r12)
+- HPV-positive primary tumors are smaller, more often exophytic, and less often ulcerated or necrotic than HPV-negative tumors. [[14]](#r14)
+- Extranodal extension in HPV-positive disease: CT has a pooled sensitivity of 77% and specificity of 60%; no imaging gold standard exists. [[15]](#r15)
 
 ### Extranodal extension on imaging
 
 - Version 9 counts only unequivocal imaging-detected extranodal extension. [[2]](#r2) Read it cautiously, because reader variability is high. [[2]](#r2)
-- In the PATHOS trial, imaging had at best 56.4% sensitivity for pathological extranodal extension. [[13]](#r13) Reader agreement rose from fair (0.34) to very good (0.88) after a second review. [[13]](#r13)
+- In the PATHOS trial, imaging had at best 56.4% sensitivity for pathological extranodal extension. [[16]](#r16) Reader agreement rose from fair (0.34) to very good (0.88) after a second review. [[16]](#r16)
 
 ### Oral cavity: AJCC 8th edition
 
@@ -109,12 +160,12 @@
 | T4a | >4 cm with DOI >10 mm, or through cortical bone, maxillary sinus or facial skin |
 | T4b | Masticator space, pterygoid plates, skull base, or encased internal carotid artery |
 
-[[14]](#r14)
+[[17]](#r17)
 
-- Superficial erosion of bone or tooth socket by a gingival tumor is not T4. [[14]](#r14)
-- Contrast-enhanced MRI is preferred for tongue and floor of mouth; post-contrast T1 correlates best with pathological DOI. [[14]](#r14) Edema and inflammation can exaggerate it. [[14]](#r14)
-- CT is best for cortical bone. [[14]](#r14) The puffed-cheek technique separates mucosa from the alveolar ridge. [[14]](#r14)
-- Elective neck dissection thresholds cluster around a DOI of 4 mm, or 3 mm in high-risk subsites. [[15]](#r15)
+- Superficial erosion of bone or tooth socket by a gingival tumor is not T4. [[17]](#r17)
+- Contrast-enhanced MRI is preferred for tongue and floor of mouth; post-contrast T1 correlates best with pathological DOI. [[17]](#r17) Edema and inflammation can exaggerate it. [[17]](#r17)
+- CT is best for cortical bone. [[17]](#r17) The puffed-cheek technique separates mucosa from the alveolar ridge. [[17]](#r17)
+- Elective neck dissection thresholds cluster around a DOI of 4 mm, or 3 mm in high-risk subsites. [[18]](#r18)
 
 <a id="hc-lar"></a>
 
@@ -122,24 +173,24 @@
 
 ### Vocal cord paralysis: signs and search path
 
-- Most specific signs: wide laryngeal ventricle, medially displaced thick aryepiglottic fold and dilated piriform sinus on the paralyzed side. [[16]](#r16)
-- Scan contrast-enhanced CT from the midbrain to the aortic arch, including the aortopulmonary window. [[16]](#r16) Acquire it in quiet breathing and reformat parallel to the true cords. [[16]](#r16)
-- Use MRI for the medulla, cisterns and jugular foramen, especially when other cranial nerves are affected. [[16]](#r16)
-- Mimics: cord tumor, arytenoid dislocation after intubation and cord fibrosis. [[16]](#r16) On FDG PET, uptake in the healthy cord can look like tumor. [[16]](#r16)
+- Most specific signs: wide laryngeal ventricle, medially displaced thick aryepiglottic fold and dilated piriform sinus on the paralyzed side. [[19]](#r19)
+- Scan contrast-enhanced CT from the midbrain to the aortic arch, including the aortopulmonary window. [[19]](#r19) Acquire it in quiet breathing and reformat parallel to the true cords. [[19]](#r19)
+- Use MRI for the medulla, cisterns and jugular foramen, especially when other cranial nerves are affected. [[19]](#r19)
+- Mimics: cord tumor, arytenoid dislocation after intubation and cord fibrosis. [[19]](#r19) On FDG PET, uptake in the healthy cord can look like tumor. [[19]](#r19)
 
 ### Staging points
 
-- Laryngeal cancer reaching the pre-epiglottic or paraglottic space is at least T3; these spaces cannot be seen at laryngoscopy. [[17]](#r17)
-- Laryngeal cartilage invasion: MRI is more sensitive than CT, but peritumoral inflammation can mimic it. [[17]](#r17) Inflamed cartilage is brighter on T2 and enhances more than the tumor. [[17]](#r17)
-- Supraglottic tumors drain mainly to upper jugular nodes; glottic tumors have sparse lymphatic drainage. [[17]](#r17)
+- Laryngeal cancer reaching the pre-epiglottic or paraglottic space is at least T3; these spaces cannot be seen at laryngoscopy. [[20]](#r20)
+- Laryngeal cartilage invasion: MRI is more sensitive than CT, but peritumoral inflammation can mimic it. [[20]](#r20) Inflamed cartilage is brighter on T2 and enhances more than the tumor. [[20]](#r20)
+- Supraglottic tumors drain mainly to upper jugular nodes; glottic tumors have sparse lymphatic drainage. [[20]](#r20)
 
 ### Larynx preservation
 
-- A 2025 international Delphi process approved 137 statements covering T2–T4a disease, salvage surgery and surveillance. [[18]](#r18)
+- A 2025 international Delphi process approved 137 statements covering T2–T4a disease, salvage surgery and surveillance. [[21]](#r21)
 
 ### Metastatic work-up in early disease
 
-- In 30 patients with T1–T2 N0 laryngeal cancer at one center, systemic imaging found no metastasis but found 2 other primary tumors. [[19]](#r19)
+- In 30 patients with T1–T2 N0 laryngeal cancer at one center, systemic imaging found no metastasis but found 2 other primary tumors. [[22]](#r22)
 
 <a id="hc-sal"></a>
 
@@ -155,16 +206,16 @@
 | Malignant tumor | Often low if cellular; ill-defined | Low to intermediate (means 0.8–1.53) | Fast peak ≤120 s, washout &lt;30% |
 | Schwannoma or neurofibroma | Target or fascicular sign | 1.41–1.91 (neurofibroma) | — |
 
-ADC in 10⁻³ mm²/s. Benign and malignant values overlap [[20]](#r20)
+ADC in 10⁻³ mm²/s. Benign and malignant values overlap [[23]](#r23)
 
-- Bright T2, sharp margin, lobulation and a dark rim predicted pleomorphic adenoma with 95% specificity but only 43.9% sensitivity. [[20]](#r20)
-- Low-grade mucoepidermoid carcinoma can look benign: smooth margin and mucin cysts bright on T1 and T2. [[20]](#r20)
+- Bright T2, sharp margin, lobulation and a dark rim predicted pleomorphic adenoma with 95% specificity but only 43.9% sensitivity. [[23]](#r23)
+- Low-grade mucoepidermoid carcinoma can look benign: smooth margin and mucin cysts bright on T1 and T2. [[23]](#r23)
 
 ### Tumor types and spread
 
-- Most parotid tumors are benign (about 80%). [[21]](#r21) The smaller the gland, the higher the malignancy rate: 40–50% in the submandibular gland. [[21]](#r21)
-- Pleomorphic adenoma is the commonest parotid tumor, followed by Warthin tumor. [[22]](#r22) Warthin tumor can have a lower ADC than malignant tumors. [[21]](#r21)
-- Perineural tumor spread mostly follows the trigeminal and facial nerves. [[23]](#r23) Look for obliterated fat pads and denervated muscles; up to 40% of patients are asymptomatic. [[23]](#r23)
+- Most parotid tumors are benign (about 80%). [[24]](#r24) The smaller the gland, the higher the malignancy rate: 40–50% in the submandibular gland. [[24]](#r24)
+- Pleomorphic adenoma is the commonest parotid tumor, followed by Warthin tumor. [[25]](#r25) Warthin tumor can have a lower ADC than malignant tumors. [[24]](#r24)
+- Perineural tumor spread mostly follows the trigeminal and facial nerves. [[26]](#r26) Look for obliterated fat pads and denervated muscles; up to 40% of patients are asymptomatic. [[26]](#r26)
 
 ### AJCC/UICC version 9
 
@@ -176,17 +227,34 @@ ADC in 10⁻³ mm²/s. Benign and malignant values overlap [[20]](#r20)
 | N1 | 1–3 nodes without extranodal extension |
 | N2 | >3 nodes, or any extranodal extension |
 
-Clinical staging uses the node count and extranodal extension seen on imaging [[3]](#r3)[[24]](#r24)
+Clinical staging uses the node count and extranodal extension seen on imaging [[3]](#r3)[[27]](#r27)
 
-- Five-year survival in the derivation cohort was 87.2% for N0 and 41.4% with pathological extranodal extension. [[24]](#r24)
+- Five-year survival in the derivation cohort was 87.2% for N0 and 41.4% with pathological extranodal extension. [[27]](#r27)
 
 ### AI on ultrasound
 
-- Pooled sensitivity 0.91 and specificity 0.86 for malignancy. [[25]](#r25) For pleomorphic adenoma versus Warthin tumor they were 0.81 and 0.88. [[25]](#r25)
+- Pooled sensitivity 0.91 and specificity 0.86 for malignancy. [[28]](#r28) For pleomorphic adenoma versus Warthin tumor they were 0.81 and 0.88. [[28]](#r28)
 
 <a id="hc-fu"></a>
 
 ## 腫瘤｜淋巴結與治療後追蹤 Nodes and post-treatment surveillance
+
+### Reading: post-treatment PET/CT pitfalls
+
+
+| Looks like recurrence | Clue that it is not |
+|---|---|
+| Mucosal and muscle uptake in the radiation field | Diffuse and symmetric; no mass on CT; falls over time |
+| Focal uptake in the remaining tongue | Physiologic after partial resection |
+| Abscess or fistula | Fluid with an air pocket; linear uptake along the tract |
+| Osteoradionecrosis | Bone erosion and fragmentation on CT; FDG avidity is not specific |
+| Uptake at the flap donor site | Chest or abdominal wall inflammation can mimic metastasis |
+
+PET/CT traps [[29]](#r29)
+
+- Wait about 12 weeks after radiotherapy: earlier scans can mislead, and later scans can make salvage surgery harder. [[29]](#r29) No uptake at the primary and nodes has a high negative predictive value. [[29]](#r29)
+- Fat-containing flaps are expected. [[29]](#r29) An enhancing, FDG-avid nodule in the flap or at its margin is suspicious. [[29]](#r29)
+- Review the whole body: second primaries and rare sites such as skin, muscle and the gastrostomy tract. [[29]](#r29)
 
 ### NI-RADS categories
 
@@ -198,29 +266,29 @@ Clinical staging uses the node count and extranodal extension seen on imaging [[
 | 3 | High suspicion | 74.4% / 73.3% | Biopsy |
 | 4 | Known recurrence | — | Clinical management |
 
-Recurrence rates are for CT and PET/CT, not MRI [[26]](#r26)
+Recurrence rates are for CT and PET/CT, not MRI [[30]](#r30)
 
-- NI-RADS 0: relevant prior imaging is missing and would change the reading. [[26]](#r26)
-- If perineural recurrence is a concern, MRI is preferred, because FDG PET is insensitive to it. [[26]](#r26)
-- MRI: recurrence tends to show intermediate T2 signal and an ADC below about 1.3 × 10⁻³ mm²/s; scar is dark on T1 and T2. [[26]](#r26)
+- NI-RADS 0: relevant prior imaging is missing and would change the reading. [[30]](#r30)
+- If perineural recurrence is a concern, MRI is preferred, because FDG PET is insensitive to it. [[30]](#r30)
+- MRI: recurrence tends to show intermediate T2 signal and an ADC below about 1.3 × 10⁻³ mm²/s; scar is dark on T1 and T2. [[30]](#r30)
 
 ### When to scan and when to stop
 
-- PET/CT at 12 weeks has pooled sensitivity of 86.2% and specificity of 82.3% at the primary site. [[26]](#r26)
-- Surveillance imaging can stop when PET with contrast-enhanced CT is negative at 8–12 weeks and again six months later. [[26]](#r26)
-- About 95% of asymptomatic squamous cell recurrences are found within 2 years. [[26]](#r26) Adenoid cystic carcinoma can recur late. [[26]](#r26)
+- PET/CT at 12 weeks has pooled sensitivity of 86.2% and specificity of 82.3% at the primary site. [[30]](#r30)
+- Surveillance imaging can stop when PET with contrast-enhanced CT is negative at 8–12 weeks and again six months later. [[30]](#r30)
+- About 95% of asymptomatic squamous cell recurrences are found within 2 years. [[30]](#r30) Adenoid cystic carcinoma can recur late. [[30]](#r30)
 
 ### Reader agreement
 
-- MRI NI-RADS after oropharyngeal cancer: agreement was moderate (κ = 0.53). [[27]](#r27) The first post-treatment MRI was hardest to read. [[27]](#r27)
+- MRI NI-RADS after oropharyngeal cancer: agreement was moderate (κ = 0.53). [[31]](#r31) The first post-treatment MRI was hardest to read. [[31]](#r31)
 
 ### Extranodal extension: pathology
 
-- Viable tumor must cross the original node capsule and directly contact the tissue outside. [[28]](#r28) Matting by tumor is major extranodal extension; fusion by fibrosis or inflammation is not. [[28]](#r28)
+- Viable tumor must cross the original node capsule and directly contact the tissue outside. [[32]](#r32) Matting by tumor is major extranodal extension; fusion by fibrosis or inflammation is not. [[32]](#r32)
 
 ### Unknown primary
 
-- FAPI PET/CT detected primary sites better than FDG PET/CT in head and neck unknown primary. [[29]](#r29) The review pooled only four studies. [[29]](#r29)
+- FAPI PET/CT detected primary sites better than FDG PET/CT in head and neck unknown primary. [[33]](#r33) The review pooled only four studies. [[33]](#r33)
 
 <a id="hc-sb"></a>
 
@@ -228,7 +296,7 @@ Recurrence rates are for CT and PET/CT, not MRI [[26]](#r26)
 
 ### Perineural spread checklist
 
-- Protocol: thin sections of 3 mm or less with a field of view of 18 cm or less, plus 3D imaging. [[30]](#r30) Scan within 1 month before surgery. [[30]](#r30)
+- Protocol: thin sections of 3 mm or less with a field of view of 18 cm or less, plus 3D imaging. [[34]](#r34) Scan within 1 month before surgery. [[34]](#r34)
 
 | Step | Look for |
 |---|---|
@@ -238,21 +306,21 @@ Recurrence rates are for CT and PET/CT, not MRI [[26]](#r26)
 | 4. Ganglion and sinus | Enhancing or full Meckel cave and cavernous sinus |
 | 5. Muscles | Acute denervation (&lt;1 month): T2-bright, swollen, enhancing |
 
-[[30]](#r30)
+[[34]](#r34)
 
-- Enhancement of the facial nerve in the cisternal, canalicular or proximal extracranial segment is always suspicious. [[30]](#r30) The geniculate and tympanic segments can enhance normally. [[30]](#r30)
-- Adenoid cystic carcinoma has the highest relative rate. [[30]](#r30) 3 T MRI reached 95% sensitivity and 84% specificity for large nerves in one study. [[30]](#r30)
+- Enhancement of the facial nerve in the cisternal, canalicular or proximal extracranial segment is always suspicious. [[34]](#r34) The geniculate and tympanic segments can enhance normally. [[34]](#r34)
+- Adenoid cystic carcinoma has the highest relative rate. [[34]](#r34) 3 T MRI reached 95% sensitivity and 84% specificity for large nerves in one study. [[34]](#r34)
 
 ### Cerebellopontine angle
 
-- Vestibular schwannoma: 70–80% of extra-axial cerebellopontine angle masses; avid enhancement; moderate or large tumors tend to widen the internal auditory canal. [[31]](#r31)
-- Meningioma instead has a dural base, may calcify and may show a dural tail. [[31]](#r31)
-- Enlargement soon after radiosurgery is usually edema and rarely means treatment failure. [[31]](#r31)
+- Vestibular schwannoma: 70–80% of extra-axial cerebellopontine angle masses; avid enhancement; moderate or large tumors tend to widen the internal auditory canal. [[35]](#r35)
+- Meningioma instead has a dural base, may calcify and may show a dural tail. [[35]](#r35)
+- Enlargement soon after radiosurgery is usually edema and rarely means treatment failure. [[35]](#r35)
 
 ### Vestibular schwannoma follow-up
 
-- British Skull Base Society: use high-resolution MRI with T1, T2 and FIESTA/CISS. [[32]](#r32) Contrast is not needed in untreated tumors, and linear measurement is sufficient. [[32]](#r32)
-- Scan less often over time. [[32]](#r32) Surveillance may stop when the remaining lifetime growth risk is below 0.5% (about 8.5 years). [[32]](#r32)
+- British Skull Base Society: use high-resolution MRI with T1, T2 and FIESTA/CISS. [[36]](#r36) Contrast is not needed in untreated tumors, and linear measurement is sufficient. [[36]](#r36)
+- Scan less often over time. [[36]](#r36) Surveillance may stop when the remaining lifetime growth risk is below 0.5% (about 8.5 years). [[36]](#r36)
 
 | Serviceable hearing kept | 2 y | 5 y | 10 y |
 |---|---|---|---|
@@ -260,17 +328,17 @@ Recurrence rates are for CT and PET/CT, not MRI [[26]](#r26)
 | Radiosurgery | 71% | 59% | 38% |
 | Microsurgery | 48% | 40% | 32% |
 
-Congress of Neurological Surgeons 2025 [[33]](#r33)
+Congress of Neurological Surgeons 2025 [[37]](#r37)
 
 
 ### Paraganglioma
 
-- Carotid body paraganglioma splays the internal and external carotid arteries (lyre sign); glomus vagale displaces them together. [[34]](#r34) Flow voids and a “salt and pepper” appearance are typical. [[34]](#r34)
-- Pheochromocytoma and paraganglioma: tracer choice depends on site and genotype; options include ⁶⁸Ga-DOTA-SSA, ¹⁸F-FDOPA, ¹²³I-MIBG and FDG. [[35]](#r35)
+- Carotid body paraganglioma splays the internal and external carotid arteries (lyre sign); glomus vagale displaces them together. [[38]](#r38) Flow voids and a “salt and pepper” appearance are typical. [[38]](#r38)
+- Pheochromocytoma and paraganglioma: tracer choice depends on site and genotype; options include ⁶⁸Ga-DOTA-SSA, ¹⁸F-FDOPA, ¹²³I-MIBG and FDG. [[39]](#r39)
 
 ### Skull base chordoma
 
-- Treat at experienced centers with maximal safe surgery followed by high-dose conformal radiotherapy (2026 global consensus). [[36]](#r36)
+- Treat at experienced centers with maximal safe surgery followed by high-dose conformal radiotherapy (2026 global consensus). [[40]](#r40)
 
 <a id="ht-tb"></a>
 
@@ -278,17 +346,17 @@ Congress of Neurological Surgeons 2025 [[33]](#r33)
 
 ### Chronic otitis media: which scan
 
-- CT with 0.625–1.25 mm sections and a sharp kernel shows ossicles, bone erosion and mastoid air cells. [[37]](#r37)
-- Add MRI with DWI for cholesteatoma and suspected intracranial spread: abscess, meningitis or sigmoid sinus thrombosis. [[37]](#r37) Reported DWI sensitivity is 88% and specificity 96%. [[37]](#r37)
-- Labyrinthitis: focal loss of fluid signal in the vestibule or semicircular canals on 3D CISS. [[37]](#r37)
+- CT with 0.625–1.25 mm sections and a sharp kernel shows ossicles, bone erosion and mastoid air cells. [[41]](#r41)
+- Add MRI with DWI for cholesteatoma and suspected intracranial spread: abscess, meningitis or sigmoid sinus thrombosis. [[41]](#r41) Reported DWI sensitivity is 88% and specificity 96%. [[41]](#r41)
+- Labyrinthitis: focal loss of fluid signal in the vestibule or semicircular canals on 3D CISS. [[41]](#r41)
 
 ### Cholesteatoma
 
-- Cholesteatoma: high signal on non-echo-planar DWI with low ADC; lesions as small as 2 mm detectable without contrast. [[38]](#r38)
-- DWI false positives: cerumen, proteinaceous fluid, nonspecific inflammation. [[38]](#r38)
-- Pars flaccida cholesteatoma: lateral to the ossicles, malleus displaced medially, scutum eroded. [[39]](#r39)
-- Report lateral semicircular canal fistula and the clinically hidden anterior epitympanic recess and sinus tympani. [[39]](#r39)
-- ESHNR: CT is first line before surgery; MRI is for selected cases. [[40]](#r40) Non-echo-planar DWI is the best sequence for residual disease. [[40]](#r40)
+- Cholesteatoma: high signal on non-echo-planar DWI with low ADC; lesions as small as 2 mm detectable without contrast. [[42]](#r42)
+- DWI false positives: cerumen, proteinaceous fluid, nonspecific inflammation. [[42]](#r42)
+- Pars flaccida cholesteatoma: lateral to the ossicles, malleus displaced medially, scutum eroded. [[43]](#r43)
+- Report lateral semicircular canal fistula and the clinically hidden anterior epitympanic recess and sinus tympani. [[43]](#r43)
+- ESHNR: CT is first line before surgery; MRI is for selected cases. [[44]](#r44) Non-echo-planar DWI is the best sequence for residual disease. [[44]](#r44)
 
 | Postoperative MRI | Timing |
 |---|---|
@@ -296,19 +364,19 @@ Congress of Neurological Surgeons 2025 [[33]](#r33)
 | Congenital cholesteatoma | First scan more than 18 months after surgery |
 | Duration | At least 5 years |
 
-Earlier scans can miss residual disease smaller than 2–3 mm [[40]](#r40)
+Earlier scans can miss residual disease smaller than 2–3 mm [[44]](#r44)
 
-- DWI mimics after surgery include cerumen, bone or cartilage graft and Silastic sheeting. [[40]](#r40)
+- DWI mimics after surgery include cerumen, bone or cartilage graft and Silastic sheeting. [[44]](#r44)
 
 ### Otosclerosis
 
-- Fenestral type: hypodense focus at the fissula ante fenestram. [[41]](#r41) Retrofenestral (cochlear) type: double-ring appearance around the cochlea (Valvassori sign). [[41]](#r41)
-- High-resolution CT sensitivity ranges from 60% to 95%, so a normal CT does not exclude it. [[41]](#r41)
+- Fenestral type: hypodense focus at the fissula ante fenestram. [[45]](#r45) Retrofenestral (cochlear) type: double-ring appearance around the cochlea (Valvassori sign). [[45]](#r45)
+- High-resolution CT sensitivity ranges from 60% to 95%, so a normal CT does not exclude it. [[45]](#r45)
 
 ### Inner ear malformation and cochlear implant
 
-- Enlarged vestibular aqueduct (Valvassori): >1.5 mm at the midpoint between labyrinth and operculum. [[42]](#r42) Always report the cochlear nerve. [[42]](#r42)
-- In a 16-country survey, all centers used both CT and MRI before cochlear implantation. [[43]](#r43) MRI was valued for diagnosis and candidacy, CT for surgical planning. [[43]](#r43)
+- Enlarged vestibular aqueduct (Valvassori): >1.5 mm at the midpoint between labyrinth and operculum. [[46]](#r46) Always report the cochlear nerve. [[46]](#r46)
+- In a 16-country survey, all centers used both CT and MRI before cochlear implantation. [[47]](#r47) MRI was valued for diagnosis and candidacy, CT for surgical planning. [[47]](#r47)
 
 ### Tinnitus
 
@@ -319,15 +387,15 @@ Earlier scans can miss residual disease smaller than 2–3 mm [[40]](#r40)
 | Pulsatile, vascular mass behind the eardrum | High-resolution temporal bone CT |
 | Pulsatile, normal otoscopy | CTA, or MR with MRA and MRV |
 
-[[44]](#r44)[[45]](#r45)
+[[48]](#r48)[[49]](#r49)
 
-- Image every patient with pulsatile tinnitus. [[45]](#r45) If the first test is negative but suspicion of objective pulsatile tinnitus remains, use a second one. [[45]](#r45)
-- Targeted imaging finds a cause in more than 75% of pulsatile tinnitus. [[46]](#r46)
+- Image every patient with pulsatile tinnitus. [[49]](#r49) If the first test is negative but suspicion of objective pulsatile tinnitus remains, use a second one. [[49]](#r49)
+- Targeted imaging finds a cause in more than 75% of pulsatile tinnitus. [[50]](#r50)
 
 ### Temporal bone fracture
 
-- Classify as otic capsule sparing or otic capsule disrupting; this predicts complications. [[47]](#r47)
-- Check for facial nerve injury, CSF leak and hearing loss. [[47]](#r47)
+- Classify as otic capsule sparing or otic capsule disrupting; this predicts complications. [[51]](#r51)
+- Check for facial nerve injury, CSF leak and hearing loss. [[51]](#r51)
 
 <a id="ht-sinus"></a>
 
@@ -335,7 +403,7 @@ Earlier scans can miss residual disease smaller than 2–3 mm [[40]](#r40)
 
 ### Sinonasal mass: CT and MRI clues
 
-- Use both: CT for bone, MRI to separate T2-dark tumor from T2-bright mucosa and secretions. [[48]](#r48) Dural thickening ≥2 mm or nodular enhancement suggests dural invasion. [[48]](#r48)
+- Use both: CT for bone, MRI to separate T2-dark tumor from T2-bright mucosa and secretions. [[52]](#r52) Dural thickening ≥2 mm or nodular enhancement suggests dural invasion. [[52]](#r52)
 
 | Tumor | Clue |
 |---|---|
@@ -346,15 +414,15 @@ Earlier scans can miss residual disease smaller than 2–3 mm [[40]](#r40)
 | Rhabdomyosarcoma | ADC about 0.99 × 10⁻³ mm²/s, lower than sinus carcinoma |
 | Osteosarcoma | Ivory, cotton-wool or sunburst tumor bone |
 
-[[48]](#r48)
+[[52]](#r52)
 
-- After surgery, scar is T2 dark; recurrence is brighter or enhances more. [[48]](#r48) Add ADC and dynamic imaging when unsure. [[48]](#r48)
+- After surgery, scar is T2 dark; recurrence is brighter or enhances more. [[52]](#r52) Add ADC and dynamic imaging when unsure. [[52]](#r52)
 
 ### When to image
 
 - Acute rhinosinusitis is a clinical diagnosis and does not need imaging. [[7]](#r7) Severe headache, proptosis, visual change or facial swelling suggests a complication and calls for prompt imaging. [[7]](#r7)
-- Nasal obstruction (ESHNR 2026): history and endoscopy first; CT for structural causes, especially before surgery. [[49]](#r49) In epistaxis, image severe, recurrent or posterior bleeding. [[49]](#r49)
-- CT shows bone and anatomical variants. [[50]](#r50) MRI shows orbital and intracranial complications and separates tumor from secretions (ACR 2021). [[50]](#r50)
+- Nasal obstruction (ESHNR 2026): history and endoscopy first; CT for structural causes, especially before surgery. [[53]](#r53) In epistaxis, image severe, recurrent or posterior bleeding. [[53]](#r53)
+- CT shows bone and anatomical variants. [[54]](#r54) MRI shows orbital and intracranial complications and separates tumor from secretions (ACR 2021). [[54]](#r54)
 
 ### Infection
 
@@ -365,23 +433,23 @@ Earlier scans can miss residual disease smaller than 2–3 mm [[40]](#r40)
 | Allergic | Hyperattenuating mucin filling several sinuses; expansion and bone remodeling |
 | Fungus ball | One sinus, usually maxillary; dense central focus; dark on T1 and T2 |
 
-[[51]](#r51)
+[[55]](#r55)
 
-- Chandler classification: preseptal cellulitis, orbital cellulitis, subperiosteal abscess, orbital abscess, cavernous sinus thrombosis. [[52]](#r52)
-- Intracranial complications of bacterial sinusitis: epidural or subdural empyema, cerebritis, abscess, meningitis. [[52]](#r52)
+- Chandler classification: preseptal cellulitis, orbital cellulitis, subperiosteal abscess, orbital abscess, cavernous sinus thrombosis. [[56]](#r56)
+- Intracranial complications of bacterial sinusitis: epidural or subdural empyema, cerebritis, abscess, meningitis. [[56]](#r56)
 
 ### Sinonasal tumors
 
-- Squamous cell carcinoma is the most common malignant sinonasal tumor (80%), followed by adenocarcinoma. [[53]](#r53)
-- Unenhanced T1 and T2 MRI help separate tumor from mucus or fluid-filled sinuses. [[53]](#r53)
-- Bone remodeling does not exclude malignancy: sarcoma, minor salivary gland carcinoma, plasmacytoma, large cell lymphoma and olfactory neuroblastoma can remodel bone. [[53]](#r53)
-- Juvenile nasopharyngeal angiofibroma: adolescent male, tumor at the pterygoid plates that grows into and widens the pterygopalatine fossa. [[53]](#r53)
-- On CT always check the orbital walls, cribriform plate, pterygopalatine fossa, pterygoid plates and posterior wall of the frontal sinus. [[53]](#r53)
+- Squamous cell carcinoma is the most common malignant sinonasal tumor (80%), followed by adenocarcinoma. [[57]](#r57)
+- Unenhanced T1 and T2 MRI help separate tumor from mucus or fluid-filled sinuses. [[57]](#r57)
+- Bone remodeling does not exclude malignancy: sarcoma, minor salivary gland carcinoma, plasmacytoma, large cell lymphoma and olfactory neuroblastoma can remodel bone. [[57]](#r57)
+- Juvenile nasopharyngeal angiofibroma: adolescent male, tumor at the pterygoid plates that grows into and widens the pterygopalatine fossa. [[57]](#r57)
+- On CT always check the orbital walls, cribriform plate, pterygopalatine fossa, pterygoid plates and posterior wall of the frontal sinus. [[57]](#r57)
 
 ### Sinonasal squamous cell carcinoma (REFCOR 2026)
 
-- Use facial CT plus MRI for local extent. [[54]](#r54) Follow for at least 5 years: four times a year in years 1–2, three times in year 3, then twice a year. [[54]](#r54)
-- Resect inverted papilloma because it can become malignant. [[54]](#r54)
+- Use facial CT plus MRI for local extent. [[58]](#r58) Follow for at least 5 years: four times a year in years 1–2, three times in year 3, then twice a year. [[58]](#r58)
+- Resect inverted papilloma because it can become malignant. [[58]](#r58)
 
 <a id="ht-orbit"></a>
 
@@ -402,27 +470,27 @@ Earlier scans can miss residual disease smaller than 2–3 mm [[40]](#r40)
 | Uveal melanoma | Bright T1, dark T2 |
 | Rhabdomyosarcoma | Low ADC (mean 0.72 in one series) |
 
-ADC in 10⁻³ mm²/s [[55]](#r55)[[56]](#r56)
+ADC in 10⁻³ mm²/s [[59]](#r59)[[60]](#r60)
 
-- An ADC threshold of 1.0–1.15 × 10⁻³ mm²/s predicted malignancy with 95% sensitivity and 91% specificity in one study. [[55]](#r55)
+- An ADC threshold of 1.0–1.15 × 10⁻³ mm²/s predicted malignancy with 95% sensitivity and 91% specificity in one study. [[59]](#r59)
 
 ### Orbital trauma CT
 
-- Orbital emphysema is an indirect sign of a subtle medial wall fracture. [[57]](#r57) Report floor defects larger than 50% or 1 cm², herniated fat and muscle entrapment. [[57]](#r57)
-- Open globe: altered contour, volume loss, scleral gap, intraocular foreign body or gas. [[57]](#r57) CT sensitivity is only a little above 75%, so a normal scan does not exclude it. [[57]](#r57)
-- Wood can look like linear air. [[57]](#r57) Plastic is often invisible, so gas in the globe may be the only clue. [[57]](#r57)
-- With sudden visual loss, check the orbital apex, optic canal and retrobulbar hematoma. [[57]](#r57) Do not mistake drusen, scleral plaques, lens implants or a scleral buckle for injury. [[57]](#r57)
+- Orbital emphysema is an indirect sign of a subtle medial wall fracture. [[61]](#r61) Report floor defects larger than 50% or 1 cm², herniated fat and muscle entrapment. [[61]](#r61)
+- Open globe: altered contour, volume loss, scleral gap, intraocular foreign body or gas. [[61]](#r61) CT sensitivity is only a little above 75%, so a normal scan does not exclude it. [[61]](#r61)
+- Wood can look like linear air. [[61]](#r61) Plastic is often invisible, so gas in the globe may be the only clue. [[61]](#r61)
+- With sudden visual loss, check the orbital apex, optic canal and retrobulbar hematoma. [[61]](#r61) Do not mistake drusen, scleral plaques, lens implants or a scleral buckle for injury. [[61]](#r61)
 
 ### Orbital masses
 
-- Cavernous hemangioma is the commonest benign orbital lesion in adults. [[55]](#r55) Orbital lymphoma has lower ADC than benign masses. [[55]](#r55)
+- Cavernous hemangioma is the commonest benign orbital lesion in adults. [[59]](#r59) Orbital lymphoma has lower ADC than benign masses. [[59]](#r59)
 
 ### Retinoblastoma
 
-- Most common intraocular tumor in children. [[58]](#r58) Ultrasound shows an echogenic mass with fine calcifications. [[58]](#r58)
-- MRI evaluates postlaminar optic nerve invasion, massive choroidal or scleral invasion and anterior segment involvement, the key risk factors for metastasis and recurrence. [[58]](#r58)
-- Include the brain: trilateral retinoblastoma (an associated intracranial PNET) occurs in 5–15% of the hereditary group. [[58]](#r58)
-- CT is no longer indicated in children with leukocoria: it adds ionizing radiation without diagnostic value. [[58]](#r58)
+- Most common intraocular tumor in children. [[62]](#r62) Ultrasound shows an echogenic mass with fine calcifications. [[62]](#r62)
+- MRI evaluates postlaminar optic nerve invasion, massive choroidal or scleral invasion and anterior segment involvement, the key risk factors for metastasis and recurrence. [[62]](#r62)
+- Include the brain: trilateral retinoblastoma (an associated intracranial PNET) occurs in 5–15% of the hereditary group. [[62]](#r62)
+- CT is no longer indicated in children with leukocoria: it adds ionizing radiation without diagnostic value. [[62]](#r62)
 
 ### Retinoblastoma MRI protocol (Europe 2025)
 
@@ -441,7 +509,7 @@ ADC in 10⁻³ mm²/s [[55]](#r55)[[56]](#r56)
 
 ### Thyroid eye disease
 
-- MRI separated active from inactive disease with a pooled AUC of 0.84. [[59]](#r59) Extraocular muscles were the most useful tissue; all studies had a high risk of bias. [[59]](#r59)
+- MRI separated active from inactive disease with a pooled AUC of 0.84. [[63]](#r63) Extraocular muscles were the most useful tissue; all studies had a high risk of bias. [[63]](#r63)
 
 <a id="ht-jaw"></a>
 
@@ -449,7 +517,7 @@ ADC in 10⁻³ mm²/s [[55]](#r55)[[56]](#r56)
 
 ### Jaw lesion on CT and MRI
 
-- Ameloblastoma: expansile, with high T2 and enhancing septa or mural nodules. [[60]](#r60) Keratocyst: lucent, scalloped, often around a posterior mandibular molar crown, without internal enhancement. [[60]](#r60)
+- Ameloblastoma: expansile, with high T2 and enhancing septa or mural nodules. [[64]](#r64) Keratocyst: lucent, scalloped, often around a posterior mandibular molar crown, without internal enhancement. [[64]](#r64)
 
 | Facial bone lesion in a child | Clue |
 |---|---|
@@ -459,19 +527,19 @@ ADC in 10⁻³ mm²/s [[55]](#r55)[[56]](#r56)
 | Ewing sarcoma | Marked restriction, ADC below 0.9–1.0 |
 | Lymphoma | Very low ADC, 0.4–0.7 |
 
-ADC in 10⁻³ mm²/s [[61]](#r61)
+ADC in 10⁻³ mm²/s [[65]](#r65)
 
 
 ### Jaw cysts
 
-- Dentigerous cyst: unilocular, sclerotic border, around the crown of an unerupted tooth. [[62]](#r62)
-- Odontogenic keratocyst: grows along the length of the mandible with little expansion; about 30% are associated with an unerupted tooth. [[63]](#r63)
+- Dentigerous cyst: unilocular, sclerotic border, around the crown of an unerupted tooth. [[66]](#r66)
+- Odontogenic keratocyst: grows along the length of the mandible with little expansion; about 30% are associated with an unerupted tooth. [[67]](#r67)
 
 ### Temporomandibular joint
 
-- MRI is the modality of choice. [[64]](#r64) Use sagittal oblique and coronal images with the mouth closed and open. [[64]](#r64)
-- Closed mouth: the posterior band of the disc should lie near 12 o’clock. [[64]](#r64) More than 30° anterior to vertical means anterior displacement. [[64]](#r64)
-- Disc displacement is the main cause of internal derangement. [[64]](#r64)
+- MRI is the modality of choice. [[68]](#r68) Use sagittal oblique and coronal images with the mouth closed and open. [[68]](#r68)
+- Closed mouth: the posterior band of the disc should lie near 12 o’clock. [[68]](#r68) More than 30° anterior to vertical means anterior displacement. [[68]](#r68)
+- Disc displacement is the main cause of internal derangement. [[68]](#r68)
 
 ### Facial fractures
 
@@ -482,19 +550,19 @@ ADC in 10⁻³ mm²/s [[61]](#r61)
 | II | Inferior orbital rim |
 | III | Zygomatic arch |
 
-[[65]](#r65)
+[[69]](#r69)
 
-- Orbital fracture: report the position and shape of the inferior rectus, since entrapment causes diplopia. [[65]](#r65)
-- Naso-orbito-ethmoid fracture: classified by injury at the medial canthal tendon attachment; the nasofrontal duct may be disrupted. [[65]](#r65)
+- Orbital fracture: report the position and shape of the inferior rectus, since entrapment causes diplopia. [[69]](#r69)
+- Naso-orbito-ethmoid fracture: classified by injury at the medial canthal tendon attachment; the nasofrontal duct may be disrupted. [[69]](#r69)
 
 ### Facial pain (ESHNR 2025)
 
-- The mouth and teeth are the usual source. [[66]](#r66) Use CT or MRI selectively in non-dental pain when a structural cause is suspected. [[66]](#r66)
+- The mouth and teeth are the usual source. [[70]](#r70) Use CT or MRI selectively in non-dental pain when a structural cause is suspected. [[70]](#r70)
 
 ### Osteonecrosis of the jaw
 
-- Medication-related osteonecrosis (MASCC/ISOO 2025): radiographs, cone-beam CT, CT, MRI and nuclear imaging are all in use. [[67]](#r67) The statement describes how to choose among them. [[67]](#r67)
-- Osteoradionecrosis (ISOO–MASCC–ASCO 2024): evidence for hyperbaric oxygen is limited and its use remains largely unjustified. [[68]](#r68)
+- Medication-related osteonecrosis (MASCC/ISOO 2025): radiographs, cone-beam CT, CT, MRI and nuclear imaging are all in use. [[71]](#r71) The statement describes how to choose among them. [[71]](#r71)
+- Osteoradionecrosis (ISOO–MASCC–ASCO 2024): evidence for hyperbaric oxygen is limited and its use remains largely unjustified. [[72]](#r72)
 
 <a id="ht-inf"></a>
 
@@ -510,14 +578,14 @@ ADC in 10⁻³ mm²/s [[61]](#r61)
 | Lymphatic malformation | Transspatial cysts, macrocystic >2 cm or microcystic &lt;2 cm; at most rim enhancement; fluid levels after bleeding |
 | Arteriovenous malformation | Flow voids on T1 and T2 with early venous filling, no solid mass |
 
-[[69]](#r69)
+[[73]](#r73)
 
 
 ### Deep neck infection
 
-- Retropharyngeal space extends to the upper mediastinum; the danger space extends to the diaphragm. [[70]](#r70) Both can carry infection into the mediastinum. [[70]](#r70)
-- CT may not separate reactive edema from a true abscess; MRI has high accuracy. [[70]](#r70)
-- Retropharyngeal edema and larger abscess diameter independently predict the need for intensive care; mediastinal edema predicts a longer stay. [[70]](#r70)
+- Retropharyngeal space extends to the upper mediastinum; the danger space extends to the diaphragm. [[74]](#r74) Both can carry infection into the mediastinum. [[74]](#r74)
+- CT may not separate reactive edema from a true abscess; MRI has high accuracy. [[74]](#r74)
+- Retropharyngeal edema and larger abscess diameter independently predict the need for intensive care; mediastinal edema predicts a longer stay. [[74]](#r74)
 
 ### Choosing the test (ESHNR 2025)
 
@@ -528,12 +596,12 @@ ADC in 10⁻³ mm²/s [[61]](#r61)
 
 ### Congenital neck masses
 
-- Thyroglossal duct cyst: the commonest congenital neck mass; carcinoma within it occurs in &lt;1%. [[71]](#r71)
-- Second branchial cleft cyst: about 95% of branchial anomalies; most often deep to the sternocleidomastoid and lateral to the carotid space. [[72]](#r72)
+- Thyroglossal duct cyst: the commonest congenital neck mass; carcinoma within it occurs in &lt;1%. [[75]](#r75)
+- Second branchial cleft cyst: about 95% of branchial anomalies; most often deep to the sternocleidomastoid and lateral to the carotid space. [[76]](#r76)
 
 ### Pseudolesions (ESHNR 2025)
 
-- Ectopic tissue has the same signal or density as the parent organ wherever it lies. [[73]](#r73) Tracing a possible vascular origin often solves the problem; mention the pseudolesion in the report. [[73]](#r73)
+- Ectopic tissue has the same signal or density as the parent organ wherever it lies. [[77]](#r77) Tracing a possible vascular origin often solves the problem; mention the pseudolesion in the report. [[77]](#r77)
 
 <a id="hh-nod"></a>
 
@@ -541,14 +609,14 @@ ADC in 10⁻³ mm²/s [[61]](#r61)
 
 ### Ultrasound report checklist
 
-- Record size, site, composition, echogenicity, margin, calcification and flow. [[74]](#r74) Score the most suspicious nodule, not the largest, and always scan the neck nodes. [[74]](#r74)
-- Spongiform texture is a strong benign sign (specificity 99.7%). [[74]](#r74) Comet-tail foci mean colloid, but malignant features take precedence when both are present. [[74]](#r74)
-- Microcalcification is specific but insensitive for cancer (26–59%). [[74]](#r74) Size and number do not separate benign from malignant. [[74]](#r74)
+- Record size, site, composition, echogenicity, margin, calcification and flow. [[78]](#r78) Score the most suspicious nodule, not the largest, and always scan the neck nodes. [[78]](#r78)
+- Spongiform texture is a strong benign sign (specificity 99.7%). [[78]](#r78) Comet-tail foci mean colloid, but malignant features take precedence when both are present. [[78]](#r78)
+- Microcalcification is specific but insensitive for cancer (26–59%). [[78]](#r78) Size and number do not separate benign from malignant. [[78]](#r78)
 
 ### ACR TI-RADS and incidental nodules
 
-- Work up incidental nodules only with high-risk imaging features or clinical indicators, using a validated system (ACR TI-RADS or EU-TIRADS) for FNA decisions. [[75]](#r75)
-- Focal thyroid uptake on 1–2.5% of PET/CT; pooled malignancy risk 34.6%. [[75]](#r75)
+- Work up incidental nodules only with high-risk imaging features or clinical indicators, using a validated system (ACR TI-RADS or EU-TIRADS) for FNA decisions. [[79]](#r79)
+- Focal thyroid uptake on 1–2.5% of PET/CT; pooled malignancy risk 34.6%. [[79]](#r79)
 
 | Feature | Points |
 |---|---|
@@ -558,7 +626,7 @@ ADC in 10⁻³ mm²/s [[61]](#r61)
 | Margin | 0 smooth or ill-defined; 2 lobulated or irregular; 3 extrathyroidal extension |
 | Echogenic foci (additive) | 0 none or large comet tail; 1 macrocalcification; 2 peripheral; 3 punctate |
 
-[[76]](#r76)[[77]](#r77)
+[[80]](#r80)[[81]](#r81)
 
 
 | Level | Points | FNA | Follow-up |
@@ -569,7 +637,7 @@ ADC in 10⁻³ mm²/s [[61]](#r61)
 | TR4 | 4–6 | ≥1.5 cm | ≥1 cm |
 | TR5 | ≥7 | ≥1 cm | ≥0.5 cm |
 
-[[76]](#r76)[[77]](#r77)
+[[80]](#r80)[[81]](#r81)
 
 
 ### ACR TI-RADS or EU-TIRADS
@@ -581,28 +649,52 @@ ADC in 10⁻³ mm²/s [[61]](#r61)
 | Category 4 | ≥1.5 cm | >15 mm |
 | Category 5 | ≥1.0 cm | >10 mm |
 
-[[75]](#r75)
+[[79]](#r79)
 
-- ACR TI-RADS avoids more unnecessary FNA; EU-TIRADS is simpler and more sensitivity-driven. [[75]](#r75)
-- Incidental nodules are found on 16–25% of cross-sectional neck imaging. [[75]](#r75) Malignancy risk is 1.6–2.8% when found on CT, MRI or ultrasound. [[75]](#r75)
+- ACR TI-RADS avoids more unnecessary FNA; EU-TIRADS is simpler and more sensitivity-driven. [[79]](#r79)
+- Incidental nodules are found on 16–25% of cross-sectional neck imaging. [[79]](#r79) Malignancy risk is 1.6–2.8% when found on CT, MRI or ultrasound. [[79]](#r79)
 
 ### Multiparametric ultrasound (EFSUMB 2025)
 
-- The guidelines add microvascular flow, elastography, contrast-enhanced ultrasound and AI to B-mode assessment, including indeterminate nodules and cervical nodes. [[78]](#r78)[[79]](#r79)
+- The guidelines add microvascular flow, elastography, contrast-enhanced ultrasound and AI to B-mode assessment, including indeterminate nodules and cervical nodes. [[82]](#r82)[[83]](#r83)
 
 ### Scintigraphy
 
-- Thyroid scan is the reference test for autonomously functioning nodules; consider it when TSH is low. [[80]](#r80)
-- A cold nodule is not necessarily malignant (up to 90% of nodules are nonhyperfunctioning): go on to ultrasound, with or without FNA. [[80]](#r80)
+- Thyroid scan is the reference test for autonomously functioning nodules; consider it when TSH is low. [[84]](#r84)
+- A cold nodule is not necessarily malignant (up to 90% of nodules are nonhyperfunctioning): go on to ultrasound, with or without FNA. [[84]](#r84)
 
 <a id="hh-ca"></a>
 
 ## 甲狀腺｜甲狀腺癌與消融 Thyroid cancer and ablation
 
+### Reading: staging and follow-up of thyroid cancer
+
+- CT and MRI do not separate benign from malignant thyroid nodules. [[85]](#r85) Use them for invasion, retrosternal extension and nodes that US cannot reach. [[85]](#r85)
+
+| Situation | KSThR 2020 |
+|---|---|
+| Before surgery | US of the neck; add contrast CT for invasive disease or hidden nodes |
+| Node biopsy before surgery | Suspicious ≥3–5 mm; indeterminate >5 mm (short axis), if it changes surgery |
+| Node biopsy after surgery | ≥8–10 mm short axis |
+| First US after surgery | 6–12 months |
+| Chest CT | High-risk patients with Tg >10 ng/mL or rising anti-Tg antibodies |
+
+Imaging steps [[85]](#r85)
+
+- Metastatic node on CT: strong or heterogeneous enhancement, cystic change or calcification. [[85]](#r85) Up to 61% are &lt;10 mm, so do not rely on size. [[85]](#r85)
+- Iodinated contrast is not contraindicated, but it alters iodine uptake for months and may delay radioiodine. [[85]](#r85)
+
+### Reading: active surveillance by ultrasound
+
+- Ideal tumor: solitary papillary microcarcinoma inside the gland, away from the capsule, without nodal metastasis. [[86]](#r86)
+- Always report contact with the capsule, the angle with the trachea, and whether normal tissue separates the tumor from the tracheoesophageal groove. [[86]](#r86) Surgery is advised for tumors >7 mm with an obtuse angle to the trachea or next to the recurrent laryngeal nerve. [[86]](#r86)
+- Growth: ≥3 mm in the largest diameter, or ≥2 mm in two dimensions. [[86]](#r86)
+- Consider surgery (KSThR 2024): 13 mm in diameter, or 12 mm in two dimensions, or a new feature that makes surveillance unsuitable. [[86]](#r86)
+
 ### Guidelines and follow-up
 
 - Differentiated thyroid cancer (ATA 2025) is now published separately from the thyroid nodule guideline. [[5]](#r5)
-- Active surveillance of locoregional recurrence: pooled progression was 23% over a mean of 51.6 months. [[81]](#r81) After adjusting for loss to follow-up it could be 35–70%. [[81]](#r81)
+- Active surveillance of locoregional recurrence: pooled progression was 23% over a mean of 51.6 months. [[87]](#r87) After adjusting for loss to follow-up it could be 35–70%. [[87]](#r87)
 
 ### Thermal ablation
 
@@ -612,14 +704,14 @@ ADC in 10⁻³ mm²/s [[61]](#r61)
 | Complete disappearance | 89.2% | 58.8% |
 | Persistent tumor | 0.02% | 2.2% |
 
-Disease progression and complication rates were similar [[82]](#r82)
+Disease progression and complication rates were similar [[88]](#r88)
 
-- Compared with ablation, surgery for T1N0M0 papillary cancer had more complications (OR 2.75) but less recurrence (OR 0.64). [[83]](#r83) Tumor progression and nodal metastasis did not differ. [[83]](#r83)
-- International consensus documents now cover ablation of T1N0M0 papillary cancer and of benign nodules. [[84]](#r84)[[85]](#r85)
+- Compared with ablation, surgery for T1N0M0 papillary cancer had more complications (OR 2.75) but less recurrence (OR 0.64). [[89]](#r89) Tumor progression and nodal metastasis did not differ. [[89]](#r89)
+- International consensus documents now cover ablation of T1N0M0 papillary cancer and of benign nodules. [[90]](#r90)[[91]](#r91)
 
 ### Thyroid artery embolization (NASIT 2026)
 
-- Most useful for nodules above 30 mL, goiters above 50 mL and substernal extension. [[86]](#r86) Volume falls by 32–73% at 6 months. [[86]](#r86)
+- Most useful for nodules above 30 mL, goiters above 50 mL and substernal extension. [[92]](#r92) Volume falls by 32–73% at 6 months. [[92]](#r92)
 
 <a id="hh-pth"></a>
 
@@ -627,21 +719,21 @@ Disease progression and complication rates were similar [[82]](#r82)
 
 ### Parathyroid lesion on 4D-CT, ultrasound and MRI
 
-- Adenoma on 4D-CT: darker than thyroid before contrast, bright in the arterial phase, washes out in the venous phase; look for a feeding vessel. [[87]](#r87)
-- On MRI: oval, homogeneous or marbled T2-bright, with a fat line between it and the thyroid on out-of-phase images. [[87]](#r87)
-- Suspect carcinoma when the lesion is >3 cm, irregular, heterogeneous, calcified or invasive. [[87]](#r87) Without nodes or metastases, imaging cannot separate it from adenoma. [[87]](#r87)
-- Superior glands usually lie posterolateral to the upper pole at the cricothyroid level. [[87]](#r87)
+- Adenoma on 4D-CT: darker than thyroid before contrast, bright in the arterial phase, washes out in the venous phase; look for a feeding vessel. [[93]](#r93)
+- On MRI: oval, homogeneous or marbled T2-bright, with a fat line between it and the thyroid on out-of-phase images. [[93]](#r93)
+- Suspect carcinoma when the lesion is >3 cm, irregular, heterogeneous, calcified or invasive. [[93]](#r93) Without nodes or metastases, imaging cannot separate it from adenoma. [[93]](#r93)
+- Superior glands usually lie posterolateral to the upper pole at the cricothyroid level. [[93]](#r93)
 
 ### Parathyroid localization
 
-- Imaging is for surgical planning, not for diagnosing hyperparathyroidism. [[88]](#r88)
-- Adenoma on ultrasound: oval, uniformly hypoechoic, with an echogenic capsule and hypervascularity. [[88]](#r88)
-- 4D-CT adds enhancement information but gives the thyroid a much higher radiation dose than other examinations. [[88]](#r88)
+- Imaging is for surgical planning, not for diagnosing hyperparathyroidism. [[94]](#r94)
+- Adenoma on ultrasound: oval, uniformly hypoechoic, with an echogenic capsule and hypervascularity. [[94]](#r94)
+- 4D-CT adds enhancement information but gives the thyroid a much higher radiation dose than other examinations. [[94]](#r94)
 
 ### Tests
 
-- ACR: ultrasound, CT neck without and with contrast, and nuclear scans are used to localize glands before surgery. [[89]](#r89)
-- Parathyroid: sestamibi plus neck US detects 81–95%; sensitivity is better for adenoma than hyperplasia. [[90]](#r90) Fluorocholine PET/CT is a second-line option; about 16% of glands are ectopic. [[90]](#r90)
+- ACR: ultrasound, CT neck without and with contrast, and nuclear scans are used to localize glands before surgery. [[95]](#r95)
+- Parathyroid: sestamibi plus neck US detects 81–95%; sensitivity is better for adenoma than hyperplasia. [[96]](#r96) Fluorocholine PET/CT is a second-line option; about 16% of glands are ectopic. [[96]](#r96)
 
 <a id="radsync"></a>
 
@@ -651,7 +743,7 @@ Disease progression and complication rates were similar [[82]](#r82)
 
 ### Temporal bone and surveillance
 
-- NI-RADS: templates for surveillance after head and neck cancer treatment, with categories linked to management. [[91]](#r91) MRI v2025 complements the 2018 CT and PET/CT version. [[4]](#r4)
+- NI-RADS: templates for surveillance after head and neck cancer treatment, with categories linked to management. [[97]](#r97) MRI v2025 complements the 2018 CT and PET/CT version. [[4]](#r4)
 
 <a id="refs"></a>
 
@@ -664,87 +756,93 @@ Disease progression and complication rates were similar [[82]](#r82)
 5. <a id="r5"></a>[2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer](<https://pubmed.ncbi.nlm.nih.gov/40844370/>). Ringel et al. Thyroid 2025;35:841-985 [doi:10.1177/10507256251363120](https://doi.org/10.1177/10507256251363120)（核對依據：摘要）
 6. <a id="r6"></a>[Practical guidelines on imaging of retinoblastoma: a 2025 update on behalf of the European Retinoblastoma Imaging Collaboration and the European Retinoblastoma Group](<https://pubmed.ncbi.nlm.nih.gov/40770140/>). Cardoen L et al. Eur Radiol 2026;36:1215-1228 [doi:10.1007/s00330-025-11853-1](https://doi.org/10.1007/s00330-025-11853-1)（核對依據：全文節錄）
 7. <a id="r7"></a>[ESR Essentials: acute infections of the head and neck-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/40702317/>). Hirvonen J et al. Eur Radiol 2026;36:334-343 [doi:10.1007/s00330-025-11818-4](https://doi.org/10.1007/s00330-025-11818-4)（核對依據：全文節錄）
-8. <a id="r8"></a>[Magnetic resonance imaging staging of nasopharyngeal carcinoma in the head and neck](<https://pubmed.ncbi.nlm.nih.gov/21161030/>). King et al. World J Radiol 2010;2:159-65 [doi:10.4329/wjr.v2.i5.159](https://doi.org/10.4329/wjr.v2.i5.159)（核對依據：全文）
-9. <a id="r9"></a>[Recent AJCC Version 9 Staging of Nasopharyngeal Cancer](<https://pubmed.ncbi.nlm.nih.gov/41669725/>). Lee DH et al. J Korean Soc Radiol 2026;87:12-21 [doi:10.3348/jksr.2025.0118](https://doi.org/10.3348/jksr.2025.0118)（核對依據：全文節錄）
-10. <a id="r10"></a>[Interrater reliability of MRI Neck Imaging Reporting and Data System (NI-RADS) in the follow-up of nasopharyngeal carcinoma after radiation therapy](<https://pubmed.ncbi.nlm.nih.gov/40167934/>). Falzone A et al. Radiol Med 2025;130:854-864 [doi:10.1007/s11547-025-01982-4](https://doi.org/10.1007/s11547-025-01982-4)（核對依據：摘要）
-11. <a id="r11"></a>[Advances in Imaging for HPV-Related Oropharyngeal Cancer: Applications to Radiation Oncology](<https://pubmed.ncbi.nlm.nih.gov/34455992/>). Salzillo et al. Semin Radiat Oncol 2021;31:371-388 [doi:10.1016/j.semradonc.2021.05.001](https://doi.org/10.1016/j.semradonc.2021.05.001)（核對依據：全文）
-12. <a id="r12"></a>[Correlation between radiologic and pathologic extranodal extension in HPV-associated oropharyngeal cancer: Systematic review](<https://pubmed.ncbi.nlm.nih.gov/36071683/>). Morey et al. Head Neck 2022;44:2875-2885 [doi:10.1002/hed.27183](https://doi.org/10.1002/hed.27183)（核對依據：全文）
-13. <a id="r13"></a>[Correlation between imaging-detected and pathological extranodal extension in a randomised trial in Human Papillomavirus-positive oropharyngeal cancer](<https://pubmed.ncbi.nlm.nih.gov/41310164/>). Evans M et al. Br J Cancer 2026;134:428-438 [doi:10.1038/s41416-025-03291-z](https://doi.org/10.1038/s41416-025-03291-z)（核對依據：摘要）
-14. <a id="r14"></a>[AJCC 8th Edition Staging of Oral Cavity Cancer: Radiologic Evaluation](<https://pubmed.ncbi.nlm.nih.gov/41669739/>). Lee DH et al. J Korean Soc Radiol 2026;87:3-11 [doi:10.3348/jksr.2026.0004](https://doi.org/10.3348/jksr.2026.0004)（核對依據：全文節錄）
-15. <a id="r15"></a>[Elective Neck Dissection Strategies Guided by AJCC-8 Depth-of-Invasion (DOI) in cT1-T2N0 Oral Cavity Cancer-A Systematic Review](<https://pubmed.ncbi.nlm.nih.gov/41749951/>). Abdul NS et al. Cancers (Basel) 2026;18 [doi:10.3390/cancers18040697](https://doi.org/10.3390/cancers18040697)（核對依據：摘要）
-16. <a id="r16"></a>[Vocal cord paralysis: anatomy, imaging and pathology](<https://pubmed.ncbi.nlm.nih.gov/25315036/>). Dankbaar JW et al. Insights Imaging 2014;5:743-51 [doi:10.1007/s13244-014-0364-y](https://doi.org/10.1007/s13244-014-0364-y)（核對依據：全文節錄）
-17. <a id="r17"></a>[Computerised tomography and magnetic resonance imaging of laryngeal squamous cell carcinoma: A practical approach](<https://pubmed.ncbi.nlm.nih.gov/28627987/>). Agnello et al. Neuroradiol J 2017;30:197-204 [doi:10.1177/1971400916689373](https://doi.org/10.1177/1971400916689373)（核對依據：全文）
-18. <a id="r18"></a>[International consensus on laryngeal preservation strategies in laryngeal and hypopharyngeal cancer](<https://pubmed.ncbi.nlm.nih.gov/40318658/>). Ferrari M et al. Lancet Oncol 2025;26:e264-e281 [doi:10.1016/S1470-2045(25)00020-8](https://doi.org/10.1016/S1470-2045(25)00020-8)（核對依據：摘要）
-19. <a id="r19"></a>[Systemic Imaging for Early Laryngeal Cancer: A Single-Centre Review of Guideline Application in Contemporary Clinical Practice](<https://pubmed.ncbi.nlm.nih.gov/40709667/>). Tagdiwala PA et al. Ear Nose Throat J 2025 [doi:10.1177/01455613251357445](https://doi.org/10.1177/01455613251357445)（核對依據：摘要）
-20. <a id="r20"></a>[Advanced magnetic resonance imaging findings in salivary gland tumors](<https://pubmed.ncbi.nlm.nih.gov/36160835/>). Gökçe E et al. World J Radiol 2022;14:256-271 [doi:10.4329/wjr.v14.i8.256](https://doi.org/10.4329/wjr.v14.i8.256)（核對依據：全文節錄）
-21. <a id="r21"></a>[Imaging of salivary gland tumours](<https://pubmed.ncbi.nlm.nih.gov/17485257/>). Thoeny Cancer Imaging 2007;7:52-62 [doi:10.1102/1470-7330.2007.0008](https://doi.org/10.1102/1470-7330.2007.0008)（核對依據：全文）
-22. <a id="r22"></a>[Cross-sectional Imaging of Parotid Gland Nodules: A Brief Practical Guide](<https://pubmed.ncbi.nlm.nih.gov/29770262/>). Cicero et al. J Clin Imaging Sci 2018;8:14 [doi:10.4103/jcis.JCIS_8_18](https://doi.org/10.4103/jcis.JCIS_8_18)（核對依據：全文）
-23. <a id="r23"></a>[Easily detected signs of perineural tumour spread in head and neck cancer](<https://pubmed.ncbi.nlm.nih.gov/30446949/>). Dankbaar et al. Insights Imaging 2018;9:1089-1095 [doi:10.1007/s13244-018-0672-8](https://doi.org/10.1007/s13244-018-0672-8)（核對依據：全文）
-24. <a id="r24"></a>[Proposed Version Nine of the AJCC and UICC TNM Classification for Salivary Gland Carcinoma](<https://pubmed.ncbi.nlm.nih.gov/41678147/>). Huang SH et al. JAMA Otolaryngol Head Neck Surg 2026;152:366-375 [doi:10.1001/jamaoto.2025.5396](https://doi.org/10.1001/jamaoto.2025.5396)（核對依據：摘要）
-25. <a id="r25"></a>[Classification of Salivary Gland Tumors on Ultrasound Using Artificial Intelligence: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/41485242/>). Chau IJ et al. Otolaryngol Head Neck Surg 2026;174:601-612 [doi:10.1002/ohn.70102](https://doi.org/10.1002/ohn.70102)（核對依據：摘要）
-26. <a id="r26"></a>[NI-RADS in posttreatment head and neck cancer surveillance: a framework for standardized imaging with clinical impact](<https://pubmed.ncbi.nlm.nih.gov/41519917/>). Zander DA et al. Cancer Imaging 2026;26:8 [doi:10.1186/s40644-026-00989-y](https://doi.org/10.1186/s40644-026-00989-y)（核對依據：全文節錄）
-27. <a id="r27"></a>[Inter-rater reliability of MRI Neck Imaging Reporting and Data System (NI-RADS) in the follow-up of oropharyngeal squamous cell carcinoma](<https://pubmed.ncbi.nlm.nih.gov/41910910/>). Falzone A et al. Radiol Med 2026;131:1237-1247 [doi:10.1007/s11547-026-02206-z](https://doi.org/10.1007/s11547-026-02206-z)（核對依據：摘要）
-28. <a id="r28"></a>[International Consensus Recommendations of Diagnostic Criteria and Terminologies for Extranodal Extension in Head and Neck Squamous Cell Carcinoma: An HN CLEAR Initiative (Update 1)](<https://pubmed.ncbi.nlm.nih.gov/39918634/>). Gupta R et al. Head Neck Pathol 2025;19:20 [doi:10.1007/s12105-025-01753-7](https://doi.org/10.1007/s12105-025-01753-7)（核對依據：摘要）
-29. <a id="r29"></a>[Role of FAPI PET/CT in cancer of unknown primary (CUP): A systematic review](<https://pubmed.ncbi.nlm.nih.gov/40714678/>). Maes J et al. Eur J Radiol 2025;191:112330 [doi:10.1016/j.ejrad.2025.112330](https://doi.org/10.1016/j.ejrad.2025.112330)（核對依據：摘要）
-30. <a id="r30"></a>[Perineural spread in head and neck malignancies: imaging findings - an updated literature review](<https://pubmed.ncbi.nlm.nih.gov/34255618/>). Medvedev O et al. Bosn J Basic Med Sci 2022;22:22-38 [doi:10.17305/bjbms.2021.5897](https://doi.org/10.17305/bjbms.2021.5897)（核對依據：全文節錄）
-31. <a id="r31"></a>[The Management and Imaging of Vestibular Schwannomas](<https://pubmed.ncbi.nlm.nih.gov/28546250/>). Lin et al. AJNR Am J Neuroradiol 2017;38:2034-2043 [doi:10.3174/ajnr.A5213](https://doi.org/10.3174/ajnr.A5213)（核對依據：全文）
-32. <a id="r32"></a>[British Skull Base Society Consensus on Vestibular Schwannoma Surveillance](<https://pubmed.ncbi.nlm.nih.gov/41140421/>). Sethi M et al. J Neurol Surg B Skull Base 2025;86:619-625 [doi:10.1055/s-0044-1792035](https://doi.org/10.1055/s-0044-1792035)（核對依據：摘要）
-33. <a id="r33"></a>[Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Hearing Preservation Outcomes in Patients With Sporadic Vestibular Schwannoma: Update](<https://pubmed.ncbi.nlm.nih.gov/40470934/>). Daher GS et al. Neurosurgery 2026;98:298-302 [doi:10.1227/neu.0000000000003551](https://doi.org/10.1227/neu.0000000000003551)（核對依據：摘要）
-34. <a id="r34"></a>[Multimodality imaging of paragangliomas of the head and neck](<https://pubmed.ncbi.nlm.nih.gov/30830483/>). Thelen et al. Insights Imaging 2019;10:29 [doi:10.1186/s13244-019-0701-2](https://doi.org/10.1186/s13244-019-0701-2)（核對依據：全文）
-35. <a id="r35"></a>[Imaging of Pheochromocytomas and Paragangliomas](<https://pubmed.ncbi.nlm.nih.gov/38206185/>). Timmers et al. Endocr Rev 2024;45:414-434 [doi:10.1210/endrev/bnae001](https://doi.org/10.1210/endrev/bnae001)（核對依據：全文）
-36. <a id="r36"></a>[Global Consensus on the Management of Primary Localized Chordoma](<https://pubmed.ncbi.nlm.nih.gov/42424068/>). Radaelli S et al. JAMA Oncol 2026;12:1018-1026 [doi:10.1001/jamaoncol.2026.2054](https://doi.org/10.1001/jamaoncol.2026.2054)（核對依據：摘要）
-37. <a id="r37"></a>[Role of imaging in chronic otitis media and its complications](<https://pubmed.ncbi.nlm.nih.gov/40901344/>). Memis KB et al. World J Radiol 2025;17:109447 [doi:10.4329/wjr.v17.i8.109447](https://doi.org/10.4329/wjr.v17.i8.109447)（核對依據：全文節錄）
-38. <a id="r38"></a>[Non-echoplanar diffusion weighted imaging in the detection of post-operative middle ear cholesteatoma: navigating beyond the pitfalls to find the pearl](<https://pubmed.ncbi.nlm.nih.gov/27558789/>). Lingam et al. Insights Imaging 2016;7:669-78 [doi:10.1007/s13244-016-0516-3](https://doi.org/10.1007/s13244-016-0516-3)（核對依據：全文）
-39. <a id="r39"></a>[HRCT imaging of acquired cholesteatoma: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/31578644/>). Gulati et al. Insights Imaging 2019;10:92 [doi:10.1186/s13244-019-0782-y](https://doi.org/10.1186/s13244-019-0782-y)（核對依據：全文）
-40. <a id="r40"></a>[ESR Essentials: imaging of middle ear cholesteatoma-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/39186104/>). Touska P et al. Eur Radiol 2025;35:2053-2064 [doi:10.1007/s00330-024-11021-x](https://doi.org/10.1007/s00330-024-11021-x)（核對依據：全文節錄）
-41. <a id="r41"></a>[Current trends in imaging for otosclerosis and the potential role of photon-counting computed tomography](<https://pubmed.ncbi.nlm.nih.gov/40534439/>). Lazzerini et al. Acta Otorhinolaryngol Ital 2025;45:S18-S28 [doi:10.14639/0392-100X-suppl.1_3-45-2025-A1335](https://doi.org/10.14639/0392-100X-suppl.1_3-45-2025-A1335)（核對依據：全文）
-42. <a id="r42"></a>[Imaging of inner ear malformations: a primer for radiologists](<https://pubmed.ncbi.nlm.nih.gov/34196909/>). Feraco et al. Radiol Med 2021;126:1282-1295 [doi:10.1007/s11547-021-01387-z](https://doi.org/10.1007/s11547-021-01387-z)（核對依據：全文）
-43. <a id="r43"></a>[Preoperative Imaging for Cochlear Implantation: A Global Consensus](<https://pubmed.ncbi.nlm.nih.gov/41696991/>). Alzhrani F et al. Otolaryngol Head Neck Surg 2026;174:1109-1121 [doi:10.1002/ohn.1361](https://doi.org/10.1002/ohn.1361)（核對依據：摘要）
-44. <a id="r44"></a>[ACR Appropriateness Criteria® Tinnitus: 2023 Update](<https://pubmed.ncbi.nlm.nih.gov/38040471/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2023;20:S574-S591 [doi:10.1016/j.jacr.2023.08.017](https://doi.org/10.1016/j.jacr.2023.08.017)（核對依據：摘要）
-45. <a id="r45"></a>[ESR Essentials: diagnostic strategies in tinnitus-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/39747584/>). Verbist B et al. Eur Radiol 2025;35:1303-1312 [doi:10.1007/s00330-024-11316-z](https://doi.org/10.1007/s00330-024-11316-z)（核對依據：摘要）
-46. <a id="r46"></a>[Clinical practice guidance for imaging selection in pulsatile tinnitus: an evidence-based expert consensus](<https://pubmed.ncbi.nlm.nih.gov/42880154/>). Chen L et al. Eur J Radiol 2027;206:113299 [doi:10.1016/j.ejrad.2026.113299](https://doi.org/10.1016/j.ejrad.2026.113299)（核對依據：摘要）
-47. <a id="r47"></a>[Treatment of Temporal Bone Fractures](<https://pubmed.ncbi.nlm.nih.gov/27648399/>). Diaz et al. J Neurol Surg B Skull Base 2016;77:419-29 [doi:10.1055/s-0036-1584197](https://doi.org/10.1055/s-0036-1584197)（核對依據：摘要）
-48. <a id="r48"></a>[Chinese expert consensus on imaging examination and diagnosis of nasal cavity and paranasal sinus tumors](<https://pubmed.ncbi.nlm.nih.gov/40860819/>). Zhang X et al. Front Oncol 2025;15:1626584 [doi:10.3389/fonc.2025.1626584](https://doi.org/10.3389/fonc.2025.1626584)（核對依據：全文節錄）
-49. <a id="r49"></a>[ESR Essentials: imaging in nasal obstruction and epistaxis-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/41697295/>). Péporté ARJ et al. Eur Radiol 2026;36:6086-6096 [doi:10.1007/s00330-025-12305-6](https://doi.org/10.1007/s00330-025-12305-6)（核對依據：摘要）
-50. <a id="r50"></a>[ACR Appropriateness Criteria® Sinonasal Disease: 2021 Update](<https://pubmed.ncbi.nlm.nih.gov/35550800/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2022;19:S175-S193 [doi:10.1016/j.jacr.2022.02.011](https://doi.org/10.1016/j.jacr.2022.02.011)（核對依據：摘要）
-51. <a id="r51"></a>[Fungal rhinosinusitis and imaging modalities](<https://pubmed.ncbi.nlm.nih.gov/23961027/>). Gorovoy et al. Saudi J Ophthalmol 2012;26:419-26 [doi:10.1016/j.sjopt.2012.08.009](https://doi.org/10.1016/j.sjopt.2012.08.009)（核對依據：全文）
-52. <a id="r52"></a>[Imaging findings of the orbital and intracranial complications of acute bacterial rhinosinusitis](<https://pubmed.ncbi.nlm.nih.gov/26253983/>). Dankbaar et al. Insights Imaging 2015;6:509-18 [doi:10.1007/s13244-015-0424-y](https://doi.org/10.1007/s13244-015-0424-y)（核對依據：全文）
-53. <a id="r53"></a>[Imaging of sinonasal tumours](<https://pubmed.ncbi.nlm.nih.gov/22571851/>). Eggesbø Cancer Imaging 2012;12:136-52 [doi:10.1102/1470-7330.2012.0015](https://doi.org/10.1102/1470-7330.2012.0015)（核對依據：全文）
-54. <a id="r54"></a>[Sinonasal squamous cell carcinoma: REFCOR guidelines for diagnosis, treatment and follow-up](<https://pubmed.ncbi.nlm.nih.gov/42409684/>). Vérillaud B et al. Eur Ann Otorhinolaryngol Head Neck Dis 2026;143:319-324 [doi:10.1016/j.anorl.2026.06.001](https://doi.org/10.1016/j.anorl.2026.06.001)（核對依據：摘要）
-55. <a id="r55"></a>[Orbital tumours and tumour-like lesions: exploring the armamentarium of multiparametric imaging](<https://pubmed.ncbi.nlm.nih.gov/26518678/>). Purohit et al. Insights Imaging 2016;7:43-68 [doi:10.1007/s13244-015-0443-8](https://doi.org/10.1007/s13244-015-0443-8)（核對依據：全文）
-56. <a id="r56"></a>[Orbital Tumors-Clinical, Radiologic and Histopathologic Correlation](<https://pubmed.ncbi.nlm.nih.gov/36292065/>). Vogele D et al. Diagnostics (Basel) 2022;12 [doi:10.3390/diagnostics12102376](https://doi.org/10.3390/diagnostics12102376)（核對依據：全文節錄）
-57. <a id="r57"></a>[Computed tomography in traumatic orbital emergencies: a pictorial essay-imaging findings, tips, and report flowchart](<https://pubmed.ncbi.nlm.nih.gov/35022818/>). Cellina M et al. Insights Imaging 2022;13:4 [doi:10.1186/s13244-021-01142-y](https://doi.org/10.1186/s13244-021-01142-y)（核對依據：全文節錄）
-58. <a id="r58"></a>[Guidelines for imaging retinoblastoma: imaging principles and MRI standardization](<https://pubmed.ncbi.nlm.nih.gov/21850471/>). de Graaf et al. Pediatr Radiol 2012;42:2-14 [doi:10.1007/s00247-011-2201-5](https://doi.org/10.1007/s00247-011-2201-5)（核對依據：全文）
-59. <a id="r59"></a>[Orbital MRI for thyroid eye disease activity staging: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/41808083/>). Liu S et al. BMC Ophthalmol 2026;26 [doi:10.1186/s12886-026-04714-y](https://doi.org/10.1186/s12886-026-04714-y)（核對依據：摘要）
-60. <a id="r60"></a>[Updated WHO nomenclature of head and neck lesions and associated imaging findings](<https://pubmed.ncbi.nlm.nih.gov/31312967/>). Oren N et al. Insights Imaging 2019;10:72 [doi:10.1186/s13244-019-0760-4](https://doi.org/10.1186/s13244-019-0760-4)（核對依據：全文節錄）
-61. <a id="r61"></a>[Non-odontogenic tumors of the facial bones in children and adolescents: role of multiparametric imaging](<https://pubmed.ncbi.nlm.nih.gov/28289810/>). Becker M et al. Neuroradiology 2017;59:327-342 [doi:10.1007/s00234-017-1798-y](https://doi.org/10.1007/s00234-017-1798-y)（核對依據：全文節錄）
-62. <a id="r62"></a>[Radiolucent lesions of the mandible: a pattern-based approach to diagnosis](<https://pubmed.ncbi.nlm.nih.gov/24323536/>). Avril et al. Insights Imaging 2014;5:85-101 [doi:10.1007/s13244-013-0298-9](https://doi.org/10.1007/s13244-013-0298-9)（核對依據：全文）
-63. <a id="r63"></a>[Odontogenic keratocyst: imaging features of a benign lesion with an aggressive behaviour](<https://pubmed.ncbi.nlm.nih.gov/30066143/>). Borghesi et al. Insights Imaging 2018;9:883-897 [doi:10.1007/s13244-018-0644-z](https://doi.org/10.1007/s13244-018-0644-z)（核對依據：全文）
-64. <a id="r64"></a>[Imaging of the Temporomandibular Joint](<https://pubmed.ncbi.nlm.nih.gov/35454054/>). Gharavi et al. Diagnostics (Basel) 2022;12: [doi:10.3390/diagnostics12041006](https://doi.org/10.3390/diagnostics12041006)（核對依據：全文）
-65. <a id="r65"></a>[Facial fractures: classification and highlights for a useful report](<https://pubmed.ncbi.nlm.nih.gov/32193796/>). Gómez Roselló et al. Insights Imaging 2020;11:49 [doi:10.1186/s13244-020-00847-w](https://doi.org/10.1186/s13244-020-00847-w)（核對依據：全文）
-66. <a id="r66"></a>[ESR Essentials: imaging of facial pain-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/41137919/>). Šimonji DH et al. Eur Radiol 2026;36:2712-2719 [doi:10.1007/s00330-025-12059-1](https://doi.org/10.1007/s00330-025-12059-1)（核對依據：摘要）
-67. <a id="r67"></a>[MASCC/ISOO Clinical Practice Statement: imaging and clinical laboratory tests in the diagnosis and management of medication-related osteonecrosis of the jaw](<https://pubmed.ncbi.nlm.nih.gov/40944737/>). Yarom N et al. Support Care Cancer 2025;33:852 [doi:10.1007/s00520-025-09809-8](https://doi.org/10.1007/s00520-025-09809-8)（核對依據：摘要）
-68. <a id="r68"></a>[Prevention and Management of Osteoradionecrosis in Patients With Head and Neck Cancer Treated With Radiation Therapy: ISOO-MASCC-ASCO Guideline](<https://pubmed.ncbi.nlm.nih.gov/38691821/>). Peterson DE et al. J Clin Oncol 2024;42:1975-1996 [doi:10.1200/JCO.23.02750](https://doi.org/10.1200/JCO.23.02750)（核對依據：摘要）
-69. <a id="r69"></a>[Vascular lesions of the head and neck: an update on classification and imaging review](<https://pubmed.ncbi.nlm.nih.gov/32034537/>). Brahmbhatt AN et al. Insights Imaging 2020;11:19 [doi:10.1186/s13244-019-0818-3](https://doi.org/10.1186/s13244-019-0818-3)（核對依據：全文節錄）
-70. <a id="r70"></a>[Clinical and prognostic significance of emergency MRI findings in neck infections](<https://pubmed.ncbi.nlm.nih.gov/34331114/>). Heikkinen et al. Eur Radiol 2022;32:1078-1086 [doi:10.1007/s00330-021-08200-5](https://doi.org/10.1007/s00330-021-08200-5)（核對依據：全文）
-71. <a id="r71"></a>[Thyroglossal duct pathology and mimics](<https://pubmed.ncbi.nlm.nih.gov/30725193/>). Patel et al. Insights Imaging 2019;10:12 [doi:10.1186/s13244-019-0694-x](https://doi.org/10.1186/s13244-019-0694-x)（核對依據：全文）
-72. <a id="r72"></a>[Branchial cleft cysts: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/30627236/>). Bagchi et al. Pol J Radiol 2018;83:e204-e209 [doi:10.5114/pjr.2018.76278](https://doi.org/10.5114/pjr.2018.76278)（核對依據：全文）
-73. <a id="r73"></a>[ESR Essentials: pseudolesions in head and neck-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/40111491/>). Hadnadjev Šimonji D et al. Eur Radiol 2025;35:5172-5181 [doi:10.1007/s00330-025-11477-5](https://doi.org/10.1007/s00330-025-11477-5)（核對依據：摘要）
-74. <a id="r74"></a>[Ultrasonography of thyroid nodules: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/26611469/>). Xie C et al. Insights Imaging 2016;7:77-86 [doi:10.1007/s13244-015-0446-5](https://doi.org/10.1007/s13244-015-0446-5)（核對依據：全文節錄）
-75. <a id="r75"></a>[ESR Essentials: thyroid imaging-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/41258456/>). Vassallo et al. Eur Radiol 2026;36:3788-3796 [doi:10.1007/s00330-025-12101-2](https://doi.org/10.1007/s00330-025-12101-2)（核對依據：全文）
-76. <a id="r76"></a>[Visualizing thyroid health: a pictorial journey through 2017 ACR TI-RADS and common thyroid pathologies](<https://pubmed.ncbi.nlm.nih.gov/39239024/>). Dahal et al. Ann Med Surg (Lond) 2024;86:5377-5388 [doi:10.1097/MS9.0000000000002398](https://doi.org/10.1097/MS9.0000000000002398)（核對依據：全文）
-77. <a id="r77"></a>[ACR Thyroid Imaging, Reporting and Data System (TI-RADS): White Paper of the ACR TI-RADS Committee](<https://pubmed.ncbi.nlm.nih.gov/28372962/>). Tessler et al. J Am Coll Radiol 2017;14:587-595 [doi:10.1016/j.jacr.2017.01.046](https://doi.org/10.1016/j.jacr.2017.01.046)（核對依據：摘要；細節由並列來源核對）
-78. <a id="r78"></a>[EFSUMB Guidelines on Multiparametric Ultrasound Thyroid Nodule Evaluation: PART I](<https://pubmed.ncbi.nlm.nih.gov/41330556/>). Cantisani V et al. Ultraschall Med 2026;47:253-262 [doi:10.1055/a-2761-1191](https://doi.org/10.1055/a-2761-1191)（核對依據：摘要）
-79. <a id="r79"></a>[EFSUMB Guidelines on Multiparametric Ultrasound Thyroid Nodule Evaluation: PART II](<https://pubmed.ncbi.nlm.nih.gov/41330557/>). Cantisani V et al. Ultraschall Med 2026;47:361-370 [doi:10.1055/a-2761-1329](https://doi.org/10.1055/a-2761-1329)（核對依據：摘要）
-80. <a id="r80"></a>[Reappraising the role of thyroid scintigraphy in the era of TIRADS: A clinically-oriented viewpoint](<https://pubmed.ncbi.nlm.nih.gov/38625504/>). Trimboli et al. Endocrine 2024;85:1035-1040 [doi:10.1007/s12020-024-03825-0](https://doi.org/10.1007/s12020-024-03825-0)（核對依據：全文）
-81. <a id="r81"></a>[Active Surveillance for Locoregional Recurrent Differentiated Thyroid Cancer: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/41791888/>). Lim H et al. Thyroid 2026;36:121-132 [doi:10.1177/10507256251412323](https://doi.org/10.1177/10507256251412323)（核對依據：摘要）
-82. <a id="r82"></a>[Radiofrequency Ablation for Low-Risk T1N0M0 Papillary Thyroid Carcinoma: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/42849890/>). Lee MK et al. Korean J Radiol 2026;27:982-1004 [doi:10.3348/kjr.2026.0042](https://doi.org/10.3348/kjr.2026.0042)（核對依據：摘要）
-83. <a id="r83"></a>[Image-Guided Thyroid Ablation versus Surgery for T1N0M0 Papillary Thyroid Carcinoma: A Consensus-Aligned Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/42644737/>). Şahin M et al. Balkan Med J 2026;43:546-553 [doi:10.4274/balkanmedj.galenos.2026.2026-3-104](https://doi.org/10.4274/balkanmedj.galenos.2026.2026-3-104)（核對依據：摘要）
-84. <a id="r84"></a>[2024 International Expert Consensus on US-guided Thermal Ablation for T1N0M0 Papillary Thyroid Cancer](<https://pubmed.ncbi.nlm.nih.gov/40261172/>). Zhao ZL et al. Radiology 2025;315:e240347 [doi:10.1148/radiol.240347](https://doi.org/10.1148/radiol.240347)（核對依據：摘要）
-85. <a id="r85"></a>[International expert consensus on thermal ablation for benign thyroid nodules (2025 Edition)](<https://pubmed.ncbi.nlm.nih.gov/41661947/>). Cao SL et al. Int J Surg 2026 [doi:10.1097/JS9.0000000000004824](https://doi.org/10.1097/JS9.0000000000004824)（核對依據：摘要）
-86. <a id="r86"></a>[North American Society for Interventional Thyroidology (NASIT) Statement on the Use of Embolization for the Management of Thyroid Disease](<https://pubmed.ncbi.nlm.nih.gov/42600844/>). Camacho JC et al. Endocr Pract 2026;32:1864-1875 [doi:10.1016/j.eprac.2026.08.009](https://doi.org/10.1016/j.eprac.2026.08.009)（核對依據：摘要）
-87. <a id="r87"></a>[Imaging Recommendations for Diagnosis and Management of Primary Parathyroid Pathologies: A Comprehensive Review](<https://pubmed.ncbi.nlm.nih.gov/39061231/>). Chakrabarty N et al. Cancers (Basel) 2024;16 [doi:10.3390/cancers16142593](https://doi.org/10.3390/cancers16142593)（核對依據：全文節錄）
-88. <a id="r88"></a>[Parathyroid Imaging: Past, Present, and Future](<https://pubmed.ncbi.nlm.nih.gov/35283807/>). Morris et al. Front Endocrinol (Lausanne) 2021;12:760419 [doi:10.3389/fendo.2021.760419](https://doi.org/10.3389/fendo.2021.760419)（核對依據：全文）
-89. <a id="r89"></a>[ACR Appropriateness Criteria® Parathyroid Adenoma](<https://pubmed.ncbi.nlm.nih.gov/34794597/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2021;18:S406-S422 [doi:10.1016/j.jacr.2021.08.013](https://doi.org/10.1016/j.jacr.2021.08.013)（核對依據：摘要）
-90. <a id="r90"></a>[The EANM practice guidelines for parathyroid imaging](<https://pubmed.ncbi.nlm.nih.gov/33839893/>). Petranović Ovčariček et al. Eur J Nucl Med Mol Imaging 2021;48:2801-2822 [doi:10.1007/s00259-021-05334-y](https://doi.org/10.1007/s00259-021-05334-y)（核對依據：全文）
-91. <a id="r91"></a>[ACR Neck Imaging Reporting and Data Systems (NI-RADS): A White Paper of the ACR NI-RADS Committee](<https://pubmed.ncbi.nlm.nih.gov/29983244/>). Aiken et al. J Am Coll Radiol 2018;15:1097-1108 [doi:10.1016/j.jacr.2018.05.006](https://doi.org/10.1016/j.jacr.2018.05.006)（核對依據：摘要）
+8. <a id="r8"></a>[Pre-treatment and post-treatment nasopharyngeal carcinoma imaging: imaging updates, pearls and pitfalls](<https://pubmed.ncbi.nlm.nih.gov/40214770/>). Li KY et al. Neuroradiology 2025;67:1023-1047 [doi:10.1007/s00234-025-03596-z](https://doi.org/10.1007/s00234-025-03596-z)（核對依據：全文節錄）
+9. <a id="r9"></a>[Magnetic resonance imaging staging of nasopharyngeal carcinoma in the head and neck](<https://pubmed.ncbi.nlm.nih.gov/21161030/>). King et al. World J Radiol 2010;2:159-65 [doi:10.4329/wjr.v2.i5.159](https://doi.org/10.4329/wjr.v2.i5.159)（核對依據：全文）
+10. <a id="r10"></a>[Recent AJCC Version 9 Staging of Nasopharyngeal Cancer](<https://pubmed.ncbi.nlm.nih.gov/41669725/>). Lee DH et al. J Korean Soc Radiol 2026;87:12-21 [doi:10.3348/jksr.2025.0118](https://doi.org/10.3348/jksr.2025.0118)（核對依據：全文節錄）
+11. <a id="r11"></a>[Interrater reliability of MRI Neck Imaging Reporting and Data System (NI-RADS) in the follow-up of nasopharyngeal carcinoma after radiation therapy](<https://pubmed.ncbi.nlm.nih.gov/40167934/>). Falzone A et al. Radiol Med 2025;130:854-864 [doi:10.1007/s11547-025-01982-4](https://doi.org/10.1007/s11547-025-01982-4)（核對依據：摘要）
+12. <a id="r12"></a>[MRI for Differentiation between HPV-Positive and HPV-Negative Oropharyngeal Squamous Cell Carcinoma: A Systematic Review](<https://pubmed.ncbi.nlm.nih.gov/38893224/>). Chen LL et al. Cancers (Basel) 2024;16 [doi:10.3390/cancers16112105](https://doi.org/10.3390/cancers16112105)（核對依據：全文節錄）
+13. <a id="r13"></a>[Accuracy of magnetic resonance imaging in the assessment of depth of invasion in tongue carcinoma: A systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/38273911/>). Vijayalakshmi KR et al. Natl J Maxillofac Surg 2023;14:341-353 [doi:10.4103/njms.njms_174_22](https://doi.org/10.4103/njms.njms_174_22)（核對依據：全文節錄）
+14. <a id="r14"></a>[Advances in Imaging for HPV-Related Oropharyngeal Cancer: Applications to Radiation Oncology](<https://pubmed.ncbi.nlm.nih.gov/34455992/>). Salzillo et al. Semin Radiat Oncol 2021;31:371-388 [doi:10.1016/j.semradonc.2021.05.001](https://doi.org/10.1016/j.semradonc.2021.05.001)（核對依據：全文）
+15. <a id="r15"></a>[Correlation between radiologic and pathologic extranodal extension in HPV-associated oropharyngeal cancer: Systematic review](<https://pubmed.ncbi.nlm.nih.gov/36071683/>). Morey et al. Head Neck 2022;44:2875-2885 [doi:10.1002/hed.27183](https://doi.org/10.1002/hed.27183)（核對依據：全文）
+16. <a id="r16"></a>[Correlation between imaging-detected and pathological extranodal extension in a randomised trial in Human Papillomavirus-positive oropharyngeal cancer](<https://pubmed.ncbi.nlm.nih.gov/41310164/>). Evans M et al. Br J Cancer 2026;134:428-438 [doi:10.1038/s41416-025-03291-z](https://doi.org/10.1038/s41416-025-03291-z)（核對依據：摘要）
+17. <a id="r17"></a>[AJCC 8th Edition Staging of Oral Cavity Cancer: Radiologic Evaluation](<https://pubmed.ncbi.nlm.nih.gov/41669739/>). Lee DH et al. J Korean Soc Radiol 2026;87:3-11 [doi:10.3348/jksr.2026.0004](https://doi.org/10.3348/jksr.2026.0004)（核對依據：全文節錄）
+18. <a id="r18"></a>[Elective Neck Dissection Strategies Guided by AJCC-8 Depth-of-Invasion (DOI) in cT1-T2N0 Oral Cavity Cancer-A Systematic Review](<https://pubmed.ncbi.nlm.nih.gov/41749951/>). Abdul NS et al. Cancers (Basel) 2026;18 [doi:10.3390/cancers18040697](https://doi.org/10.3390/cancers18040697)（核對依據：摘要）
+19. <a id="r19"></a>[Vocal cord paralysis: anatomy, imaging and pathology](<https://pubmed.ncbi.nlm.nih.gov/25315036/>). Dankbaar JW et al. Insights Imaging 2014;5:743-51 [doi:10.1007/s13244-014-0364-y](https://doi.org/10.1007/s13244-014-0364-y)（核對依據：全文節錄）
+20. <a id="r20"></a>[Computerised tomography and magnetic resonance imaging of laryngeal squamous cell carcinoma: A practical approach](<https://pubmed.ncbi.nlm.nih.gov/28627987/>). Agnello et al. Neuroradiol J 2017;30:197-204 [doi:10.1177/1971400916689373](https://doi.org/10.1177/1971400916689373)（核對依據：全文）
+21. <a id="r21"></a>[International consensus on laryngeal preservation strategies in laryngeal and hypopharyngeal cancer](<https://pubmed.ncbi.nlm.nih.gov/40318658/>). Ferrari M et al. Lancet Oncol 2025;26:e264-e281 [doi:10.1016/S1470-2045(25)00020-8](https://doi.org/10.1016/S1470-2045(25)00020-8)（核對依據：摘要）
+22. <a id="r22"></a>[Systemic Imaging for Early Laryngeal Cancer: A Single-Centre Review of Guideline Application in Contemporary Clinical Practice](<https://pubmed.ncbi.nlm.nih.gov/40709667/>). Tagdiwala PA et al. Ear Nose Throat J 2025 [doi:10.1177/01455613251357445](https://doi.org/10.1177/01455613251357445)（核對依據：摘要）
+23. <a id="r23"></a>[Advanced magnetic resonance imaging findings in salivary gland tumors](<https://pubmed.ncbi.nlm.nih.gov/36160835/>). Gökçe E et al. World J Radiol 2022;14:256-271 [doi:10.4329/wjr.v14.i8.256](https://doi.org/10.4329/wjr.v14.i8.256)（核對依據：全文節錄）
+24. <a id="r24"></a>[Imaging of salivary gland tumours](<https://pubmed.ncbi.nlm.nih.gov/17485257/>). Thoeny Cancer Imaging 2007;7:52-62 [doi:10.1102/1470-7330.2007.0008](https://doi.org/10.1102/1470-7330.2007.0008)（核對依據：全文）
+25. <a id="r25"></a>[Cross-sectional Imaging of Parotid Gland Nodules: A Brief Practical Guide](<https://pubmed.ncbi.nlm.nih.gov/29770262/>). Cicero et al. J Clin Imaging Sci 2018;8:14 [doi:10.4103/jcis.JCIS_8_18](https://doi.org/10.4103/jcis.JCIS_8_18)（核對依據：全文）
+26. <a id="r26"></a>[Easily detected signs of perineural tumour spread in head and neck cancer](<https://pubmed.ncbi.nlm.nih.gov/30446949/>). Dankbaar et al. Insights Imaging 2018;9:1089-1095 [doi:10.1007/s13244-018-0672-8](https://doi.org/10.1007/s13244-018-0672-8)（核對依據：全文）
+27. <a id="r27"></a>[Proposed Version Nine of the AJCC and UICC TNM Classification for Salivary Gland Carcinoma](<https://pubmed.ncbi.nlm.nih.gov/41678147/>). Huang SH et al. JAMA Otolaryngol Head Neck Surg 2026;152:366-375 [doi:10.1001/jamaoto.2025.5396](https://doi.org/10.1001/jamaoto.2025.5396)（核對依據：摘要）
+28. <a id="r28"></a>[Classification of Salivary Gland Tumors on Ultrasound Using Artificial Intelligence: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/41485242/>). Chau IJ et al. Otolaryngol Head Neck Surg 2026;174:601-612 [doi:10.1002/ohn.70102](https://doi.org/10.1002/ohn.70102)（核對依據：摘要）
+29. <a id="r29"></a>[Post-treatment appearances, pitfalls, and patterns of failure in head and neck cancer on FDG PET/CT imaging](<https://pubmed.ncbi.nlm.nih.gov/25210280/>). Purandare NC et al. Indian J Nucl Med 2014;29:151-7 [doi:10.4103/0972-3919.136564](https://doi.org/10.4103/0972-3919.136564)（核對依據：全文節錄）
+30. <a id="r30"></a>[NI-RADS in posttreatment head and neck cancer surveillance: a framework for standardized imaging with clinical impact](<https://pubmed.ncbi.nlm.nih.gov/41519917/>). Zander DA et al. Cancer Imaging 2026;26:8 [doi:10.1186/s40644-026-00989-y](https://doi.org/10.1186/s40644-026-00989-y)（核對依據：全文節錄）
+31. <a id="r31"></a>[Inter-rater reliability of MRI Neck Imaging Reporting and Data System (NI-RADS) in the follow-up of oropharyngeal squamous cell carcinoma](<https://pubmed.ncbi.nlm.nih.gov/41910910/>). Falzone A et al. Radiol Med 2026;131:1237-1247 [doi:10.1007/s11547-026-02206-z](https://doi.org/10.1007/s11547-026-02206-z)（核對依據：摘要）
+32. <a id="r32"></a>[International Consensus Recommendations of Diagnostic Criteria and Terminologies for Extranodal Extension in Head and Neck Squamous Cell Carcinoma: An HN CLEAR Initiative (Update 1)](<https://pubmed.ncbi.nlm.nih.gov/39918634/>). Gupta R et al. Head Neck Pathol 2025;19:20 [doi:10.1007/s12105-025-01753-7](https://doi.org/10.1007/s12105-025-01753-7)（核對依據：摘要）
+33. <a id="r33"></a>[Role of FAPI PET/CT in cancer of unknown primary (CUP): A systematic review](<https://pubmed.ncbi.nlm.nih.gov/40714678/>). Maes J et al. Eur J Radiol 2025;191:112330 [doi:10.1016/j.ejrad.2025.112330](https://doi.org/10.1016/j.ejrad.2025.112330)（核對依據：摘要）
+34. <a id="r34"></a>[Perineural spread in head and neck malignancies: imaging findings - an updated literature review](<https://pubmed.ncbi.nlm.nih.gov/34255618/>). Medvedev O et al. Bosn J Basic Med Sci 2022;22:22-38 [doi:10.17305/bjbms.2021.5897](https://doi.org/10.17305/bjbms.2021.5897)（核對依據：全文節錄）
+35. <a id="r35"></a>[The Management and Imaging of Vestibular Schwannomas](<https://pubmed.ncbi.nlm.nih.gov/28546250/>). Lin et al. AJNR Am J Neuroradiol 2017;38:2034-2043 [doi:10.3174/ajnr.A5213](https://doi.org/10.3174/ajnr.A5213)（核對依據：全文）
+36. <a id="r36"></a>[British Skull Base Society Consensus on Vestibular Schwannoma Surveillance](<https://pubmed.ncbi.nlm.nih.gov/41140421/>). Sethi M et al. J Neurol Surg B Skull Base 2025;86:619-625 [doi:10.1055/s-0044-1792035](https://doi.org/10.1055/s-0044-1792035)（核對依據：摘要）
+37. <a id="r37"></a>[Congress of Neurological Surgeons Systematic Review and Evidence-Based Guideline on Hearing Preservation Outcomes in Patients With Sporadic Vestibular Schwannoma: Update](<https://pubmed.ncbi.nlm.nih.gov/40470934/>). Daher GS et al. Neurosurgery 2026;98:298-302 [doi:10.1227/neu.0000000000003551](https://doi.org/10.1227/neu.0000000000003551)（核對依據：摘要）
+38. <a id="r38"></a>[Multimodality imaging of paragangliomas of the head and neck](<https://pubmed.ncbi.nlm.nih.gov/30830483/>). Thelen et al. Insights Imaging 2019;10:29 [doi:10.1186/s13244-019-0701-2](https://doi.org/10.1186/s13244-019-0701-2)（核對依據：全文）
+39. <a id="r39"></a>[Imaging of Pheochromocytomas and Paragangliomas](<https://pubmed.ncbi.nlm.nih.gov/38206185/>). Timmers et al. Endocr Rev 2024;45:414-434 [doi:10.1210/endrev/bnae001](https://doi.org/10.1210/endrev/bnae001)（核對依據：全文）
+40. <a id="r40"></a>[Global Consensus on the Management of Primary Localized Chordoma](<https://pubmed.ncbi.nlm.nih.gov/42424068/>). Radaelli S et al. JAMA Oncol 2026;12:1018-1026 [doi:10.1001/jamaoncol.2026.2054](https://doi.org/10.1001/jamaoncol.2026.2054)（核對依據：摘要）
+41. <a id="r41"></a>[Role of imaging in chronic otitis media and its complications](<https://pubmed.ncbi.nlm.nih.gov/40901344/>). Memis KB et al. World J Radiol 2025;17:109447 [doi:10.4329/wjr.v17.i8.109447](https://doi.org/10.4329/wjr.v17.i8.109447)（核對依據：全文節錄）
+42. <a id="r42"></a>[Non-echoplanar diffusion weighted imaging in the detection of post-operative middle ear cholesteatoma: navigating beyond the pitfalls to find the pearl](<https://pubmed.ncbi.nlm.nih.gov/27558789/>). Lingam et al. Insights Imaging 2016;7:669-78 [doi:10.1007/s13244-016-0516-3](https://doi.org/10.1007/s13244-016-0516-3)（核對依據：全文）
+43. <a id="r43"></a>[HRCT imaging of acquired cholesteatoma: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/31578644/>). Gulati et al. Insights Imaging 2019;10:92 [doi:10.1186/s13244-019-0782-y](https://doi.org/10.1186/s13244-019-0782-y)（核對依據：全文）
+44. <a id="r44"></a>[ESR Essentials: imaging of middle ear cholesteatoma-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/39186104/>). Touska P et al. Eur Radiol 2025;35:2053-2064 [doi:10.1007/s00330-024-11021-x](https://doi.org/10.1007/s00330-024-11021-x)（核對依據：全文節錄）
+45. <a id="r45"></a>[Current trends in imaging for otosclerosis and the potential role of photon-counting computed tomography](<https://pubmed.ncbi.nlm.nih.gov/40534439/>). Lazzerini et al. Acta Otorhinolaryngol Ital 2025;45:S18-S28 [doi:10.14639/0392-100X-suppl.1_3-45-2025-A1335](https://doi.org/10.14639/0392-100X-suppl.1_3-45-2025-A1335)（核對依據：全文）
+46. <a id="r46"></a>[Imaging of inner ear malformations: a primer for radiologists](<https://pubmed.ncbi.nlm.nih.gov/34196909/>). Feraco et al. Radiol Med 2021;126:1282-1295 [doi:10.1007/s11547-021-01387-z](https://doi.org/10.1007/s11547-021-01387-z)（核對依據：全文）
+47. <a id="r47"></a>[Preoperative Imaging for Cochlear Implantation: A Global Consensus](<https://pubmed.ncbi.nlm.nih.gov/41696991/>). Alzhrani F et al. Otolaryngol Head Neck Surg 2026;174:1109-1121 [doi:10.1002/ohn.1361](https://doi.org/10.1002/ohn.1361)（核對依據：摘要）
+48. <a id="r48"></a>[ACR Appropriateness Criteria® Tinnitus: 2023 Update](<https://pubmed.ncbi.nlm.nih.gov/38040471/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2023;20:S574-S591 [doi:10.1016/j.jacr.2023.08.017](https://doi.org/10.1016/j.jacr.2023.08.017)（核對依據：摘要）
+49. <a id="r49"></a>[ESR Essentials: diagnostic strategies in tinnitus-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/39747584/>). Verbist B et al. Eur Radiol 2025;35:1303-1312 [doi:10.1007/s00330-024-11316-z](https://doi.org/10.1007/s00330-024-11316-z)（核對依據：摘要）
+50. <a id="r50"></a>[Clinical practice guidance for imaging selection in pulsatile tinnitus: an evidence-based expert consensus](<https://pubmed.ncbi.nlm.nih.gov/42880154/>). Chen L et al. Eur J Radiol 2027;206:113299 [doi:10.1016/j.ejrad.2026.113299](https://doi.org/10.1016/j.ejrad.2026.113299)（核對依據：摘要）
+51. <a id="r51"></a>[Treatment of Temporal Bone Fractures](<https://pubmed.ncbi.nlm.nih.gov/27648399/>). Diaz et al. J Neurol Surg B Skull Base 2016;77:419-29 [doi:10.1055/s-0036-1584197](https://doi.org/10.1055/s-0036-1584197)（核對依據：摘要）
+52. <a id="r52"></a>[Chinese expert consensus on imaging examination and diagnosis of nasal cavity and paranasal sinus tumors](<https://pubmed.ncbi.nlm.nih.gov/40860819/>). Zhang X et al. Front Oncol 2025;15:1626584 [doi:10.3389/fonc.2025.1626584](https://doi.org/10.3389/fonc.2025.1626584)（核對依據：全文節錄）
+53. <a id="r53"></a>[ESR Essentials: imaging in nasal obstruction and epistaxis-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/41697295/>). Péporté ARJ et al. Eur Radiol 2026;36:6086-6096 [doi:10.1007/s00330-025-12305-6](https://doi.org/10.1007/s00330-025-12305-6)（核對依據：摘要）
+54. <a id="r54"></a>[ACR Appropriateness Criteria® Sinonasal Disease: 2021 Update](<https://pubmed.ncbi.nlm.nih.gov/35550800/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2022;19:S175-S193 [doi:10.1016/j.jacr.2022.02.011](https://doi.org/10.1016/j.jacr.2022.02.011)（核對依據：摘要）
+55. <a id="r55"></a>[Fungal rhinosinusitis and imaging modalities](<https://pubmed.ncbi.nlm.nih.gov/23961027/>). Gorovoy et al. Saudi J Ophthalmol 2012;26:419-26 [doi:10.1016/j.sjopt.2012.08.009](https://doi.org/10.1016/j.sjopt.2012.08.009)（核對依據：全文）
+56. <a id="r56"></a>[Imaging findings of the orbital and intracranial complications of acute bacterial rhinosinusitis](<https://pubmed.ncbi.nlm.nih.gov/26253983/>). Dankbaar et al. Insights Imaging 2015;6:509-18 [doi:10.1007/s13244-015-0424-y](https://doi.org/10.1007/s13244-015-0424-y)（核對依據：全文）
+57. <a id="r57"></a>[Imaging of sinonasal tumours](<https://pubmed.ncbi.nlm.nih.gov/22571851/>). Eggesbø Cancer Imaging 2012;12:136-52 [doi:10.1102/1470-7330.2012.0015](https://doi.org/10.1102/1470-7330.2012.0015)（核對依據：全文）
+58. <a id="r58"></a>[Sinonasal squamous cell carcinoma: REFCOR guidelines for diagnosis, treatment and follow-up](<https://pubmed.ncbi.nlm.nih.gov/42409684/>). Vérillaud B et al. Eur Ann Otorhinolaryngol Head Neck Dis 2026;143:319-324 [doi:10.1016/j.anorl.2026.06.001](https://doi.org/10.1016/j.anorl.2026.06.001)（核對依據：摘要）
+59. <a id="r59"></a>[Orbital tumours and tumour-like lesions: exploring the armamentarium of multiparametric imaging](<https://pubmed.ncbi.nlm.nih.gov/26518678/>). Purohit et al. Insights Imaging 2016;7:43-68 [doi:10.1007/s13244-015-0443-8](https://doi.org/10.1007/s13244-015-0443-8)（核對依據：全文）
+60. <a id="r60"></a>[Orbital Tumors-Clinical, Radiologic and Histopathologic Correlation](<https://pubmed.ncbi.nlm.nih.gov/36292065/>). Vogele D et al. Diagnostics (Basel) 2022;12 [doi:10.3390/diagnostics12102376](https://doi.org/10.3390/diagnostics12102376)（核對依據：全文節錄）
+61. <a id="r61"></a>[Computed tomography in traumatic orbital emergencies: a pictorial essay-imaging findings, tips, and report flowchart](<https://pubmed.ncbi.nlm.nih.gov/35022818/>). Cellina M et al. Insights Imaging 2022;13:4 [doi:10.1186/s13244-021-01142-y](https://doi.org/10.1186/s13244-021-01142-y)（核對依據：全文節錄）
+62. <a id="r62"></a>[Guidelines for imaging retinoblastoma: imaging principles and MRI standardization](<https://pubmed.ncbi.nlm.nih.gov/21850471/>). de Graaf et al. Pediatr Radiol 2012;42:2-14 [doi:10.1007/s00247-011-2201-5](https://doi.org/10.1007/s00247-011-2201-5)（核對依據：全文）
+63. <a id="r63"></a>[Orbital MRI for thyroid eye disease activity staging: a systematic review and meta-analysis](<https://pubmed.ncbi.nlm.nih.gov/41808083/>). Liu S et al. BMC Ophthalmol 2026;26 [doi:10.1186/s12886-026-04714-y](https://doi.org/10.1186/s12886-026-04714-y)（核對依據：摘要）
+64. <a id="r64"></a>[Updated WHO nomenclature of head and neck lesions and associated imaging findings](<https://pubmed.ncbi.nlm.nih.gov/31312967/>). Oren N et al. Insights Imaging 2019;10:72 [doi:10.1186/s13244-019-0760-4](https://doi.org/10.1186/s13244-019-0760-4)（核對依據：全文節錄）
+65. <a id="r65"></a>[Non-odontogenic tumors of the facial bones in children and adolescents: role of multiparametric imaging](<https://pubmed.ncbi.nlm.nih.gov/28289810/>). Becker M et al. Neuroradiology 2017;59:327-342 [doi:10.1007/s00234-017-1798-y](https://doi.org/10.1007/s00234-017-1798-y)（核對依據：全文節錄）
+66. <a id="r66"></a>[Radiolucent lesions of the mandible: a pattern-based approach to diagnosis](<https://pubmed.ncbi.nlm.nih.gov/24323536/>). Avril et al. Insights Imaging 2014;5:85-101 [doi:10.1007/s13244-013-0298-9](https://doi.org/10.1007/s13244-013-0298-9)（核對依據：全文）
+67. <a id="r67"></a>[Odontogenic keratocyst: imaging features of a benign lesion with an aggressive behaviour](<https://pubmed.ncbi.nlm.nih.gov/30066143/>). Borghesi et al. Insights Imaging 2018;9:883-897 [doi:10.1007/s13244-018-0644-z](https://doi.org/10.1007/s13244-018-0644-z)（核對依據：全文）
+68. <a id="r68"></a>[Imaging of the Temporomandibular Joint](<https://pubmed.ncbi.nlm.nih.gov/35454054/>). Gharavi et al. Diagnostics (Basel) 2022;12: [doi:10.3390/diagnostics12041006](https://doi.org/10.3390/diagnostics12041006)（核對依據：全文）
+69. <a id="r69"></a>[Facial fractures: classification and highlights for a useful report](<https://pubmed.ncbi.nlm.nih.gov/32193796/>). Gómez Roselló et al. Insights Imaging 2020;11:49 [doi:10.1186/s13244-020-00847-w](https://doi.org/10.1186/s13244-020-00847-w)（核對依據：全文）
+70. <a id="r70"></a>[ESR Essentials: imaging of facial pain-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/41137919/>). Šimonji DH et al. Eur Radiol 2026;36:2712-2719 [doi:10.1007/s00330-025-12059-1](https://doi.org/10.1007/s00330-025-12059-1)（核對依據：摘要）
+71. <a id="r71"></a>[MASCC/ISOO Clinical Practice Statement: imaging and clinical laboratory tests in the diagnosis and management of medication-related osteonecrosis of the jaw](<https://pubmed.ncbi.nlm.nih.gov/40944737/>). Yarom N et al. Support Care Cancer 2025;33:852 [doi:10.1007/s00520-025-09809-8](https://doi.org/10.1007/s00520-025-09809-8)（核對依據：摘要）
+72. <a id="r72"></a>[Prevention and Management of Osteoradionecrosis in Patients With Head and Neck Cancer Treated With Radiation Therapy: ISOO-MASCC-ASCO Guideline](<https://pubmed.ncbi.nlm.nih.gov/38691821/>). Peterson DE et al. J Clin Oncol 2024;42:1975-1996 [doi:10.1200/JCO.23.02750](https://doi.org/10.1200/JCO.23.02750)（核對依據：摘要）
+73. <a id="r73"></a>[Vascular lesions of the head and neck: an update on classification and imaging review](<https://pubmed.ncbi.nlm.nih.gov/32034537/>). Brahmbhatt AN et al. Insights Imaging 2020;11:19 [doi:10.1186/s13244-019-0818-3](https://doi.org/10.1186/s13244-019-0818-3)（核對依據：全文節錄）
+74. <a id="r74"></a>[Clinical and prognostic significance of emergency MRI findings in neck infections](<https://pubmed.ncbi.nlm.nih.gov/34331114/>). Heikkinen et al. Eur Radiol 2022;32:1078-1086 [doi:10.1007/s00330-021-08200-5](https://doi.org/10.1007/s00330-021-08200-5)（核對依據：全文）
+75. <a id="r75"></a>[Thyroglossal duct pathology and mimics](<https://pubmed.ncbi.nlm.nih.gov/30725193/>). Patel et al. Insights Imaging 2019;10:12 [doi:10.1186/s13244-019-0694-x](https://doi.org/10.1186/s13244-019-0694-x)（核對依據：全文）
+76. <a id="r76"></a>[Branchial cleft cysts: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/30627236/>). Bagchi et al. Pol J Radiol 2018;83:e204-e209 [doi:10.5114/pjr.2018.76278](https://doi.org/10.5114/pjr.2018.76278)（核對依據：全文）
+77. <a id="r77"></a>[ESR Essentials: pseudolesions in head and neck-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/40111491/>). Hadnadjev Šimonji D et al. Eur Radiol 2025;35:5172-5181 [doi:10.1007/s00330-025-11477-5](https://doi.org/10.1007/s00330-025-11477-5)（核對依據：摘要）
+78. <a id="r78"></a>[Ultrasonography of thyroid nodules: a pictorial review](<https://pubmed.ncbi.nlm.nih.gov/26611469/>). Xie C et al. Insights Imaging 2016;7:77-86 [doi:10.1007/s13244-015-0446-5](https://doi.org/10.1007/s13244-015-0446-5)（核對依據：全文節錄）
+79. <a id="r79"></a>[ESR Essentials: thyroid imaging-practice recommendations by the European Society of Head and Neck Radiology](<https://pubmed.ncbi.nlm.nih.gov/41258456/>). Vassallo et al. Eur Radiol 2026;36:3788-3796 [doi:10.1007/s00330-025-12101-2](https://doi.org/10.1007/s00330-025-12101-2)（核對依據：全文）
+80. <a id="r80"></a>[Visualizing thyroid health: a pictorial journey through 2017 ACR TI-RADS and common thyroid pathologies](<https://pubmed.ncbi.nlm.nih.gov/39239024/>). Dahal et al. Ann Med Surg (Lond) 2024;86:5377-5388 [doi:10.1097/MS9.0000000000002398](https://doi.org/10.1097/MS9.0000000000002398)（核對依據：全文）
+81. <a id="r81"></a>[ACR Thyroid Imaging, Reporting and Data System (TI-RADS): White Paper of the ACR TI-RADS Committee](<https://pubmed.ncbi.nlm.nih.gov/28372962/>). Tessler et al. J Am Coll Radiol 2017;14:587-595 [doi:10.1016/j.jacr.2017.01.046](https://doi.org/10.1016/j.jacr.2017.01.046)（核對依據：摘要；細節由並列來源核對）
+82. <a id="r82"></a>[EFSUMB Guidelines on Multiparametric Ultrasound Thyroid Nodule Evaluation: PART I](<https://pubmed.ncbi.nlm.nih.gov/41330556/>). Cantisani V et al. Ultraschall Med 2026;47:253-262 [doi:10.1055/a-2761-1191](https://doi.org/10.1055/a-2761-1191)（核對依據：摘要）
+83. <a id="r83"></a>[EFSUMB Guidelines on Multiparametric Ultrasound Thyroid Nodule Evaluation: PART II](<https://pubmed.ncbi.nlm.nih.gov/41330557/>). Cantisani V et al. Ultraschall Med 2026;47:361-370 [doi:10.1055/a-2761-1329](https://doi.org/10.1055/a-2761-1329)（核對依據：摘要）
+84. <a id="r84"></a>[Reappraising the role of thyroid scintigraphy in the era of TIRADS: A clinically-oriented viewpoint](<https://pubmed.ncbi.nlm.nih.gov/38625504/>). Trimboli et al. Endocrine 2024;85:1035-1040 [doi:10.1007/s12020-024-03825-0](https://doi.org/10.1007/s12020-024-03825-0)（核對依據：全文）
+85. <a id="r85"></a>[2020 Imaging Guidelines for Thyroid Nodules and Differentiated Thyroid Cancer: Korean Society of Thyroid Radiology](<https://pubmed.ncbi.nlm.nih.gov/33660459/>). Lee JY et al. Korean J Radiol 2021;22:840-860 [doi:10.3348/kjr.2020.0578](https://doi.org/10.3348/kjr.2020.0578)（核對依據：全文節錄）
+86. <a id="r86"></a>[Ultrasound Imaging Criteria and Protocols for Active Surveillance of Low-Risk Thyroid Cancer: A Review of International Consensus Guidelines](<https://pubmed.ncbi.nlm.nih.gov/40140733/>). Lee JY et al. Endocrinol Metab (Seoul) 2025;40:185-194 [doi:10.3803/EnM.2024.2319](https://doi.org/10.3803/EnM.2024.2319)（核對依據：全文節錄）
+87. <a id="r87"></a>[Active Surveillance for Locoregional Recurrent Differentiated Thyroid Cancer: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/41791888/>). Lim H et al. Thyroid 2026;36:121-132 [doi:10.1177/10507256251412323](https://doi.org/10.1177/10507256251412323)（核對依據：摘要）
+88. <a id="r88"></a>[Radiofrequency Ablation for Low-Risk T1N0M0 Papillary Thyroid Carcinoma: A Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/42849890/>). Lee MK et al. Korean J Radiol 2026;27:982-1004 [doi:10.3348/kjr.2026.0042](https://doi.org/10.3348/kjr.2026.0042)（核對依據：摘要）
+89. <a id="r89"></a>[Image-Guided Thyroid Ablation versus Surgery for T1N0M0 Papillary Thyroid Carcinoma: A Consensus-Aligned Systematic Review and Meta-Analysis](<https://pubmed.ncbi.nlm.nih.gov/42644737/>). Şahin M et al. Balkan Med J 2026;43:546-553 [doi:10.4274/balkanmedj.galenos.2026.2026-3-104](https://doi.org/10.4274/balkanmedj.galenos.2026.2026-3-104)（核對依據：摘要）
+90. <a id="r90"></a>[2024 International Expert Consensus on US-guided Thermal Ablation for T1N0M0 Papillary Thyroid Cancer](<https://pubmed.ncbi.nlm.nih.gov/40261172/>). Zhao ZL et al. Radiology 2025;315:e240347 [doi:10.1148/radiol.240347](https://doi.org/10.1148/radiol.240347)（核對依據：摘要）
+91. <a id="r91"></a>[International expert consensus on thermal ablation for benign thyroid nodules (2025 Edition)](<https://pubmed.ncbi.nlm.nih.gov/41661947/>). Cao SL et al. Int J Surg 2026 [doi:10.1097/JS9.0000000000004824](https://doi.org/10.1097/JS9.0000000000004824)（核對依據：摘要）
+92. <a id="r92"></a>[North American Society for Interventional Thyroidology (NASIT) Statement on the Use of Embolization for the Management of Thyroid Disease](<https://pubmed.ncbi.nlm.nih.gov/42600844/>). Camacho JC et al. Endocr Pract 2026;32:1864-1875 [doi:10.1016/j.eprac.2026.08.009](https://doi.org/10.1016/j.eprac.2026.08.009)（核對依據：摘要）
+93. <a id="r93"></a>[Imaging Recommendations for Diagnosis and Management of Primary Parathyroid Pathologies: A Comprehensive Review](<https://pubmed.ncbi.nlm.nih.gov/39061231/>). Chakrabarty N et al. Cancers (Basel) 2024;16 [doi:10.3390/cancers16142593](https://doi.org/10.3390/cancers16142593)（核對依據：全文節錄）
+94. <a id="r94"></a>[Parathyroid Imaging: Past, Present, and Future](<https://pubmed.ncbi.nlm.nih.gov/35283807/>). Morris et al. Front Endocrinol (Lausanne) 2021;12:760419 [doi:10.3389/fendo.2021.760419](https://doi.org/10.3389/fendo.2021.760419)（核對依據：全文）
+95. <a id="r95"></a>[ACR Appropriateness Criteria® Parathyroid Adenoma](<https://pubmed.ncbi.nlm.nih.gov/34794597/>). Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2021;18:S406-S422 [doi:10.1016/j.jacr.2021.08.013](https://doi.org/10.1016/j.jacr.2021.08.013)（核對依據：摘要）
+96. <a id="r96"></a>[The EANM practice guidelines for parathyroid imaging](<https://pubmed.ncbi.nlm.nih.gov/33839893/>). Petranović Ovčariček et al. Eur J Nucl Med Mol Imaging 2021;48:2801-2822 [doi:10.1007/s00259-021-05334-y](https://doi.org/10.1007/s00259-021-05334-y)（核對依據：全文）
+97. <a id="r97"></a>[ACR Neck Imaging Reporting and Data Systems (NI-RADS): A White Paper of the ACR NI-RADS Committee](<https://pubmed.ncbi.nlm.nih.gov/29983244/>). Aiken et al. J Am Coll Radiol 2018;15:1097-1108 [doi:10.1016/j.jacr.2018.05.006](https://doi.org/10.1016/j.jacr.2018.05.006)（核對依據：摘要）

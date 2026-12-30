@@ -85,6 +85,23 @@ chap("mj-elw", "關節｜肘、腕與手 Elbow, wrist and hand", "", [
 ])
 
 chap("mj-hip", "關節｜髖與鼠蹊 Hip and groin", "", [
+ ("Reading: hip MRI", [
+  ("Use a small field of view (15–20 cm) and slices ≤3.5 mm in three planes.", "33101554"),
+  T(["Marrow finding", "Osteonecrosis", "Transient osteoporosis", "Non-displaced or insufficiency fracture"], [
+   ["Key sign", "Double-line sign on T2 (up to 80%)", "Edema without a focal defect or subchondral change", "Dark T1 line with surrounding edema"],
+   ["Note", "Bilateral in up to 40%: image both hips", "Resolves within 6–12 months", "After collapse, it can look the same as osteonecrosis"]],
+   "33101554", "Edema in the femoral head"),
+  ("Contrast can help when doubt remains: the proximal fragment beyond the band enhances in fracture but not in osteonecrosis.", "26885391"),
+  ("Labral normal variants: a cleft at 4 o’clock (sublabral sulcus), and round, flat or absent labra in people without symptoms.", "33101554 26885391"),
+  T(["Measurement", "Reading"], [
+   ["Lateral center-edge angle", "<20° dysplasia; 20–25° borderline; 25–39° normal; ≥40° overcoverage"],
+   ["Head–neck offset", "<10 mm fits cam morphology"],
+   ["Supra-acetabular fossa", "12 o’clock roof defect; normal variant in up to 10%"]],
+   "33101554", "Shape"),
+  ("Pigmented villonodular synovitis: effusion with synovium that is dark on T1 and T2 from hemosiderin. Synovial chondromatosis can cause an apple-core femoral neck.", "33101554"),
+  ("Joint space on radiographs: 3–5 mm is normal; <2 mm is narrowed.", "26885391"),
+  ("Slipped epiphysis: Klein’s line along the lateral femoral neck does not cross the femoral head on the AP view.", "26885391"),
+ ]),
  ("Impingement and instability", [
   ("Femoroacetabular impingement: cam, pincer or, most often, mixed. Alpha angle >55° is a risk factor, but these shapes occur in up to 25% of asymptomatic people.", "26715128"),
   ("Hip instability (2026 Delphi): use AP pelvis, false-profile and Dunn views, with MRI and CT. Instability can exist without typical radiographic signs.", "41926199"),
@@ -202,6 +219,28 @@ chap("mj-musc", "關節｜肌肉 Muscle", "", [
 ])
 
 chap("mj-rheum", "關節炎 Arthritis", "", [
+ ("Reading: hand MRI, rheumatoid or psoriatic", [
+  T(["Feature", "Rheumatoid arthritis", "Psoriatic arthritis"], [
+   ["Distribution", "Row: wrist, MCP and PIP joints at the same level", "Ray: all joints of one digit; DIP joints"],
+   ["Inflammation", "Mainly inside the joint", "Also around the joint, at entheses and pulleys"],
+   ["Marrow edema", "Localized, near the joint surface", "Extensive; may reach the shaft"],
+   ["Special pattern", "Flexor tenosynovitis around the tendon", "Dactylitis (16–49%)"]],
+   "40341887", "Rheumatoid or psoriatic"),
+  ("DIP disease does not exclude rheumatoid arthritis: it is reported in 12%, more often in older patients with long disease.", "40341887"),
+  ("If MRI is not possible, a dual-energy CT iodine map showed inflammation with sensitivity 0.78 and specificity 0.87.", "40341887"),
+ ]),
+ ("Reading: sacroiliac joint mimics", [
+  T(["Condition", "Clue"], [
+   ["Axial spondyloarthritis", "Edema mostly in the middle of the joint; erosions in 66.7%"],
+   ["Osteitis condensans ilii", "Anterior edema and sclerosis, preserved margins, often after childbirth; erosions in 7.4%"],
+   ["Pregnancy-related change", "Anterior edema; erosion-like lesions in 0–19%"],
+   ["Septic arthritis", "Crosses anatomic borders; periarticular muscle edema is the best clue (odds ratio 32.9)"],
+   ["Normal adolescent", "Symmetric signal with sacral predominance; compare with the iliac crest apophyses"],
+   ["Accessory joint", "13–19% of people; bilateral in half"]],
+   "36769687", "Sacroiliac edema: what else?"),
+  ("Edema alone is weak evidence: 17.2% of healthy people aged ≥30 met the definition of a positive MRI. Deep or intense edema was rare.", "36769687"),
+  ("Protocol: at least four sequences — semicoronal T1, an erosion-sensitive cartilage sequence, and STIR or T2 fat-suppressed in two planes.", "36769687"),
+ ]),
  ("Rheumatoid arthritis and osteoarthritis", [
   ("Rheumatoid arthritis: symmetric polyarthritis; radiographic erosions appear late, so US or MRI is used to show early synovitis.", "28105245"),
   ("Knee osteoarthritis radiograph: joint space narrowing, osteophytes, subchondral sclerosis; graded by Kellgren–Lawrence.", "37969633"),
@@ -333,6 +372,30 @@ chap("mb-soft", "腫瘤｜軟組織腫瘤 Soft-tissue tumors", "", [
 ])
 
 chap("mb-marrow", "腫瘤｜骨轉移、骨髓瘤與骨髓 Metastasis, myeloma and marrow", "", [
+ ("Reading: benign or malignant marrow", [
+  ("Start with T1. Normal red marrow is brighter than disc or muscle; marrow darker than disc needs an explanation and blood tests.", "39544475|29350635"),
+  T(["Sign", "Favors benign", "Favors malignant"], [
+   ["Center of the lesion", "Fat (bull’s-eye sign): specificity 99.5%", "—"],
+   ["T2 or STIR rim", "—", "Bright halo: specificity 99.5% for metastasis"],
+   ["In/out-of-phase signal loss", ">20%", "<20%"],
+   ["Out/in-phase signal ratio", "<0.8", ">0.8"]],
+   "39544475", "Marrow signs"),
+  ("Vertebral collapse: ADC is typically 1.2–2.0 × 10⁻³ mm²/s in osteoporotic fracture and 0.7–1.3 in malignant fracture. The ranges overlap.", "29350635"),
+  ("ADC also overlaps between infection and tumor. Sclerotic metastases are dark on DWI and can be missed there.", "39544475"),
+  T(["Diffuse low T1 marrow", "Clue"], [
+   ["Red marrow reconversion", "Subcutaneous fat stays normal; fat suppression works as expected"],
+   ["Serous atrophy", "Subcutaneous fat is also abnormal; starts in the distal limbs; no enhancement; cachexia"],
+   ["Tumor", "Often focal, rounded and axial; subcutaneous fat is normal"]],
+   "40537517", "Diffuse dark marrow"),
+  ("Serous atrophy is easily mistaken for failed fat suppression: 23% had unnecessary repeat imaging. Bands of alternating signal suggest true fat-suppression failure; add STIR.", "40537517"),
+  ("Look for stress fractures in serous atrophy: 47% had one.", "40537517"),
+  ("Hemangioma: bright on T1 and T2 with thick trabeculae. Aggressive ones can be dark on T1 and involve the whole body, so CT helps.", "29350635"),
+  T(["Modic type", "T1", "T2"], [
+   ["1", "Dark", "Bright"],
+   ["2", "Bright", "Isointense or slightly bright"],
+   ["3", "Dark", "Dark"]],
+   "29350635", "Endplate change"),
+ ]),
  ("Bone metastasis", [
   ("Radiographs need more than 50–70% bone destruction to show a lesion reliably.", "26339464"),
   ("Kidney, thyroid and lung metastases are mainly lytic; prostate metastases are usually sclerotic.", "26339464"),
@@ -394,6 +457,27 @@ chap("mb-inf", "感染｜骨、關節與軟組織 Infection", "", [
 ])
 
 chap("mb-met", "代謝｜骨密度與代謝性骨病 Bone density and metabolic bone disease", "", [
+ ("Reading: do not miss the vertebral fracture", [
+  T(["Grade", "Height loss"], [
+   ["1 mild", "About 20–25%"],
+   ["2 moderate", "25–40%"],
+   ["3 severe", "40% or more"]],
+   "35707752", "Semiquantitative grading"),
+  ("Look at the spine on every study: lateral chest radiograph, CT scout and sagittal reformats, and MRI localizer. CT scout views had sensitivity 98.7% and specificity 99.7%.", "35707752"),
+  ("Write “vertebral fracture” with its grade in the conclusion. Terms such as wedging or endplate concavity may not be understood as osteoporotic fracture.", "35707752"),
+  ("On lateral chest radiographs, 41% of radiologists who saw a fracture left it out of the summary.", "35707752"),
+  ("Benign fracture: linear low T1 signal. STIR helps separate it from a malignant fracture.", "35707752"),
+  ("DXA can be falsely high with osteophytes, spinal deformity and aortic calcification. Quantitative CT fracture risk: 110–80 mg/cm³ mild, 80–50 moderate, <50 severe.", "29350648"),
+ ]),
+ ("Reading: radiographic clues to metabolic disease", [
+  T(["Disease", "Clues"], [
+   ["Primary hyperparathyroidism", "Subperiosteal resorption, salt-and-pepper skull, brown tumor, chondrocalcinosis"],
+   ["Osteomalacia", "Fuzzy bone density; pseudofractures of the pelvis, scapula and ribs"],
+   ["Rickets", "Wide physes, splayed irregular metaphyses, bowing"],
+   ["Renal osteodystrophy", "Mix of hyperparathyroidism, osteomalacia and osteoporosis"]],
+   "28685007", "Radiographic signs"),
+  ("Subchondral resorption at the sacroiliac joint can mimic sacroiliitis. Hand radiographs are sensitive for subperiosteal resorption.", "28685007"),
+ ]),
  ("Bone densitometry (ISCD 2023)", [
   ("Osteoporosis: T-score ≤ −2.5 at the lumbar spine, total hip or femoral neck, in postmenopausal women and men aged ≥50 years.", "W_iscd"),
   ("Premenopausal women and men <50 years: use the Z-score. A Z-score ≤ −2.0 is below the expected range for age.", "W_iscd"),
@@ -461,6 +545,23 @@ chap("mb-onec", "骨壞死與壓力性骨傷 Osteonecrosis and stress injury", "
 ])
 
 chap("mt-fx", "外傷｜骨折 Fractures", "", [
+ ("Reading: pelvic ring fracture on CT", [
+  ("First separate a ring fracture from an acetabular or avulsion fracture. Then name the force direction.", "35204475"),
+  T(["Force (share)", "Look for", "Associated injury"], [
+   ["Lateral compression (50–70%)", "Sacral compression on the impact side and transverse pubic ramus fractures", "Bladder rupture, sacral nerve injury"],
+   ["Anteroposterior (20–30%)", "Open book: symphysis gap >1 cm", "Pelvic ligament injury, instability above 2.5 cm"],
+   ["Vertical shear (14%)", "Hemipelvis shifted upward; L5 transverse process avulsion", "Iliolumbar ligament rupture"]],
+   "35204475", "Young–Burgess"),
+  T(["Anteroposterior grade", "Symphysis", "Sacroiliac joint"], [
+   ["1", "<2.5 cm", "—"],
+   ["2", ">2.5 cm", "Anterior widening"],
+   ["3", ">2.5 cm", "Anterior and posterior widening"]],
+   "35204475", "Open-book grades"),
+  ("Sacral fracture reaching the central canal (Denis zone III): neurologic injury in 56%.", "35204475"),
+  ("Bleeding is venous in 80–90% and arterial in 10–20%. Use multiphasic CT to tell them apart, because treatment differs.", "35204475"),
+  ("Extraperitoneal bladder rupture is the common type (80–90%). CT cystography shows contrast in the perivesical space.", "35204475"),
+  ("FAST ultrasound has low sensitivity for retroperitoneal hemorrhage.", "35204475"),
+ ]),
  ("Pelvis and hip", [
   ("Pelvic ring fractures (Young–Burgess): lateral compression 50–70%, anteroposterior compression 20–30%, vertical shear about 14%.", "35204475"),
   ("Arterial pelvic bleeding: aorta-dense extravasation that enlarges on later phases. A CT blush has 80–90% sensitivity; early embolization has high success.", "35204475 | 30225676"),
@@ -543,6 +644,19 @@ chap("mt-arth", "術後｜人工關節 Arthroplasty", "", [
 ])
 
 chap("mt-inj", "介入｜注射、栓塞與消融 Injection, embolization and ablation", "", [
+ ("Reading: biopsy planning and post-injection imaging", [
+  ("Biopsy the lytic part when a lesion is mixed. Accuracy is lower in sclerotic bone.", "35912278"),
+  ("Choose the shortest path through normal bone, away from vessels and nerves, and along a track that later surgery can resect.", "35912278"),
+  ("Accuracy: 77–94% for bone lesions and 76–97% for core biopsy of soft-tissue tumors. Seeding along the track is rare (<0.01%).", "35912278"),
+  ("Safe values for biopsy: INR <1.5 and platelets >50,000.", "35912278"),
+  T(["After a joint injection", "Think of"], [
+   ["Pain in the first days", "Post-injection pain: the most common complication (up to 58% of recorded complications)"],
+   ["Large effusion, synovitis, marrow and soft-tissue edema", "Septic arthritis; aspirate"],
+   ["Similar picture, less destructive", "Sterile chemical synovitis or acute CPPD arthritis; imaging may not separate them from infection"],
+   ["Rapid joint destruction", "Accelerated arthropathy after steroid"],
+   ["New acute pain in a weight-bearing joint", "Subchondral insufficiency fracture; may be occult on radiographs"]],
+   "35622087", "Post-injection MRI"),
+ ]),
  ("Steroid injection (ASRA guideline)", [
   ("Ultrasound guidance improves accuracy and reduces procedural pain. Relief lasts from a few weeks to a few months.", "40015722"),
   T(["Site", "Triamcinolone dose"], [
@@ -566,6 +680,16 @@ chap("mt-inj", "介入｜注射、栓塞與消融 Injection, embolization and ab
 ])
 
 chap("mt-ai", "技術｜骨骼肌肉 AI Musculoskeletal AI", "", [
+ ("Reading with AI: where it helps", [
+  ("Use AI as a second pair of eyes. The radiologist still makes the diagnosis.", "41357265"),
+  T(["Use", "What it offers"], [
+   ["MRI reconstruction", "Scan time reduced by up to 53% without loss of diagnostic quality"],
+   ["Fracture and meniscal tear detection", "Support for sensitivity and less variation between readers"],
+   ["Opportunistic screening", "Osteoporosis found on CT or radiographs done for other reasons"],
+   ["Large language models", "Draft impressions and patient-friendly reports"]],
+   "41357265", "Practical uses"),
+  ("Triage tools can bring urgent cases forward. Liability and local rules still need to be clear before use.", "41357265"),
+ ]),
  ("Fracture detection", [
   T(["Study", "Sensitivity"], [
    ["Femoral neck, radiograph-negative or indeterminate", "AI 94.7%; radiologists 86.2%; emergency physicians 68.8%"],
@@ -582,6 +706,31 @@ chap("mt-ai", "技術｜骨骼肌肉 AI Musculoskeletal AI", "", [
 ])
 
 chap("mt-ped", "兒童骨骼肌肉 Pediatric musculoskeletal", "", [
+ ("Reading: bone and joint infection in children", [
+  T(["Finding", "Meaning"], [
+   ["Metaphyseal or metaphyseal-equivalent edema", "Typical site of hematogenous osteomyelitis; include the triradiate cartilage, ischiopubic synchondrosis and sacroiliac joints"],
+   ["Rim enhancement with restricted diffusion", "Abscess; phlegmon and cellulitis lack this pattern"],
+   ["Deep fascia ≥3 mm, no enhancement, ≥3 compartments", "Suspect necrotizing fasciitis"],
+   ["Patchy, streaky muscle signal", "Viral myositis rather than pyomyositis"]],
+   "41838106", "Infection signs"),
+  T(["Hip", "Transient synovitis", "Septic arthritis"], [
+   ["Other hip", "Often a silent effusion", "Almost always one side only"],
+   ["Bone marrow", "Normal", "Signal change or erosion"],
+   ["Soft tissue", "Less often abnormal", "More often abnormal signal and enhancement"]],
+   "41838106", "Irritable hip"),
+  ("Both show synovial thickening and enhancement, and MRI cannot exclude a septic joint. CRP ≥20 mg/L is the strongest predictor of septic arthritis; aspirate when in doubt.", "41838106"),
+  ("If contrast cannot be given, include DWI.", "41838106"),
+  ("Infection mimics: chronic nonbacterial osteomyelitis (multifocal, symmetric), leukemia (diffuse, confluent, no soft-tissue change), metastasis (enhancing mass).", "41838106"),
+ ]),
+ ("Reading: when ultrasound can replace radiographs", [
+  T(["Site", "Ultrasound"], [
+   ["Distal forearm", "Sensitivity 94–96%, specificity 92–97%"],
+   ["Unclear site", "Sensitivity 93.2%, specificity 99.5% in 653 children"],
+   ["Elbow", "No joint effusion: further radiographs can be avoided in up to 48%"]],
+   "36766642", "Fracture ultrasound"),
+  ("Do not radiograph the other side for routine comparison. Never skip the second plane when there is pain and swelling without deformity.", "36766642"),
+  ("After a growth plate injury with later deformity, use MRI to look for a bony bridge.", "36766642"),
+ ]),
  ("Developmental hip dysplasia", [
   ("Graf hip US: α angle >60° normal; femoral head coverage >58% normal, <33% abnormal.", "30996739"),
   ("The femoral head ossifies at 2–8 months, making US less reliable; then use the acetabular index on radiographs.", "30996739"),

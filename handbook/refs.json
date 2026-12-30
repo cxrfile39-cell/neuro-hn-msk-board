@@ -377,12 +377,12 @@
   "pmc": "PMC13578488",
   "lv": "摘要"
  },
- "40975101": {
-  "t": "Diagnosis of multiple sclerosis: 2024 revisions of the McDonald criteria",
-  "s": "Montalban et al. Lancet Neurol 2025;24:850-865",
-  "doi": "10.1016/S1474-4422(25)00270-4",
-  "pmc": "",
-  "lv": "摘要"
+ "28004274": {
+  "t": "Imaging biomarkers of dementia: recommended visual rating scales with teaching cases",
+  "s": "Wahlund LO et al. Insights Imaging 2017;8:79-90",
+  "doi": "10.1007/s13244-016-0521-6",
+  "pmc": "PMC5265189",
+  "lv": "全文節錄"
  },
  "27833399": {
   "t": "Structural MR Imaging in the Diagnosis of Alzheimer's Disease and Other Neurodegenerative Dementia: Current Imaging Approach and Future Perspectives",
@@ -390,6 +390,13 @@
   "doi": "10.3348/kjr.2016.17.6.827",
   "pmc": "PMC5102911",
   "lv": "全文"
+ },
+ "40975101": {
+  "t": "Diagnosis of multiple sclerosis: 2024 revisions of the McDonald criteria",
+  "s": "Montalban et al. Lancet Neurol 2025;24:850-865",
+  "doi": "10.1016/S1474-4422(25)00270-4",
+  "pmc": "",
+  "lv": "摘要"
  },
  "36645560": {
   "t": "Multimodality imaging of neurodegenerative disorders with a focus on multiparametric magnetic resonance and molecular imaging",
@@ -432,6 +439,13 @@
   "doi": "10.1002/dad2.70296",
   "pmc": "PMC12960062",
   "lv": "摘要"
+ },
+ "36170753": {
+  "t": "From pathology to MRI and back: Clinically relevant biomarkers of multiple sclerosis lesions",
+  "s": "Kolb H et al. Neuroimage Clin 2022;36:103194",
+  "doi": "10.1016/j.nicl.2022.103194",
+  "pmc": "PMC9668624",
+  "lv": "全文節錄"
  },
  "40773034": {
   "t": "Characteristics of MRI lesions in AQP4 antibody-positive NMOSD, MOGAD, and multiple sclerosis: a systematic review and meta-analysis",
@@ -496,6 +510,20 @@
   "pmc": "PMC10885080",
   "lv": "全文"
  },
+ "33809843": {
+  "t": "The Most Common Lesions Detected by Neuroimaging as Causes of Epilepsy",
+  "s": "Adamczyk B et al. Medicina (Kaunas) 2021;57",
+  "doi": "10.3390/medicina57030294",
+  "pmc": "PMC8004256",
+  "lv": "全文節錄"
+ },
+ "30862078": {
+  "t": "Morphological and Advanced Imaging of Epilepsy: Beyond the Basics",
+  "s": "Fitsiori A et al. Children (Basel) 2019;6",
+  "doi": "10.3390/children6030043",
+  "pmc": "PMC6462967",
+  "lv": "全文節錄"
+ },
  "26375569": {
   "t": "Partial epilepsy: A pictorial review of 3 TESLA magnetic resonance imaging features",
   "s": "Abud et al. Clinics (Sao Paulo) 2015;70:654-61",
@@ -531,12 +559,26 @@
   "pmc": "PMC13865646",
   "lv": "全文"
  },
+ "35454009": {
+  "t": "MR Imaging of Pediatric Brain Tumors",
+  "s": "Jaju A et al. Diagnostics (Basel) 2022;12",
+  "doi": "10.3390/diagnostics12040961",
+  "pmc": "PMC9029699",
+  "lv": "全文節錄"
+ },
  "35328199": {
   "t": "Magnetic Resonance Imaging in (Near-)Term Infants with Hypoxic-Ischemic Encephalopathy",
   "s": "Parmentier et al. Diagnostics (Basel) 2022;12:",
   "doi": "10.3390/diagnostics12030645",
   "pmc": "PMC8947468",
   "lv": "全文"
+ },
+ "33535601": {
+  "t": "Shaken Baby Syndrome: Magnetic Resonance Imaging Features in Abusive Head Trauma",
+  "s": "Cartocci G et al. Brain Sci 2021;11",
+  "doi": "10.3390/brainsci11020179",
+  "pmc": "PMC7912837",
+  "lv": "全文節錄"
  },
  "34012859": {
   "t": "Cranial ultrasound for beginners",
@@ -713,18 +755,25 @@
   "pmc": "",
   "lv": "摘要"
  },
- "37238936": {
-  "t": "Imaging Markers for Normal Pressure Hydrocephalus: An Overview",
-  "s": "Pyrgelis et al. Biomedicines 2023;11:",
-  "doi": "10.3390/biomedicines11051265",
-  "pmc": "PMC10215615",
-  "lv": "全文"
- },
  "39801664": {
   "t": "Idiopathic intracranial hypertension: Imaging and clinical fundamentals",
   "s": "Arkoudis et al. World J Radiol 2024;16:722-748",
   "doi": "10.4329/wjr.v16.i12.722",
   "pmc": "PMC11718525",
+  "lv": "全文"
+ },
+ "38106851": {
+  "t": "Spontaneous Intracranial Hypotension: A Review of Neuroimaging and Current Concepts",
+  "s": "Goddu Govindappa SK et al. Indian J Radiol Imaging 2024;34:128-138",
+  "doi": "10.1055/s-0043-1774301",
+  "pmc": "PMC10723964",
+  "lv": "全文節錄"
+ },
+ "37238936": {
+  "t": "Imaging Markers for Normal Pressure Hydrocephalus: An Overview",
+  "s": "Pyrgelis et al. Biomedicines 2023;11:",
+  "doi": "10.3390/biomedicines11051265",
+  "pmc": "PMC10215615",
   "lv": "全文"
  },
  "31551919": {
@@ -769,18 +818,18 @@
   "pmc": "PMC7048504",
   "lv": "摘要"
  },
- "26607650": {
-  "t": "MDCT imaging of traumatic brain injury",
-  "s": "Lolli et al. Br J Radiol 2016;89:20150849",
-  "doi": "10.1259/bjr.20150849",
-  "pmc": "PMC4985461",
-  "lv": "全文"
- },
  "30577545": {
   "t": "Neuroimaging of Traumatic Brain Injury",
   "s": "Douglas et al. Med Sci (Basel) 2018;7:",
   "doi": "10.3390/medsci7010002",
   "pmc": "PMC6358760",
+  "lv": "全文"
+ },
+ "26607650": {
+  "t": "MDCT imaging of traumatic brain injury",
+  "s": "Lolli et al. Br J Radiol 2016;89:20150849",
+  "doi": "10.1259/bjr.20150849",
+  "pmc": "PMC4985461",
   "lv": "全文"
  },
  "43145426": {
@@ -867,6 +916,20 @@
   "pmc": "PMC13738328",
   "lv": "摘要"
  },
+ "27815845": {
+  "t": "The craniocervical junction: embryology, anatomy, biomechanics and imaging in blunt trauma",
+  "s": "Offiah et al. Insights Imaging 2017;8:29-47",
+  "doi": "10.1007/s13244-016-0530-5",
+  "pmc": "PMC5265194",
+  "lv": "全文"
+ },
+ "40963995": {
+  "t": "Spine Trauma Classifications: Historical, Current, and Emerging Perspectives for Radiologists",
+  "s": "Nandolia K et al. Indian J Radiol Imaging 2025;35:529-539",
+  "doi": "10.1055/s-0045-1805025",
+  "pmc": "PMC12440593",
+  "lv": "全文節錄"
+ },
  "40409895": {
   "t": "ACR Appropriateness Criteria® Acute Spinal Trauma: 2024 Update",
   "s": "Expert Panel on Neurological Imaging et al. J Am Coll Radiol 2025;22:S48-S66",
@@ -887,13 +950,6 @@
   "doi": "10.1007/s00068-026-03088-6",
   "pmc": "PMC13272246",
   "lv": "摘要"
- },
- "27815845": {
-  "t": "The craniocervical junction: embryology, anatomy, biomechanics and imaging in blunt trauma",
-  "s": "Offiah et al. Insights Imaging 2017;8:29-47",
-  "doi": "10.1007/s13244-016-0530-5",
-  "pmc": "PMC5265194",
-  "lv": "全文"
  },
  "24338595": {
   "t": "MDCT and MRI evaluation of cervical spine trauma",
@@ -1105,6 +1161,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "43146265": {
+  "t": "Advances in multimodal imaging for endovascular therapy in acute ischemic stroke: a narrative review of pre- and post-endovascular therapy assessment",
+  "s": "Miao J et al. Quant Imaging Med Surg 2026;16:975",
+  "doi": "10.21037/qims-2026-1481",
+  "pmc": "PMC13840629",
+  "lv": "全文節錄"
+ },
+ "33117268": {
+  "t": "The Role of Dual Energy CT in Evaluating Hemorrhagic Complications at Different Stages After Thrombectomy",
+  "s": "Liu K et al. Front Neurol 2020;11:583411",
+  "doi": "10.3389/fneur.2020.583411",
+  "pmc": "PMC7575741",
+  "lv": "全文節錄"
+ },
  "42485024": {
   "t": "Mechanical Thrombectomy in Ischemic Stroke With a Medium or Distal Arterial Occlusion: The DISCOUNT Randomized Clinical Trial",
   "s": "Clarençon F et al. JAMA 2026;336:755-764",
@@ -1189,6 +1259,13 @@
   "pmc": "PMC13727248",
   "lv": "摘要"
  },
+ "35242823": {
+  "t": "Imaging Modalities for Intracranial Aneurysm: More Than Meets the Eye",
+  "s": "Maupu C et al. Front Cardiovasc Med 2022;9:793072",
+  "doi": "10.3389/fcvm.2022.793072",
+  "pmc": "PMC8885801",
+  "lv": "全文節錄"
+ },
  "43212077": {
   "t": "Management of unruptured cerebral aneurysms: a report of the SNIS standards and guidelines committee, endorsed by ANZSNR and ESMINT",
   "s": "Prestigiacomo et al. J Neurointerv Surg 2026;:",
@@ -1266,6 +1343,13 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "38725642": {
+  "t": "Advances in chronic subdural hematoma and membrane imaging",
+  "s": "Chen H et al. Front Neurol 2024;15:1366238",
+  "doi": "10.3389/fneur.2024.1366238",
+  "pmc": "PMC11079242",
+  "lv": "全文節錄"
+ },
  "42097871": {
   "t": "Middle meningeal artery as a pathway to innovative treatments: ARISE III consensus recommendations",
   "s": "Samaniego EA et al. J Neurointerv Surg 2026",
@@ -1307,6 +1391,13 @@
   "doi": "10.1148/radiol.251746",
   "pmc": "",
   "lv": "摘要"
+ },
+ "35943687": {
+  "t": "Current status and challenges of percutaneous vertebroplasty (PVP)",
+  "s": "Noguchi T et al. Jpn J Radiol 2023;41:1-13",
+  "doi": "10.1007/s11604-022-01322-w",
+  "pmc": "PMC9813159",
+  "lv": "全文節錄"
  },
  "41184540": {
   "t": "ESR Essentials: Vertebral augmentation for osteoporotic fractures-practice recommendations by the Cardiovascular and Interventional Radiological Society of Europe",
@@ -1385,6 +1476,13 @@
   "pmc": "PMC12712113",
   "lv": "全文節錄"
  },
+ "40214770": {
+  "t": "Pre-treatment and post-treatment nasopharyngeal carcinoma imaging: imaging updates, pearls and pitfalls",
+  "s": "Li KY et al. Neuroradiology 2025;67:1023-1047",
+  "doi": "10.1007/s00234-025-03596-z",
+  "pmc": "PMC12041163",
+  "lv": "全文節錄"
+ },
  "21161030": {
   "t": "Magnetic resonance imaging staging of nasopharyngeal carcinoma in the head and neck",
   "s": "King et al. World J Radiol 2010;2:159-65",
@@ -1405,6 +1503,20 @@
   "doi": "10.1007/s11547-025-01982-4",
   "pmc": "PMC12185612",
   "lv": "摘要"
+ },
+ "38893224": {
+  "t": "MRI for Differentiation between HPV-Positive and HPV-Negative Oropharyngeal Squamous Cell Carcinoma: A Systematic Review",
+  "s": "Chen LL et al. Cancers (Basel) 2024;16",
+  "doi": "10.3390/cancers16112105",
+  "pmc": "PMC11171338",
+  "lv": "全文節錄"
+ },
+ "38273911": {
+  "t": "Accuracy of magnetic resonance imaging in the assessment of depth of invasion in tongue carcinoma: A systematic review and meta-analysis",
+  "s": "Vijayalakshmi KR et al. Natl J Maxillofac Surg 2023;14:341-353",
+  "doi": "10.4103/njms.njms_174_22",
+  "pmc": "PMC10806321",
+  "lv": "全文節錄"
  },
  "34455992": {
   "t": "Advances in Imaging for HPV-Related Oropharyngeal Cancer: Applications to Radiation Oncology",
@@ -1510,6 +1622,13 @@
   "doi": "10.1002/ohn.70102",
   "pmc": "PMC12948399",
   "lv": "摘要"
+ },
+ "25210280": {
+  "t": "Post-treatment appearances, pitfalls, and patterns of failure in head and neck cancer on FDG PET/CT imaging",
+  "s": "Purandare NC et al. Indian J Nucl Med 2014;29:151-7",
+  "doi": "10.4103/0972-3919.136564",
+  "pmc": "PMC4157188",
+  "lv": "全文節錄"
  },
  "41519917": {
   "t": "NI-RADS in posttreatment head and neck cancer surveillance: a framework for standardized imaging with clinical impact",
@@ -1889,6 +2008,20 @@
   "pmc": "PMC11316686",
   "lv": "全文"
  },
+ "33660459": {
+  "t": "2020 Imaging Guidelines for Thyroid Nodules and Differentiated Thyroid Cancer: Korean Society of Thyroid Radiology",
+  "s": "Lee JY et al. Korean J Radiol 2021;22:840-860",
+  "doi": "10.3348/kjr.2020.0578",
+  "pmc": "PMC8076832",
+  "lv": "全文節錄"
+ },
+ "40140733": {
+  "t": "Ultrasound Imaging Criteria and Protocols for Active Surveillance of Low-Risk Thyroid Cancer: A Review of International Consensus Guidelines",
+  "s": "Lee JY et al. Endocrinol Metab (Seoul) 2025;40:185-194",
+  "doi": "10.3803/EnM.2024.2319",
+  "pmc": "PMC12061737",
+  "lv": "全文節錄"
+ },
  "41791888": {
   "t": "Active Surveillance for Locoregional Recurrent Differentiated Thyroid Cancer: A Systematic Review and Meta-Analysis",
   "s": "Lim H et al. Thyroid 2026;36:121-132",
@@ -2141,6 +2274,20 @@
   "pmc": "PMC6447645",
   "lv": "全文"
  },
+ "33101554": {
+  "t": "Magnetic resonance imaging of the hip: anatomy and pathology",
+  "s": "Mak MS et al. Pol J Radiol 2020;85:e489-e508",
+  "doi": "10.5114/pjr.2020.99414",
+  "pmc": "PMC7571513",
+  "lv": "全文節錄"
+ },
+ "26885391": {
+  "t": "Imaging of Hip Pain: From Radiography to Cross-Sectional Imaging Techniques",
+  "s": "Ruiz Santiago F et al. Radiol Res Pract 2016;2016:6369237",
+  "doi": "10.1155/2016/6369237",
+  "pmc": "PMC4738697",
+  "lv": "全文節錄"
+ },
  "26715128": {
   "t": "MRI for the preoperative evaluation of femoroacetabular impingement",
   "s": "Li et al. Insights Imaging 2016;7:187-98",
@@ -2336,6 +2483,20 @@
   "doi": "10.1016/j.jacr.2026.02.007",
   "pmc": "",
   "lv": "摘要"
+ },
+ "40341887": {
+  "t": "Imaging of Peripheral Arthritis: Special Focus on Differences in Inflammatory Lesions Between Rheumatoid Arthritis and Psoriatic Arthritis",
+  "s": "Fukuda T et al. Korean J Radiol 2025;26:569-580",
+  "doi": "10.3348/kjr.2025.0036",
+  "pmc": "PMC12123072",
+  "lv": "全文節錄"
+ },
+ "36769687": {
+  "t": "Diagnostics of Sacroiliac Joint Differentials to Axial Spondyloarthritis Changes by Magnetic Resonance Imaging",
+  "s": "Jurik AG. J Clin Med 2023;12",
+  "doi": "10.3390/jcm12031039",
+  "pmc": "PMC9917960",
+  "lv": "全文節錄"
  },
  "28105245": {
   "t": "Rheumatoid Arthritis Revisited - Advanced Imaging Review",
@@ -2547,6 +2708,27 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "39544475": {
+  "t": "Bone marrow magnetic resonance imaging (MRI): morphological and functional features from reconversion to infiltration",
+  "s": "Vilanova C et al. Quant Imaging Med Surg 2024;14:7969-7982",
+  "doi": "10.21037/qims-23-1678",
+  "pmc": "PMC11558494",
+  "lv": "全文節錄"
+ },
+ "29350635": {
+  "t": "Magnetic Resonance Imaging correlates of benign and malignant alterations of the spinal bone marrow",
+  "s": "Caranci F et al. Acta Biomed 2018;89:18-33",
+  "doi": "10.23750/abm.v89i1-S.7008",
+  "pmc": "PMC6179071",
+  "lv": "全文節錄"
+ },
+ "40537517": {
+  "t": "Recognising serous atrophy of bone marrow: a review of imaging findings",
+  "s": "Toma T et al. Skeletal Radiol 2025;54:2597-2606",
+  "doi": "10.1007/s00256-025-04963-w",
+  "pmc": "PMC12552353",
+  "lv": "全文節錄"
+ },
  "26339464": {
   "t": "Imaging of bone metastasis: An update",
   "s": "O'Sullivan et al. World J Radiol 2015;7:202-11",
@@ -2645,6 +2827,27 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "35707752": {
+  "t": "Opportunistic diagnosis of osteoporotic vertebral fractures on standard imaging performed for alternative indications",
+  "s": "Davy SW et al. BJR Open 2021;3:20210053",
+  "doi": "10.1259/bjro.20210053",
+  "pmc": "PMC9185849",
+  "lv": "全文節錄"
+ },
+ "29350648": {
+  "t": "Imaging of metabolic bone disease",
+  "s": "Mattera M et al. Acta Biomed 2018;89:197-207",
+  "doi": "10.23750/abm.v89i1-S.7023",
+  "pmc": "PMC6179066",
+  "lv": "全文節錄"
+ },
+ "28685007": {
+  "t": "Utility of Plain Radiographs in Metabolic Bone Disease - A Case-Based Pictorial Review from a Tertiary Centre",
+  "s": "Panwar et al. Pol J Radiol 2017;82:333-344",
+  "doi": "10.12659/PJR.901601",
+  "pmc": "PMC5495117",
+  "lv": "全文"
+ },
  "41338753": {
   "t": "Making VFA Part of Standard Clinical DXA Assessment for Osteoporosis Care: Recommendations From the International Working Group on DXA Best Practices",
   "s": "Lems WF et al. Mayo Clin Proc 2025;100:2186-2205",
@@ -2672,13 +2875,6 @@
   "doi": "10.1016/j.afos.2025.11.001",
   "pmc": "PMC12766619",
   "lv": "摘要"
- },
- "28685007": {
-  "t": "Utility of Plain Radiographs in Metabolic Bone Disease - A Case-Based Pictorial Review from a Tertiary Centre",
-  "s": "Panwar et al. Pol J Radiol 2017;82:333-344",
-  "doi": "10.12659/PJR.901601",
-  "pmc": "PMC5495117",
-  "lv": "全文"
  },
  "30803025": {
   "t": "Diagnosis and Management of Paget's Disease of Bone in Adults: A Clinical Guideline",
@@ -2848,6 +3044,20 @@
   "pmc": "",
   "lv": "摘要"
  },
+ "35912278": {
+  "t": "Percutaneous Image-guided Needle Biopsy of Musculoskeletal Tumors: Technical Tips",
+  "s": "Hasegawa T et al. Interv Radiol (Higashimatsuyama) 2021;6:75-82",
+  "doi": "10.22575/interventionalradiology.2020-0030",
+  "pmc": "PMC9327433",
+  "lv": "全文節錄"
+ },
+ "35622087": {
+  "t": "Complications in image-guided musculoskeletal injections",
+  "s": "Hynes JP et al. Skeletal Radiol 2022;51:2097-2104",
+  "doi": "10.1007/s00256-022-04076-8",
+  "pmc": "PMC9463191",
+  "lv": "全文節錄"
+ },
  "40015722": {
   "t": "Use and safety of corticosteroid injections in joints and musculoskeletal soft tissue: guidelines from the American Society of Regional Anesthesia and Pain Medicine, the American Academy of Pain Medicine, the American Society of Interventional Pain Physicians, and the International Pain and Spine Intervention Society",
   "s": "Benzon HT et al. Reg Anesth Pain Med 2026;51:746-773",
@@ -2890,6 +3100,13 @@
   "pmc": "PMC13057040",
   "lv": "摘要"
  },
+ "41357265": {
+  "t": "Artificial intelligence in musculoskeletal radiology: practical aspects and latest perspectives",
+  "s": "Tordjman M et al. BJR Open 2025;7:tzaf029",
+  "doi": "10.1093/bjro/tzaf029",
+  "pmc": "PMC12681254",
+  "lv": "全文節錄"
+ },
  "42708850": {
   "t": "Improving Recognition Performance and Reader Efficiency for Femoral-Neck Fracture Detection on Pelvic or Hip Radiographs Using Artificial Intelligence",
   "s": "Lin XX et al. Radiology 2026;320:e253931",
@@ -2924,6 +3141,20 @@
   "doi": "10.1007/s00256-026-05441-7",
   "pmc": "",
   "lv": "摘要"
+ },
+ "41838106": {
+  "t": "Imaging of acute musculoskeletal infections in children and their differential diagnoses",
+  "s": "McLuckey MN et al. Pediatr Radiol 2026;56:1018-1032",
+  "doi": "10.1007/s00247-026-06564-8",
+  "pmc": "PMC13135002",
+  "lv": "全文節錄"
+ },
+ "36766642": {
+  "t": "Rational Usage of Fracture Imaging in Children and Adolescents",
+  "s": "Kraus R et al. Diagnostics (Basel) 2023;13",
+  "doi": "10.3390/diagnostics13030538",
+  "pmc": "PMC9914862",
+  "lv": "全文節錄"
  },
  "30996739": {
   "t": "Correlation between ultrasonic and radiographic imaging of developmental dysplasia of the hip",

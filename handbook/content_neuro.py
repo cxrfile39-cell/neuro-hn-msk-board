@@ -216,6 +216,25 @@ chap("nb-tumor", "腦｜腦腫瘤與治療後 Brain tumors and post-treatment im
 ])
 
 chap("nb-dem", "腦｜失智與退化 Dementia and neurodegeneration", "", [
+ ("Reading: structured dementia report", [
+  ("Rate atrophy and white matter disease with validated visual scales, then judge whether the result is abnormal for age. The same scales can be used on CT.", "28004274"),
+  T(["Look at", "Scale", "How to read it"], [
+   ["Medial temporal lobe", "MTA 0–4", "MTA 2 is abnormal below 70 years; MTA 3 is abnormal below 80 years"],
+   ["White matter", "Fazekas 0–3, axial T2 or FLAIR", "Pons and cerebellum are not scored, but mention lesions there. Thin caps and bands around the ventricles are normal"],
+   ["Parietal lobe and precuneus", "Koedam", "Useful in early Alzheimer disease with little medial temporal atrophy"],
+   ["Third ventricle", "Width", ">10 mm is abnormal at any age"]],
+   "28004274", "Visual scales"),
+  T(["Finding", "Suggests"], [
+   ["Midbrain atrophy", "Progressive supranuclear palsy"],
+   ["Asymmetric frontoparietal and basal ganglia atrophy", "Corticobasal degeneration"],
+   ["Ventricles large out of proportion to brain atrophy", "Normal pressure hydrocephalus"],
+   ["Cortical and basal ganglia hyperintensity on DWI", "Creutzfeldt-Jakob disease"]],
+   "27833399", "Pattern to diagnosis"),
+  ("Lacune: 3–15 mm, CSF-like center with a FLAIR-bright rim. An enlarged perivascular space is usually <3 mm and sits in the lower basal ganglia.", "27833399"),
+  ("Microbleeds: deep location suggests hypertensive arteriopathy, lobar location suggests cerebral amyloid angiopathy. Cortical superficial siderosis also points to amyloid angiopathy.", "28004274"),
+  ("Microbleed mimics: calcification, cavernous malformation, vessels in cross-section, hemorrhagic metastasis and diffuse axonal injury.", "27833399"),
+  ("Medial temporal atrophy is not specific: it also occurs in Lewy body and frontotemporal dementia. Vascular dementia is unlikely without ischemic change, strategic infarct or microbleeds.", "28004274"),
+ ]),
  ("MRI signs", [
   ("McDonald 2024: optic nerve becomes the fifth location; central vein sign and paramagnetic rim lesions can support diagnosis.", "40975101"),
   ("Dementia MRI: first exclude focal lesions and hydrocephalus, then medial temporal atrophy, then white matter disease and microbleeds, then atrophy pattern.", "27833399"),
@@ -254,6 +273,16 @@ chap("nb-dem", "腦｜失智與退化 Dementia and neurodegeneration", "", [
 ])
 
 chap("nb-ms", "腦｜脫髓鞘與白質 Demyelination and white matter", "", [
+ ("Reading: central vein and paramagnetic rim", [
+  T(["Sign", "Appearance", "Meaning"], [
+   ["Central vein sign", "Dark vein inside a white matter lesion on T2*; easiest on FLAIR* (FLAIR combined with T2*) at 3 T", "Perivenular demyelination; helps when the presentation is atypical for MS"],
+   ["Paramagnetic rim lesion", "Dark rim on phase images around an isointense or slightly dark core", "Chronic active (smoldering) lesion with iron-laden inflammatory cells at the edge"]],
+   "36170753", "Susceptibility signs"),
+  ("Shortcut for the central vein sign: look for three positive lesions on FLAIR*. This simplified method had excellent specificity.", "36170753"),
+  ("At least one rim lesion is found in about 50% of relapsing-remitting and about 60% of progressive patients. Combining rim lesions with the central vein sign gave specificity above 90% in early disease.", "36170753"),
+  ("A rim that persists about 3 months after lesion onset predicts poor remyelination.", "36170753"),
+  ("Cortical lesions are seen best at 7 T and very rarely enhance.", "36170753"),
+ ]),
  ("MS, NMOSD and MOGAD at a glance", [
   T(["Disease", "MRI clues"], [
    ["MS", "Dawson’s fingers; subcortical white matter and U-fiber lesions; unilateral optic nerve; peripheral or posterior cord"],
@@ -286,6 +315,26 @@ chap("nb-ms", "腦｜脫髓鞘與白質 Demyelination and white matter", "", [
 ])
 
 chap("nb-epi", "腦｜癲癇與皮質發育 Epilepsy and cortical malformation", "", [
+ ("Reading: search pattern for the epileptogenic lesion", [
+  ("T2* or SWI shows calcification and hemosiderin and raises sensitivity for small lesions such as cavernous malformations.", "33809843 30862078"),
+  T(["Lesion", "Key MRI signs"], [
+   ["Hippocampal sclerosis", "Small hippocampus, bright on T2/FLAIR"],
+   ["Focal cortical dysplasia type II", "Thick cortex, blurred gray–white interface, subcortical T2/FLAIR signal, sometimes a transmantle sign"],
+   ["Focal cortical dysplasia type I", "Subtle and often hard to detect"],
+   ["Schizencephaly", "Cleft lined by gray matter; a porencephalic cleft is not"],
+   ["Cavernous malformation", "Salt-and-pepper center, hemosiderin ring, blooming on SWI"],
+   ["Perinatal or old injury", "Volume loss with gliosis"]],
+   "30862078", "Lesion table"),
+  T(["Lesion", "Key MRI signs"], [
+   ["DNET", "Well defined, dark T1, bright T2; internal septation and a FLAIR ring sign"],
+   ["Hypothalamic hamartoma", "Low T1, high T2, no enhancement"],
+   ["Rasmussen encephalitis", "One hemisphere: early swelling and T2/FLAIR signal, later atrophy"]],
+   "33809843", "Tumor and inflammatory causes"),
+  ("Pitfall: hippocampal sclerosis can come with a blurred, T2-bright anterior temporal lobe. This was seen in 32–66% of adults and can be miscalled dysplasia.", "30862078"),
+  ("Pitfall: before about 6 months of age, dysplasia can look dark on T2 at the gray–white junction, and the transmantle sign is usually absent.", "30862078"),
+  ("Use 3D FLAIR with thin slices, but add a 2D FLAIR optimized for contrast when a small dysplasia is suspected.", "30862078"),
+  ("MRI-negative temporal lobe epilepsy: compare the amygdalae. An enlarged amygdala may be a clue.", "33809843"),
+ ]),
  ("Epilepsy MRI", [
   ("Use coronal sequences perpendicular to the long axis of the hippocampus to show mesial temporal sclerosis.", "26375569"),
   ("Hippocampal sclerosis: T2 hyperintensity and hippocampal atrophy; the fornix and mammillary body may also be atrophic.", "26375569"),
@@ -312,6 +361,26 @@ chap("nb-epi", "腦｜癲癇與皮質發育 Epilepsy and cortical malformation",
 ])
 
 chap("nb-ped", "腦｜兒童與先天 Pediatric and congenital brain", "", [
+ ("Reading: pediatric brain tumors", [
+  T(["Tumor", "Typical site and look", "Diffusion"], [
+   ["Medulloblastoma", "Fourth ventricle midline, sometimes eccentric; rounded; small cysts in 40–50%", "Restricted; ADC usually <1 × 10⁻³ mm²/s"],
+   ["Pilocytic astrocytoma", "Cerebellar hemisphere; cyst with an enhancing mural nodule", "Not restricted; ADC about 1.7–1.8 × 10⁻³ mm²/s"],
+   ["Ependymoma", "Fourth ventricle; pliable, extends through the foramina of Luschka or Magendie and encases nerves and vessels", "Between the two; mean ADC about 1.1 × 10⁻³ mm²/s"],
+   ["Diffuse pontine glioma", "Expansile, poorly marginated, T2-bright pons with little or no enhancement", "No marked restriction"],
+   ["Germ cell tumor or pineoblastoma", "Pineal region; heterogeneous signal and enhancement", "Both can restrict; ADC separates them poorly"]],
+   "35454009", "Posterior fossa and pineal tumors"),
+  ("Image the spine with contrast. High-resolution 3D T2 (CISS or FIESTA-C) helps find small or non-enhancing deposits.", "35454009"),
+  ("Postoperative MRI: within 72 h, ideally within 24 h. Later, reactive enhancement can look like residual tumor.", "35454009"),
+  ("Restricted diffusion at the margin soon after surgery may be postoperative change. Match it with later enhancement before calling tumor.", "35454009"),
+ ]),
+ ("Reading: neonatal hypoxia and abusive head trauma", [
+  ("Term infant with hypoxic-ischemic injury: check the basal ganglia, thalami, perirolandic cortex and watershed zones on T1, T2 and DWI/ADC.", "35328199"),
+  ("Look for normal bright signal in the posterior limb of the internal capsule. Its absence predicts severe motor outcome, but it can take up to 4 days to show on T1 and T2.", "35328199"),
+  ("Diffusion and spectroscopy changes can normalize from day 4–5, so MRI in the second week can miss them.", "35328199"),
+  ("Not every encephalopathic newborn has hypoxic injury: consider infection, metabolic disease, trauma and congenital disorders.", "35328199"),
+  ("Suspected abusive head trauma: use T1, T2 in two planes, SWI or GRE, and DWI/ADC. Include the entire spine: spinal injury was found in 63% when the thoracolumbar spine was scanned and 24% with cervical imaging alone.", "33535601"),
+  ("Look for clot on bridging veins at the vertex, and for hypoxic-ischemic injury on DWI, often in a watershed pattern.", "33535601"),
+ ]),
  ("Hypoxic-ischemic encephalopathy MRI", [
   ("Basal ganglia–thalamus pattern: acute profound hypoxia (abruption, cord prolapse, uterine rupture); predicts severe motor disability.", "35328199"),
   ("Watershed/white matter pattern: partial, prolonged hypoxia.", "35328199"),
@@ -406,6 +475,34 @@ chap("nb-inf", "腦｜感染與發炎 Infection and inflammation", "", [
 ])
 
 chap("nb-csf", "腦｜水腦與顱內壓 Hydrocephalus and CSF pressure", "", [
+ ("Reading: high pressure or low pressure", [
+  T(["Sign in intracranial hypertension", "Reported performance"], [
+   ["Pituitary/sella height ratio <0.5", "Sensitivity 82%, specificity 67%"],
+   ["Optic nerve sheath distention", "Sensitivity up to 84%, specificity up to 100%"],
+   ["Optic nerve head enhancement", "Sensitivity 6.7–50%, specificity up to 98.2–100%"],
+   ["Bilateral transverse sinus stenosis", "Present in up to 94%"],
+   ["Slit-like ventricles", "Not sensitive: as low as 3.3%"]],
+   "39801664", "Idiopathic intracranial hypertension"),
+  ("An empty sella alone is commonly incidental. Look for several signs together, and exclude another cause of raised pressure first.", "39801664"),
+  ("One hypoplastic transverse sinus is a normal variant: its diameter is below 50% of the other side.", "39801664"),
+  T(["Feature", "Chiari I", "Spontaneous intracranial hypotension"], [
+   ["Tonsil shape", "Peg-like", "Normal"],
+   ["Midbrain", "No descent", "Descends"],
+   ["Pons", "Normal", "Flattened, prepontine space effaced"],
+   ["Dural enhancement", "None", "Pachymeningeal: smooth and non-nodular"],
+   ["Subdural collection", "None", "Common"],
+   ["Syrinx or hydrocephalus", "Associated", "Rare"]],
+   "38106851", "Low tonsils: which one?"),
+  ("Bern score: ≤2 low, 3–4 intermediate, ≥5 high probability of a CSF leak. It uses brain findings only, so read the spine separately.", "38106851"),
+  ("After treatment, venous distention, pituitary enlargement and dural enhancement clear within about a month. Subdural collections may take a few weeks longer.", "38106851"),
+ ]),
+ ("Reading: normal pressure hydrocephalus", [
+  ("DESH score: grade five markers from 0 to 2 — ventriculomegaly, wide Sylvian fissures, tight high convexity, acute callosal angle and focal sulcal dilation.", "37238936"),
+  ("The callosal angle was the best single marker for separating normal pressure hydrocephalus from its mimics.", "37238936"),
+  ("An aqueduct flow void is characteristic but not pathognomonic.", "37238936"),
+  ("Pitfall: midbrain area also falls in normal pressure hydrocephalus. Check the other hydrocephalus signs before suggesting progressive supranuclear palsy.", "37238936"),
+  ("DESH supports a shunt response, but its absence should not exclude a patient from surgery.", "37238936"),
+ ]),
  ("NPH, IIH, PRES and RCVS", [
   ("Idiopathic normal pressure hydrocephalus: Evans index ≥0.3; callosal angle roughly <90°, versus brain atrophy.", "37238936"),
   ("DESH: wide Sylvian fissures with tight sulci at the high convexity.", "37238936"),
@@ -434,6 +531,16 @@ chap("nb-csf", "腦｜水腦與顱內壓 Hydrocephalus and CSF pressure", "", [
 ])
 
 chap("nb-tbi", "腦｜頭部外傷 Head trauma", "", [
+ ("Reading: MRI after head injury", [
+  T(["Injury", "What to look for"], [
+   ["Diffuse axonal injury", "T2-bright foci, dark on T2* if hemorrhagic, at the gray–white junction, corpus callosum, internal capsule, brainstem and cerebellum"],
+   ["Cortical contusion", "Focal cortical FLAIR signal; dark on T2* when hemorrhagic"],
+   ["Subarachnoid hemorrhage", "Blood in sulci, cerebellar fissures and basal or perimesencephalic cisterns"]],
+   "30577545", "MRI findings"),
+  ("Epidural hematoma typically presents acutely. Subdural hematoma can present with blood of any age.", "30577545"),
+  ("CT perfusion in severe injury added information in 60% of patients and changed management in 10%.", "30577545"),
+  ("Diffusion tensor imaging shows group differences, but there is not enough evidence to diagnose an individual patient with it.", "30577545"),
+ ]),
  ("Who needs CT (SNC 2026)", [
   ("CT and admission: GCS 9–13; or GCS 14–15 with post-traumatic seizure, new focal deficit, or signs of depressed or basilar skull fracture.", "43034829"),
   ("CT or structured observation: GCS 14; GCS 15 with a shunt or dual antiplatelet therapy; or GCS 15 with at least two of anticoagulant, single antiplatelet, suspected LOC, repeated vomiting, scalp wound, age ≥65.", "43034829"),
@@ -506,6 +613,28 @@ chap("ns-degen", "脊｜退化與背痛 Degenerative spine and back pain", "", [
 ])
 
 chap("ns-trauma", "脊｜外傷 Spine trauma", "", [
+ ("Reading: craniocervical junction measurements", [
+  T(["Interval", "Abnormal in adults", "Abnormal in children"], [
+   ["Basion–dens", ">10 mm", ">12 mm"],
+   ["Condyle–C1", ">2 mm", ">5 mm"],
+   ["Atlas–dens", ">3 mm", ">5 mm"]],
+   "27815845", "CT measurements"),
+  ("A wide atlas–dens interval without a fracture suggests transverse ligament disruption and warrants MRI.", "27815845"),
+  ("A retroclival epidural hematoma points to tectorial membrane injury and a distraction mechanism.", "27815845"),
+  ("Fracture mimic: a C1 arch cleft is well corticated. Most are posterior and 97% of those are midline; anterior clefts are rare.", "27815845"),
+  ("CT technique: 0.75 mm source data with multiplanar reformats of 2 mm or less. On MRI, add an isotropic T2 sequence for the ligaments.", "27815845"),
+  ("Occipital condyle fracture: check for vertebral artery dissection. Lower cranial nerve palsy (IX–XII) is a reported complication.", "27815845"),
+ ]),
+ ("Reading: thoracolumbar TLICS", [
+  T(["Item", "Points"], [
+   ["Morphology", "Compression 1; burst 2; rotation/translation 3; distraction 4"],
+   ["Posterior ligamentous complex", "Intact 0; indeterminate 2; injured 3"],
+   ["Neurology", "Intact 0; nerve root 1; complete cord 2; incomplete cord 3"]],
+   "40963995", "TLICS"),
+  ("Total <4: conservative. 4: surgeon’s decision. >4: surgical.", "40963995"),
+  ("The ligament item is the least reliable part of the score and typically needs MRI. Look at the ligamentum flavum, interspinous and supraspinous ligaments on sagittal T2 and STIR.", "40963995"),
+  ("Facet dislocation on axial CT: look for the reversed hamburger sign. Check the vertebral artery flow void as well.", "40963995"),
+ ]),
  ("First test", [
   ("Acute spinal trauma (ACR AC, 2024 update): CT is generally first line — fast, accurate, easily accessible.", "40409895"),
   ("AO Spine 2026: CT and MRI are strongly recommended as the standard for imaging cervical spine injury.", "41580985"),
@@ -659,6 +788,27 @@ chap("ns-nerve", "脊｜周邊神經 Peripheral nerves", "", [
 ])
 
 chap("ni-evt", "介入｜取栓 Thrombectomy", "AHA/ASA 2026 criteria are in the stroke chapter", [
+ ("Reading: before thrombectomy", [
+  T(["Measure", "Threshold", "Caution"], [
+   ["CT perfusion core", "rCBF <30% of the other side", "Combine with collaterals, time and deficit"],
+   ["Hypoperfused tissue", "Tmax >6 s", "The difference from core is the penumbra"],
+   ["MRI core", "ADC <620 × 10⁻⁶ mm²/s", "DWI change can reverse after thrombectomy: pooled 23% of patients"],
+   ["ASPECTS", "0–10", "One score is not a fixed infarct size; change can be rapid"]],
+   "43146265", "Core and penumbra"),
+ ]),
+ ("Reading: CT after thrombectomy", [
+  ("High density right after thrombectomy is usually contrast staining, not blood. In one series 74.5% of patients had high density on mixed images, but only 10.4% had hemorrhage on dual-energy CT.", "33117268"),
+  T(["Dual-energy CT", "Virtual non-contrast", "Iodine map"], [
+   ["Contrast staining only", "No high density", "High"],
+   ["Hemorrhage only", "High density", "No iodine"],
+   ["Mixed", "High density", "High"]],
+   "33117268", "Blood or contrast?"),
+  ("Most new hemorrhage appeared within 24 h: 10.4% immediately, 30.2% at 24 h. Repeat imaging at 24 h.", "33117268"),
+  ("Staining is not harmless: 30.9% of patients with pure staining later had hemorrhagic transformation.", "33117268"),
+  ("Without dual-energy CT, a hemosiderin-sensitive MRI sequence can help, because iodine is unlikely to mimic blood on it.", "33117268"),
+  ("Reperfusion on angiography: mTICI 2b is at least 50% of the territory, mTICI 3 is complete.", "43146265"),
+  ("Early malignant edema: loss of gray–white differentiation and sulcal effacement.", "43146265"),
+ ]),
  ("Medium and distal vessel occlusion", [
   T(["Trial", "Population", "Good outcome (EVT vs medical)", "Symptomatic ICH"], [
    ["ORIENTAL-MeVO", "Moderate to severe deficit, median NIHSS 10", "mRS 0–2 58.6% vs 46.6%", "4.7% vs 2.2%"],
@@ -696,6 +846,18 @@ chap("ni-evt", "介入｜取栓 Thrombectomy", "AHA/ASA 2026 criteria are in the
 ])
 
 chap("ni-aneu", "介入｜動脈瘤、AVM 與頸動脈 Aneurysm, AVM and carotid disease", "", [
+ ("Reading: which aneurysm study, and its blind spots", [
+  T(["Test", "Strength", "Blind spot"], [
+   ["DSA with 3D rotation", "Gold standard; shows aneurysms <3 mm", "Invasive"],
+   ["CTA", "Sensitivity 93.3–97.2% above 3 mm", "Small aneurysms next to the skull base: sensitivity 61%"],
+   ["TOF MRA", "No contrast; 3 T is better than 1.5 T (sensitivity 76.6% vs 53.6%)", "Flow-dependent signal"],
+   ["Contrast MRA", "Flow-independent", "Needs gadolinium"]],
+   "35242823", "Modality table"),
+  ("Report size, neck width, depth/neck ratio, irregular shape and location.", "35242823"),
+  ("Vessel wall MRI: no wall enhancement is strongly associated with stability (negative predictive value 96.2%). Enhancement alone does not prove instability.", "35242823"),
+  ("In subarachnoid hemorrhage with several aneurysms, thick wall enhancement can point to the one that ruptured.", "35242823"),
+  ("False wall enhancement: slow or stagnant flow, flow artifact and contrast leakage.", "35242823"),
+ ]),
  ("Unruptured aneurysm (SNIS 2026)", [
   ("Unruptured aneurysm (SNIS 2026): control hypertension and smoking (Class 1). Size, irregular shape, growth and aneurysm wall enhancement may identify higher rupture risk (Class 2B).", "43212077"),
   ("Aneurysm screening with non-invasive imaging: two or more affected first-degree relatives, or ADPKD (Class 1).", "43212077"),
@@ -729,6 +891,21 @@ chap("ni-aneu", "介入｜動脈瘤、AVM 與頸動脈 Aneurysm, AVM and carotid
 ])
 
 chap("ni-mma", "介入｜慢性硬膜下血腫栓塞 Middle meningeal artery embolization", "", [
+ ("Reading: chronic subdural hematoma before and after embolization", [
+  T(["CT type (Nakaguchi)", "Meaning"], [
+   ["Homogeneous, laminar", "Thought to be younger"],
+   ["Separated", "Older; highest recurrence after burr-hole drainage and slower resolution after embolization alone"],
+   ["Trabecular", "Resolution stage with membrane fibrosis"]],
+   "38725642", "Internal architecture"),
+  T(["Membrane grade (dual-energy CT)", "Finding"], [
+   ["I", "Enhancing outer membrane"],
+   ["II", "Early inner membrane with a spandrel sign (triangular tissue between the two membranes)"],
+   ["III", "Outer membrane plus a complete inner membrane"]],
+   "38725642", "Membrane maturity"),
+  ("Contrast MRI or contrast dual-energy CT shows the membranes. Non-contrast CT can miss solid membranes, because they look like low-density fluid.", "38725642"),
+  ("Why it matters: a hematoma made of solid membrane will not drain, and craniotomy with membranectomy is preferred.", "38725642"),
+  ("Density alone cannot always separate a chronic subdural hematoma from a hygroma.", "38725642"),
+ ]),
  ("Recommendations (SNIS 2026)", [
   ("As an adjunct to surgical drainage it is recommended to lower recurrence (class I, level A).", "42055825"),
   ("Alone, it is reasonable for high surgical risk, bleeding tendency or older patients (class IIa).", "42055825"),
@@ -749,6 +926,19 @@ chap("ni-mma", "介入｜慢性硬膜下血腫栓塞 Middle meningeal artery emb
 ])
 
 chap("ni-spine", "介入｜脊椎介入 Spine intervention", "", [
+ ("Reading: vertebroplasty planning and follow-up", [
+  ("Before: look for nerve compression as well. Vertebroplasty does not treat nerve compression pain.", "35943687"),
+  ("Kümmell disease (nonunion): gas or fluid in a cleft inside the vertebral body. Ambulatory patients without it had limited benefit from vertebroplasty.", "35943687"),
+  ("Warn about posterior wall damage and four or more fractures: both are relative contraindications.", "35943687"),
+  T(["Look for afterwards", "Reported rate"], [
+   ["Cement leak", "34–91.3% of vertebral bodies; symptomatic 1.08%"],
+   ["Pulmonary cement embolism", "1–6.8% on radiographs, 2.1–26% on CT; symptomatic 0.4%"],
+   ["New vertebral fracture", "4.9–19% of patients"],
+   ["Re-collapse of the treated level", "0.56–3.2%"],
+   ["Infection", "0.1–0.46%"]],
+   "35943687", "Post-procedure checklist"),
+  ("Describe any cement in the spinal canal, veins, heart or lungs.", "35943687"),
+ ]),
  ("Vertebral augmentation", [
   ("CIRSE: results are best when done 3–6 weeks after an osteoporotic fracture. Vertebroplasty is more accessible; kyphoplasty restores height better but takes more time and resources.", "41184540"),
   ("Spanish Delphi 2026: start with radiographs and add MRI in symptomatic patients. The panel did not agree on whether vertebroplasty and kyphoplasty are equivalent.", "41699302"),
