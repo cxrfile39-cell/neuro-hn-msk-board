@@ -1,0 +1,362 @@
+{
+ "updated": "2027-01-01",
+ "items": [
+  {
+   "n": "ASPNR 2027",
+   "s": "American Society of Pediatric Neuroradiology",
+   "a": [
+    "n"
+   ],
+   "b": "2027-01-21",
+   "e": "2027-01-24",
+   "c": "美國邁阿密海灘 Miami Beach",
+   "v": "Fontainebleau Miami Beach",
+   "u": "https://aspnr.org/meetings/aspnr-annual-meeting/aspnr2027/",
+   "ok": 1
+  },
+  {
+   "n": "ECR 2027",
+   "s": "European Society of Radiology",
+   "a": [
+    "g"
+   ],
+   "b": "2027-03-03",
+   "e": "2027-03-07",
+   "c": "奧地利維也納 Vienna",
+   "v": "Austria Center Vienna",
+   "u": "https://myesr.org/congress/about-ecr/",
+   "ok": 1,
+   "dl": [
+    [
+     "Late Breaking Abstract 截止",
+     "2027-01-11"
+    ]
+   ]
+  },
+  {
+   "n": "SNIS Cerebral Venous and CSF Disorders Summit 2027",
+   "s": "Society of NeuroInterventional Surgery",
+   "a": [
+    "n",
+    "i"
+   ],
+   "b": "2027-03-03",
+   "e": "2027-03-05",
+   "c": "美國檀香山 Honolulu",
+   "v": "Prince Waikiki Hotel",
+   "u": "https://snisonline.org/meetings/",
+   "ok": 1
+  },
+  {
+   "n": "SSR 2027",
+   "s": "Society of Skeletal Radiology",
+   "a": [
+    "m"
+   ],
+   "b": "2027-04-10",
+   "e": "2027-04-14",
+   "c": "美國查爾斯頓 Charleston",
+   "v": "Charleston Gaillard Center",
+   "u": "https://skeletalrad.org/ssr-2027-annual-meeting/",
+   "ok": 1,
+   "note": "50 週年"
+  },
+  {
+   "n": "JRC 2027",
+   "s": "Japan Radiology Congress",
+   "a": [
+    "g"
+   ],
+   "b": "2027-04-15",
+   "e": "2027-04-18",
+   "c": "日本橫濱 Yokohama",
+   "v": "",
+   "u": "https://congressagenda.com/medical-congresses/radiology",
+   "ok": 0
+  },
+  {
+   "n": "ESNRise NextGen Conference",
+   "s": "European Society of Neuroradiology",
+   "a": [
+    "n"
+   ],
+   "b": "2027-04-16",
+   "e": "2027-04-17",
+   "c": "西班牙巴塞隆納 Barcelona",
+   "v": "",
+   "u": "https://www.esnr.org/all_events",
+   "ok": 1
+  },
+  {
+   "n": "AOCR 2027",
+   "s": "Asian Oceanian Society of Radiology",
+   "a": [
+    "g"
+   ],
+   "b": "2027-04-29",
+   "e": "2027-05-02",
+   "c": "烏茲別克塔什干 Tashkent",
+   "v": "AZIMUT Grand Hotel Tashkent",
+   "u": "https://aocr2027.uz/en",
+   "ok": 1
+  },
+  {
+   "n": "ARRS 2027",
+   "s": "American Roentgen Ray Society",
+   "a": [
+    "g"
+   ],
+   "b": "2027-05-02",
+   "e": "2027-05-05",
+   "c": "美國丹佛 Denver",
+   "v": "Sheraton Denver Downtown Hotel",
+   "u": "https://arrs.org/events",
+   "ok": 1
+  },
+  {
+   "n": "ISMRM & ISMRT 2027",
+   "s": "International Society for Magnetic Resonance in Medicine",
+   "a": [
+    "g"
+   ],
+   "b": "2027-05-08",
+   "e": "2027-05-13",
+   "c": "加拿大溫哥華 Vancouver",
+   "v": "",
+   "u": "https://www.ismrm.org/27/",
+   "ok": 1,
+   "note": "摘要已於 2026-10-28 截止"
+  },
+  {
+   "n": "ASHNR/ASNR 2027 Joint Annual Meeting",
+   "s": "American Society of Head & Neck Radiology；American Society of Neuroradiology",
+   "a": [
+    "n",
+    "h"
+   ],
+   "b": "2027-05-14",
+   "e": "2027-05-19",
+   "c": "美國聖地牙哥 San Diego",
+   "v": "Bayfront Hilton",
+   "u": "https://www.asnr.org/events/ashnr-asnr-2027-joint-annual-meeting/",
+   "ok": 1,
+   "note": "神經與頭頸兩學會合辦"
+  },
+  {
+   "n": "ESSR 2027",
+   "s": "European Society of Musculoskeletal Radiology",
+   "a": [
+    "m"
+   ],
+   "b": "2027-06-24",
+   "e": "2027-06-26",
+   "c": "挪威卑爾根 Bergen",
+   "v": "",
+   "u": "https://www.essr.org/congress/",
+   "ok": 1,
+   "note": "主題 The Soft Tissues"
+  },
+  {
+   "n": "SNIS 24th Annual Meeting",
+   "s": "Society of NeuroInterventional Surgery",
+   "a": [
+    "n",
+    "i"
+   ],
+   "b": "2027-07-12",
+   "e": "2027-07-16",
+   "c": "美國科羅拉多泉 Colorado Springs",
+   "v": "The Broadmoor",
+   "u": "https://snisonline.org/meetings/",
+   "ok": 1
+  },
+  {
+   "n": "ESMINT Congress 2027",
+   "s": "European Society of Minimally Invasive Neurological Therapy",
+   "a": [
+    "n",
+    "i"
+   ],
+   "b": "2027-09-08",
+   "e": "2027-09-10",
+   "c": "法國馬賽 Marseille",
+   "v": "Palais du Pharo",
+   "u": "https://www.esmint.eu/congress/",
+   "ok": 1
+  },
+  {
+   "n": "ESHNR 2027",
+   "s": "European Society of Head and Neck Radiology",
+   "a": [
+    "h"
+   ],
+   "b": "2027-09-09",
+   "e": "2027-09-11",
+   "c": "奧地利因斯布魯克 Innsbruck",
+   "v": "",
+   "u": "https://www.emedevents.com/c/medical-conferences-2027/european-society-of-head-and-neck-radiology-eshnr-39th-annual-meeting-and-refresher-course",
+   "ok": 0
+  },
+  {
+   "n": "ISS 2027",
+   "s": "International Skeletal Society",
+   "a": [
+    "m"
+   ],
+   "b": "2027-09-19",
+   "e": "2027-09-24",
+   "c": "荷蘭阿姆斯特丹 Amsterdam",
+   "v": "Beurs van Berlage",
+   "u": "https://internationalskeletalsociety.com/upcoming-meetings/2027-annual-meeting/",
+   "ok": 1,
+   "dl": [
+    [
+     "病例投稿截止（限會員，美東中午）",
+     "2027-02-08"
+    ],
+    [
+     "摘要截止（美東時間）",
+     "2027-02-12"
+    ]
+   ]
+  },
+  {
+   "n": "KCR 2027",
+   "s": "Korean Congress of Radiology",
+   "a": [
+    "g"
+   ],
+   "b": "2027-09-22",
+   "e": "2027-09-25",
+   "c": "韓國首爾 Seoul",
+   "v": "COEX",
+   "u": "https://10times.com/kcr",
+   "ok": 0
+  },
+  {
+   "n": "CIRSE 2027",
+   "s": "Cardiovascular and Interventional Radiological Society of Europe",
+   "a": [
+    "g",
+    "i"
+   ],
+   "b": "2027-09-25",
+   "e": "2027-09-29",
+   "c": "義大利米蘭 Milan",
+   "v": "",
+   "u": "https://cirsecongress.cirse.org/",
+   "ok": 1
+  },
+  {
+   "n": "ESNR 50th Annual Meeting",
+   "s": "European Society of Neuroradiology",
+   "a": [
+    "n"
+   ],
+   "b": "2027-09-29",
+   "e": "2027-10-03",
+   "c": "西班牙馬德里 Madrid",
+   "v": "",
+   "u": "https://www.esnr.org/all_events",
+   "ok": 1,
+   "note": "與西班牙 SENR 合辦"
+  },
+  {
+   "n": "ASFNR 2027",
+   "s": "American Society of Functional Neuroradiology",
+   "a": [
+    "n"
+   ],
+   "b": "2027-10-07",
+   "e": "2027-10-10",
+   "c": "美國新港灘 Newport Beach",
+   "v": "",
+   "u": "https://www.luminik.io/events/annual-meeting-of-the-american-society-of-functional-neuroradiology-d7388d28f240/",
+   "ok": 0
+  },
+  {
+   "n": "AOCNR 2027（16th）",
+   "s": "Asian-Oceanian Society of Neuroradiology and Head & Neck Radiology",
+   "a": [
+    "n",
+    "h"
+   ],
+   "b": "2027-11-04",
+   "e": "2027-11-07",
+   "c": "台灣台北 Taipei",
+   "v": "",
+   "u": "https://aosnhnr.org/meeting.html",
+   "ok": 1,
+   "note": "在台北舉辦"
+  },
+  {
+   "n": "RSNA 2027",
+   "s": "Radiological Society of North America",
+   "a": [
+    "g"
+   ],
+   "b": "2027-11-14",
+   "e": "2027-11-18",
+   "c": "美國芝加哥 Chicago",
+   "v": "McCormick Place",
+   "u": "https://www.rsna.org/en/annual-meeting",
+   "ok": 1,
+   "note": "比往年早兩週"
+  },
+  {
+   "n": "ECR 2028",
+   "s": "European Society of Radiology",
+   "a": [
+    "g"
+   ],
+   "b": "2028-03-01",
+   "e": "2028-03-05",
+   "c": "奧地利維也納 Vienna",
+   "v": "",
+   "u": "https://myesr.org/congress/about-ecr/",
+   "ok": 1
+  },
+  {
+   "n": "ESSR 2028",
+   "s": "European Society of Musculoskeletal Radiology",
+   "a": [
+    "m"
+   ],
+   "b": "2028-06-29",
+   "e": "2028-07-01",
+   "c": "希臘雅典 Athens",
+   "v": "",
+   "u": "https://www.essr.org/congress/",
+   "ok": 1,
+   "note": "主題 Shoulder & Elbow"
+  },
+  {
+   "n": "RSNA 2028",
+   "s": "Radiological Society of North America",
+   "a": [
+    "g"
+   ],
+   "b": "2028-11-26",
+   "e": "2028-11-30",
+   "c": "美國芝加哥 Chicago",
+   "v": "McCormick Place",
+   "u": "https://www.rsna.org/en/news/announcements/annual-meeting",
+   "ok": 1
+  },
+  {
+   "n": "WFITN 2028",
+   "s": "World Federation of Interventional and Therapeutic Neuroradiology",
+   "a": [
+    "n",
+    "i"
+   ],
+   "b": "2028",
+   "e": "",
+   "c": "巴西里約熱內盧 Rio de Janeiro",
+   "v": "",
+   "u": "https://www.wfitn.org/news/elections-executive-committee-host-2028/",
+   "ok": 1,
+   "note": "日期尚未公布"
+  }
+ ]
+}

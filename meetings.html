@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>國際會議：神經、頭頸、骨骼肌肉放射</title>
+<meta name="description" content="神經、頭頸、骨骼肌肉放射相關國際會議的時間、地點與投稿截止日，每月更新。">
+<meta name="theme-color" content="#d3e0ef"><link rel="icon" type="image/png" href="icons/icon-192.png?v=1">
+<script>try{if(localStorage.getItem("nm_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
+<style>
+:root{color-scheme:light;--bg:#e6eef7;--panel:#f3f7fc;--head:#d3e0ef;--line:#c9d6e5;--ink:#22262e;--mut:#4f5766;--acc:#22314f;--n:#4b3fb5;--h:#08645f;--m:#963f06;--i:#8a2a7d;--g:#3f4a5c;--warn:#8a4b00}
+html.dk{color-scheme:dark;--bg:#0f1316;--panel:#161b1f;--head:#161b1f;--line:#2a3238;--ink:#e6e9eb;--mut:#9aa6ae;--acc:#a9bfe8;--n:#b3a8f5;--h:#66c9c2;--m:#f0a878;--i:#e2a0d8;--g:#b4bfcc;--warn:#e3b26b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans","Noto Sans TC",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--acc)}main,.in{max-width:860px;margin:auto;padding:0 14px}
+header{background:var(--head);border-bottom:1px solid var(--line);padding:14px 0 12px}h1{font-size:22px;margin:6px 0 2px}header p{margin:0;color:var(--mut);font-size:14px}
+.back{font-size:14.5px;font-weight:600;text-decoration:none}
+.f{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}.f button{font:inherit;font-size:14.5px;min-height:38px;padding:4px 13px;border:1px solid var(--line);border-radius:9px;background:var(--panel);color:var(--ink);cursor:pointer}
+.f button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:var(--bg);font-weight:600}
+h2{font-size:15px;color:var(--mut);margin:20px 0 8px}
+.next{margin:16px 0 0;padding:10px 14px;border:1px solid var(--line);border-left:4px solid var(--warn);border-radius:8px;background:var(--panel);font-size:14.5px}.next b{display:block}.next ul{margin:4px 0 0;padding-left:18px}
+ul.l{list-style:none;margin:0;padding:0;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.l li{display:grid;grid-template-columns:92px 1fr;gap:12px;padding:12px 14px;border-top:1px solid var(--line)}.l li:first-child{border-top:0}
+.d{font-weight:600;font-variant-numeric:tabular-nums;line-height:1.35}.d small{display:block;font-weight:400;color:var(--mut);font-size:12.5px;margin-top:2px}
+.t{font-weight:600}.t a{color:inherit}.p{font-size:15px}.s{font-size:13px;color:var(--mut);overflow-wrap:anywhere}
+.tag{display:inline-block;font-size:12px;line-height:18px;padding:0 6px;border-radius:5px;border:1px solid currentColor;margin:4px 4px 0 0}
+.w{color:var(--warn);font-size:13.5px}.cal{font:inherit;font-size:13px;padding:0;margin-top:5px;min-height:28px;border:0;background:none;color:var(--acc);text-decoration:underline;cursor:pointer}
+footer{font-size:13px;color:var(--mut);padding:18px 0 40px}button:focus-visible,a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(min-width:700px){.l li{grid-template-columns:130px 1fr}}
+</style>
+<script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
+</head><body>
+<header><div class="in"><a class="back" href="./">‹ 回首頁</a><h1>國際會議</h1><p id="up">神經、頭頸、骨骼肌肉放射與綜合放射</p><nav class="f" id="f" aria-label="領域"></nav></div></header>
+<main><div id="nx"></div><div id="o"><p>載入中…</p></div>
+<footer>資料來自各學會官網；標「待官網確認」的，日期取自會議彙整網站或新聞。報名、訂機票前請以官網為準。已結束的會議會自動隱藏。</footer></main>
+<script>
+const A={n:"神經",h:"頭頸",m:"骨骼肌肉",i:"介入",g:"綜合放射"},$=s=>document.querySelector(s),E=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const T=new Date(Date.now()+8*36e5).toISOString().slice(0,10),left=d=>Math.round((Date.parse(d)-Date.parse(T))/864e5);
+let D,k=new URLSearchParams(location.search).get("a")||"";
+const md=d=>+d.slice(5,7)+"/"+ +d.slice(8,10),rng=x=>!x.e?"日期未定":md(x.b)+"–"+(x.b.slice(5,7)===x.e.slice(5,7)?+x.e.slice(8,10):md(x.e));
+const url=u=>/^https:\/\//.test(u)?u:"#";
+function ics(x){const e=new Date(Date.parse(x.e)+864e5).toISOString().slice(0,10),z=s=>s.replace(/-/g,""),q=s=>s.replace(/[\\,;]/g,"\\$&");
+ const t=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//neuro-hn-msk-board//ZH","BEGIN:VEVENT","UID:"+z(x.b)+"-"+encodeURIComponent(x.n)+"@neuro-hn-msk-board","DTSTAMP:"+z(D.updated)+"T000000Z","DTSTART;VALUE=DATE:"+z(x.b),"DTEND;VALUE=DATE:"+z(e),"SUMMARY:"+q(x.n),"LOCATION:"+q([x.v,x.c].filter(Boolean).join(", ")),"URL:"+x.u,"END:VEVENT","END:VCALENDAR"].join("\r\n");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/calendar"}));a.download=x.n.replace(/[^\w]+/g,"-")+".ics";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5e3)}
+function draw(){
+ $("#f").innerHTML=[["","全部"],...Object.entries(A)].map(([i,n])=>`<button type="button" data-k="${i}" aria-pressed="${i===k}">${n}</button>`).join("");
+ const L=D.items.map((x,i)=>({...x,i})).filter(x=>(!x.e||x.e>=T)&&(!k||x.a.includes(k))).sort((p,q)=>(p.e?p.b:p.b+"-99")<(q.e?q.b:q.b+"-99")?-1:1);
+ const dl=L.flatMap(x=>(x.dl||[]).filter(d=>d[1]>=T).map(d=>[d[1],x.n,d[0]])).sort();
+ $("#nx").innerHTML=dl.length?`<div class="next"><b>即將截止</b><ul>${dl.map(d=>`<li>${md(d[0])} ${E(d[1])}：${E(d[2])}（剩 ${left(d[0])} 天）</li>`).join("")}</ul></div>`:"";
+ let y="",h="";
+ for(const x of L){const g=x.b.slice(0,4)+" 年";if(g!==y){h+=(y?"</ul>":"")+`<h2>${g}</h2><ul class="l">`;y=g}
+  const n=x.e?left(x.b):null;
+  h+=`<li><div class="d">${rng(x)}<small>${n===null?"":n>0?"還有 "+n+" 天":"進行中"}</small></div><div><div class="t"><a href="${E(url(x.u))}" target="_blank" rel="noopener">${E(x.n)}</a></div><div class="p">${E(x.c)}${x.v?"，"+E(x.v):""}</div><div class="s">${E(x.s)}${x.note?"。"+E(x.note):""}</div>${x.a.map(a=>`<span class="tag" style="color:var(--${a})">${A[a]}</span>`).join("")}${x.ok?"":`<span class="tag w">待官網確認</span>`}${x.e?` <button class="cal" type="button" data-i="${x.i}">加入行事曆</button>`:""}</div></li>`}
+ $("#o").innerHTML=h?h+"</ul>":"<p>目前沒有這個領域的會議。</p>"}
+$("#f").onclick=e=>{const b=e.target.closest("button");if(!b)return;k=b.dataset.k;history.replaceState(null,"",k?"?a="+k:location.pathname);draw()};
+$("#o").onclick=e=>{const b=e.target.closest(".cal");if(b)ics(D.items[b.dataset.i])};
+fetch("meetings.json?v="+Date.now()).then(r=>r.json()).then(d=>{D=d;$("#up").textContent="神經、頭頸、骨骼肌肉與綜合放射，更新 "+d.updated;draw()}).catch(()=>$("#o").innerHTML="<p>資料載入失敗，請重新整理。</p>");
+</script></body></html>

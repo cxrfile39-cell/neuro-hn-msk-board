@@ -329,6 +329,9 @@ header:not(.ctl) .ctrl{display:none}
 .orgs{grid-template-columns:1fr 1fr 1.25fr .8fr}.orgs button{padding:6px 2px}
 @media (max-width:700px){.big a svg{width:16px;height:16px}.big a{gap:5px;font-size:15px}.orgs button{font-size:15px}.parts button{font-size:13.5px}}
 @media (min-width:1100px){.orgs button{font-size:14px}#themeBtn span{display:none}#themeBtn{padding:6px 8px}}
+.big{grid-template-columns:repeat(4,1fr);gap:6px}.big a.mt,html.dk .big a.mt{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
+@media (max-width:700px){.big a svg{display:none}.big a{font-size:15px;padding:6px 2px}}
+@media (min-width:1100px){.big a{font-size:13px!important;padding:6px 2px}}
 </style>
 <script>try{if(localStorage.getItem("nm_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
@@ -336,7 +339,7 @@ header:not(.ctl) .ctrl{display:none}
 <body>
 <header class="open ctl">
   <div class="topband"><img class="logo" src="icons/icon-192.png?v=1" alt="" width="44" height="44"><div class="tb-main"><h1>神經頭頸骨肌<span class="en">Neuro · Head &amp; Neck · MSK</span></h1></div><button id="themeBtn" class="tbtn" type="button">🌙 深色</button></div>
-  <nav class="big" aria-label="重點筆記"><a href="handbook/neuro.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>神經筆記</span></a><a href="handbook/hn.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>頭頸筆記</span></a><a href="handbook/msk.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>骨肌筆記</span></a></nav>
+  <nav class="big" aria-label="重點筆記與會議"><a href="handbook/neuro.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>神經筆記</span></a><a href="handbook/hn.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>頭頸筆記</span></a><a href="handbook/msk.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>骨肌筆記</span></a><a class="mt" href="meetings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3.500v4M16 3.500v4"/></svg><span>國際會議</span></a></nav>
   <nav class="orgs" id="orgs" aria-label="領域"></nav>
   <nav class="parts" id="parts" aria-label="科別"></nav>
   <div class="tgl"><button id="chipToggle" type="button"></button><button id="ctlBtn" type="button" aria-expanded="true" aria-controls="ctl">收起篩選 ▴</button></div>

@@ -8,11 +8,13 @@
 | `data.json` | 59 個主題的重點指引（含一句繁中重點）、搜尋關鍵字、期刊 | 每週一由 Claude 排程更新 |
 | `feed.json`、`abstracts.json` | PubMed 最新文章與摘要 | GitHub Actions 每天自動產生，不要手改 |
 | `handbook/` | 三本重點筆記（見 `handbook/README.md`） | 每週一由 Claude 排程更新 |
+| `meetings.html`、`meetings.json` | 國際會議時間、地點、投稿截止日 | 每月 2 日由 Claude 排程更新 `meetings.json` |
 | `scripts/build_feed.mjs` | 查詢 PubMed 的程式 | |
 
 - Secret `NCBI_API_KEY`（選用）：Settings → Secrets and variables → Actions；沒有也能跑，只是較慢。
 - 影像限定詞與四區查詢式同時寫在 `index.html` 與 `scripts/build_feed.mjs`，修改時兩邊要一致。
 - `data.json` 的科別代號：第一個字母是領域，`n` 神經（nbr、nsp、nir）、`h` 頭頸（hca、hto、hth）、`m` 骨骼肌肉（mjt、mtb、mtr）。
+- `meetings.json` 欄位：n 名稱、s 學會、a 領域（n 神經、h 頭頸、m 骨骼肌肉、i 介入、g 綜合）、b／e 起訖日（日期未定時 b 只寫年份、e 留空）、c 城市（中文＋英文）、v 場地、u 連結、ok（1 官網確認、0 待官網確認）、dl 截止日 [[說明,日期]]、note 備註。
 - 內容為篩選整理，請以原文為準，不構成臨床建議。
 
 製作者：JHC，以 Claude 協助開發
