@@ -8,12 +8,13 @@ chap("h-new", "先看這裡 What changed in 2025–2026", "Changes most likely t
   T(["Topic", "What is new"], [
    ["Nasopharyngeal carcinoma, version 9", "T3 needs unequivocal bone invasion; advanced imaging-detected extranodal extension is N3; M1 is split at 3 lesions"],
    ["HPV-associated oropharyngeal cancer, version 9", "Unequivocal imaging-detected extranodal extension now enters clinical N staging"],
+   ["Oral cavity, larynx, hypopharynx, HPV-negative oropharynx, thyroid", "UICC ninth edition applies from 2026; the 2026 AJCC list still uses the eighth"],
    ["Salivary gland carcinoma, version 9", "One system for major and minor glands; N depends on node count and extranodal extension; stage IV means M1 only"],
    ["Post-treatment follow-up", "NI-RADS MRI v2025 adds MRI-specific descriptors to the 2018 CT and PET/CT version"],
    ["Differentiated thyroid cancer", "ATA 2025 is now separate from the thyroid nodule guideline"],
    ["Retinoblastoma", "European 2025 update: contrast-enhanced high-resolution MRI within two weeks of diagnosis; CT no longer used"],
    ["Acute infection", "ESHNR 2025: no imaging for uncomplicated sinus, ear, tonsil or dental infection"]],
-   "40304669 42599168 41787039 40754125 40844370 40770140 40702317", ""),
+   "40304669 42599168 W_uicc9 W_ajcc26 41787039 40754125 40844370 40770140 40702317", ""),
  ]),
 ])
 
@@ -57,6 +58,11 @@ chap("hc-npc", "腫瘤｜鼻咽癌 Nasopharyngeal carcinoma", "", [
    ["N3", ">6 cm, below the cricoid, or advanced extranodal extension into muscle, skin or neurovascular structures"],
    ["M1a / M1b", "≤3 / >3 metastatic lesions"]],
    "41669725", ""),
+  T(["Stage", "Nasopharynx"], [
+   ["IA / IB", "T1–2 N0 / T0–2 N1"],
+   ["II", "T0–2 N2; T3 N0–2"],
+   ["III", "T4 any N; any T N3"],
+   ["IVA / IVB", "M1a / M1b"]], "W_t9pha"),
   ("Sclerosis alone no longer makes T3: look for cortical destruction, marrow extension or an intraosseous mass.", "41669725"),
   ("Advanced extranodal extension of retropharyngeal nodes does not count as N3. Irregular margins or matting alone are not enough either.", "41669725"),
  ]),
@@ -84,18 +90,46 @@ chap("hc-opc", "腫瘤｜口咽癌與口腔癌 Oropharyngeal and oral cavity can
   ("HPV-positive primary tumors are smaller, more often exophytic, and less often ulcerated or necrotic than HPV-negative tumors.", "34455992"),
   ("Extranodal extension in HPV-positive disease: CT has a pooled sensitivity of 77% and specificity of 60%; no imaging gold standard exists.", "36071683"),
  ]),
+ ("HPV-associated (p16-positive) oropharynx: AJCC/UICC version 9", [
+  T(["Category", "Clinical definition"], [
+   ["T1 / T2", "≤2 cm / >2 to 4 cm"],
+   ["T3", ">4 cm, or lingual surface of the epiglottis"],
+   ["T4", "Larynx, deep tongue muscle, pterygoid muscles or plates, hard palate, mandible, nasopharynx, skull base, or encased carotid"],
+   ["N1", "Ipsilateral nodes ≤6 cm without extranodal extension"],
+   ["N2", "Contralateral or bilateral nodes ≤6 cm without extension, or ipsilateral with unequivocal extension"],
+   ["N3", "Any node >6 cm, or contralateral or bilateral with unequivocal extension"]], "W_t9pha W_ajhpv"),
+  ("Rule of thumb: unequivocal extranodal extension raises clinical N1 or N2 by one category.", "W_ajhpv"),
+  T(["Clinical stage", "TNM"], [
+   ["I", "T0 N1; T1–2 N0–1"], ["II", "T0–2 N2; T3 N0–2"], ["III", "Any T N3; T4 any N"], ["IV", "M1"]], "W_t9pha"),
+ ]),
+ ("HPV-independent (p16-negative) oropharynx: UICC ninth edition", [
+  T(["T", "Extent"], [
+   ["T1 / T2", "≤2 cm / >2 to 4 cm"],
+   ["T3", ">4 cm, or lingual surface of the epiglottis"],
+   ["T4a", "Larynx, deep tongue muscle, medial pterygoid, hard palate or mandible"],
+   ["T4b", "Lateral pterygoid, pterygoid plates, nasopharynx, skull base, or encased carotid"]], "W_t9pha"),
+ ]),
  ("Extranodal extension on imaging", [
   ("Version 9 counts only unequivocal imaging-detected extranodal extension. Read it cautiously, because reader variability is high.", "42599168"),
   ("In the PATHOS trial, imaging had at best 56.4% sensitivity for pathological extranodal extension. Reader agreement rose from fair (0.34) to very good (0.88) after a second review.", "41310164"),
  ]),
- ("Oral cavity: AJCC 8th edition", [
+ ("Oral cavity: UICC ninth edition", [
   T(["T", "Size and depth of invasion (DOI)"], [
    ["T1", "≤2 cm and DOI ≤5 mm"],
    ["T2", "≤2 cm with DOI >5 to 10 mm, or >2 to 4 cm with DOI ≤10 mm"],
    ["T3", ">2 to 4 cm with DOI >10 mm, or >4 cm with DOI ≤10 mm"],
    ["T4a", ">4 cm with DOI >10 mm, or through cortical bone, maxillary sinus or facial skin"],
    ["T4b", "Masticator space, pterygoid plates, skull base, or encased internal carotid artery"]],
-   "41669739", ""),
+   "W_t9oral 41669739", "Same T cutoffs as AJCC eighth edition"),
+  T(["Clinical N", "Definition"], [
+   ["N1", "One ipsilateral node ≤3 cm"],
+   ["N2a / N2b / N2c", "One ipsilateral >3 to 6 cm / several ipsilateral ≤6 cm / bilateral or contralateral ≤6 cm"],
+   ["N3a / N3b", ">6 cm / any node with clinical extranodal extension"]], "W_t9oral W_t9lar", "N1–N3a: without extranodal extension. Also used for larynx"),
+  T(["Stage", "Oral cavity, p16-negative oropharynx, larynx and hypopharynx"], [
+   ["I / II", "T1 N0 / T2 N0"], ["III", "T3 N0; T1–3 N1"], ["IVA", "T4a N0–2; T1–3 N2"], ["IVB", "T4b any N; any T N3"], ["IVC", "M1"]], "W_t9oral W_t9pha W_t9lar"),
+  ("In the ninth edition, unequivocal extranodal extension for clinical N3 may be defined by imaging.", "W_t9upd"),
+  ("Measure radiologic DOI from a plane just beneath the closest intact mucosa to the deepest point. Tumor thickness starts at the tumor surface instead.", "W_t9upd | W_t9upd"),
+  ("The 2026 AJCC list keeps the eighth edition for oral cavity, larynx, hypopharynx and p16-negative oropharynx, so state which system you report.", "W_ajcc26"),
   ("Superficial erosion of bone or tooth socket by a gingival tumor is not T4.", "41669739"),
   ("Contrast-enhanced MRI is preferred for tongue and floor of mouth; post-contrast T1 correlates best with pathological DOI. Edema and inflammation can exaggerate it.", "41669739"),
   ("CT is best for cortical bone. The puffed-cheek technique separates mucosa from the alveolar ridge.", "41669739"),
@@ -114,6 +148,24 @@ chap("hc-lar", "腫瘤｜喉癌與下咽癌 Larynx and hypopharynx", "", [
   ("Laryngeal cancer reaching the pre-epiglottic or paraglottic space is at least T3; these spaces cannot be seen at laryngoscopy.", "28627987"),
   ("Laryngeal cartilage invasion: MRI is more sensitive than CT, but peritumoral inflammation can mimic it. Inflamed cartilage is brighter on T2 and enhances more than the tumor.", "28627987"),
   ("Supraglottic tumors drain mainly to upper jugular nodes; glottic tumors have sparse lymphatic drainage.", "28627987"),
+ ]),
+ ("Larynx T category: UICC ninth edition", [
+  T(["T", "Supraglottis", "Glottis"], [
+   ["T1", "One subsite, mobile cords", "Cords only, mobile (T1a one, T1b both)"],
+   ["T2", "More than one subsite, glottis or outside supraglottis; not fixed", "Supraglottis or subglottis, or impaired mobility"],
+   ["T3", "Fixed cord, postcricoid area, pre-epiglottic or paraglottic space, or inner thyroid cortex", "Fixed cord, paraglottic space or inner thyroid cortex"],
+   ["T4a", "Through thyroid cartilage or beyond the larynx", "Through outer thyroid cortex or beyond the larynx"],
+   ["T4b", "Prevertebral space, encased carotid or mediastinum", "Same"]], "W_t9lar"),
+  ("Subglottis: T2 reaches the cords, T3 has cord fixation, and T4a invades cricoid or thyroid cartilage or goes beyond the larynx.", "W_t9lar"),
+ ]),
+ ("Hypopharynx T category: UICC ninth edition", [
+  T(["T", "Extent"], [
+   ["T1", "One subsite and ≤2 cm"],
+   ["T2", "More than one subsite or adjacent site, or >2 to 4 cm; hemilarynx not fixed"],
+   ["T3", ">4 cm, fixed hemilarynx, or esophageal mucosa"],
+   ["T4a", "Thyroid or cricoid cartilage, hyoid, thyroid gland, esophagus beyond mucosa, or central soft tissue"],
+   ["T4b", "Prevertebral fascia, encased carotid or mediastinum"]], "W_t9pha"),
+  ("Stage groups are the same as for oral cavity.", "W_t9pha W_t9oral"),
  ]),
  ("Larynx preservation", [
   ("A 2025 international Delphi process approved 137 statements covering T2–T4a disease, salvage surgery and surveillance.", "40318658"),
@@ -146,6 +198,13 @@ chap("hc-sal", "腫瘤｜唾液腺 Salivary glands", "", [
    ["N1", "1–3 nodes without extranodal extension"],
    ["N2", ">3 nodes, or any extranodal extension"]],
    "41787039 41678147", "Clinical staging uses the node count and extranodal extension seen on imaging"),
+  T(["T", "Extent"], [
+   ["T1 / T2", "≤2 cm / >2 to 4 cm, inside the gland"],
+   ["T3", ">4 cm, or gross extension outside the gland"],
+   ["T4a", "Adjacent skin, bone, cartilage, solid organ, esophagus, trachea or a named nerve"],
+   ["T4b", "Encased carotid, skull base, spine, intracranial, orbital apex, prevertebral or masticator space, or mediastinum"]], "W_t9sal"),
+  T(["Stage", "TNM"], [
+   ["I / II", "T1 N0 / T2 N0"], ["IIIA", "T3–4 N0; T1–2 N1"], ["IIIB", "T1–2 N2; T3–4 N1–2"], ["IV", "M1"]], "W_t9sal"),
   ("Five-year survival in the derivation cohort was 87.2% for N0 and 41.4% with pathological extranodal extension.", "41678147"),
  ]),
  ("AI on ultrasound", [
@@ -477,6 +536,19 @@ chap("hh-ca", "甲狀腺｜甲狀腺癌與消融 Thyroid cancer and ablation", "
    "33660459", "Imaging steps"),
   ("Metastatic node on CT: strong or heterogeneous enhancement, cystic change or calcification. Up to 61% are <10 mm, so do not rely on size.", "33660459"),
   ("Iodinated contrast is not contraindicated, but it alters iodine uptake for months and may delay radioiodine.", "33660459"),
+ ]),
+ ("Thyroid cancer TNM: UICC ninth edition", [
+  T(["Category", "Definition"], [
+   ["T1a / T1b", "≤1 cm / >1 to 2 cm, inside the thyroid"],
+   ["T2 / T3a", ">2 to 4 cm / >4 cm, inside the thyroid"],
+   ["T3b", "Gross extension into strap muscles"],
+   ["T4a", "Subcutaneous tissue, larynx, trachea, esophagus or recurrent laryngeal nerve"],
+   ["T4b", "Prevertebral fascia, mediastinal vessels or encased carotid"],
+   ["N1a / N1b", "Level VI or upper mediastinum / levels I–V or retropharyngeal"]], "W_t9thy"),
+  T(["Papillary or follicular", "Stage"], [
+   ["Under 55 years", "I: M0. II: M1"],
+   ["55 years or older", "I: T1–2 N0. II: T3 N0 or T1–3 N1. III: T4a. IVA: T4b. IVB: M1"]], "W_t9thy"),
+  ("The 2026 AJCC list still keeps the eighth edition for thyroid.", "W_ajcc26"),
  ]),
  ("Reading: active surveillance by ultrasound", [
   ("Ideal tumor: solitary papillary microcarcinoma inside the gland, away from the capsule, without nodal metastasis.", "40140733"),

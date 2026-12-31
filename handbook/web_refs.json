@@ -28,5 +28,50 @@
   "t": "2023 ISCD Official Positions: Adult",
   "s": "International Society for Clinical Densitometry",
   "u": "https://iscd.org/wp-content/uploads/2024/03/2023-ISCD-Adult-Positions.pdf"
+ },
+ "W_uicc9": {
+  "t": "TNM Classification of Malignant Tumours, 9th edition: publications and resources",
+  "s": "UICC, 2025–2026",
+  "u": "https://www.uicc.org/what-we-do/sharing-knowledge/tnm/publications-and-resources"
+ },
+ "W_ajcc26": {
+  "t": "AJCC Current Staging System 2026",
+  "s": "American Joint Committee on Cancer, 2026",
+  "u": "https://www.facs.org/media/c5ik5tkr/ajcc-current-staging-system-2026.pdf"
+ },
+ "W_t9upd": {
+  "t": "TNM 9th edition: updates",
+  "s": "UICC, April 2026",
+  "u": "https://www.uicc.org/sites/default/files/2026-04/tnm-9th-updates-april-2026.pdf"
+ },
+ "W_t9pha": {
+  "t": "UICC TNM 9th edition staging sheet: Pharynx",
+  "s": "NHS England NDRS, 2026",
+  "u": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/pharynx"
+ },
+ "W_t9oral": {
+  "t": "UICC TNM 9th edition staging sheet: Oral cavity and mucosal lip",
+  "s": "NHS England NDRS, 2026",
+  "u": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/oral-cavity-and-mucosal-lip"
+ },
+ "W_t9lar": {
+  "t": "UICC TNM 9th edition staging sheet: Larynx",
+  "s": "NHS England NDRS, 2026",
+  "u": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/larynx"
+ },
+ "W_t9sal": {
+  "t": "UICC TNM 9th edition staging sheet: Salivary glands",
+  "s": "NHS England NDRS, 2026",
+  "u": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/salivary-glands"
+ },
+ "W_t9thy": {
+  "t": "UICC TNM 9th edition staging sheet: Thyroid gland",
+  "s": "NHS England NDRS, 2026",
+  "u": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/thyroid-gland"
+ },
+ "W_ajhpv": {
+  "t": "AJCC Oropharynx (HPV-Associated) and Salivary Glands: insights from the expert panel",
+  "s": "American Joint Committee on Cancer",
+  "u": "https://www.facs.org/media/ov3f0ch0/ajcc-oropharynx-hpv-associated-and-salivary-glands-insights-from-expert-panel.pdf"
  }
 }
