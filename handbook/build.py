@@ -36,9 +36,9 @@ for f in ("rad_refs.json", "rad_web_refs.json"):   # 放射重點筆記補充用
 MRI = json.loads((D / "mri_links.json").read_text("utf-8"))
 UPDATED = "2026-12-31"
 PAGES = {
- "neuro": {"{{TITLE}}": "神經放射重點筆記", "{{ORG}}": "neuro", "{{PARTS}}": "腦部、脊椎與周邊神經、神經介入，各主題章先列影像判讀重點", "{{OTHERS}}": '<a href="hn.html">看頭頸放射重點筆記 →</a><a href="msk.html">看骨骼肌肉放射重點筆記 →</a>', "{{HINT}}": "ARIA、RANO", "{{TC}}": "#d9d4f1"},
- "hn": {"{{TITLE}}": "頭頸放射重點筆記", "{{ORG}}": "hn", "{{PARTS}}": "頭頸腫瘤、顳骨鼻竇眼眶、甲狀腺與副甲狀腺，各主題章先列影像判讀重點", "{{OTHERS}}": '<a href="neuro.html">看神經放射重點筆記 →</a><a href="msk.html">看骨骼肌肉放射重點筆記 →</a>', "{{HINT}}": "NI-RADS", "{{TC}}": "#c8e2dd"},
- "msk": {"{{TITLE}}": "骨骼肌肉放射重點筆記", "{{ORG}}": "msk", "{{PARTS}}": "關節與肌肉、腫瘤感染代謝、外傷術後介入，各主題章先列影像判讀重點", "{{OTHERS}}": '<a href="neuro.html">看神經放射重點筆記 →</a><a href="hn.html">看頭頸放射重點筆記 →</a>', "{{HINT}}": "meniscus", "{{TC}}": "#f0d9c5"},
+ "neuro": {"{{TITLE}}": "神經放射重點筆記", "{{ORG}}": "neuro", "{{PARTS}}": "腦部、脊椎與周邊神經、神經介入，各主題章先列影像判讀重點", "{{OTHERS}}": '<b aria-current="page">神經</b><a href="hn.html">頭頸</a><a href="msk.html">骨骼肌肉</a>', "{{HINT}}": "ARIA、RANO", "{{TC}}": "#d9d4f1"},
+ "hn": {"{{TITLE}}": "頭頸放射重點筆記", "{{ORG}}": "hn", "{{PARTS}}": "頭頸腫瘤、顳骨鼻竇眼眶、甲狀腺與副甲狀腺，各主題章先列影像判讀重點", "{{OTHERS}}": '<a href="neuro.html">神經</a><b aria-current="page">頭頸</b><a href="msk.html">骨骼肌肉</a>', "{{HINT}}": "NI-RADS", "{{TC}}": "#c8e2dd"},
+ "msk": {"{{TITLE}}": "骨骼肌肉放射重點筆記", "{{ORG}}": "msk", "{{PARTS}}": "關節與肌肉、腫瘤感染代謝、外傷術後介入，各主題章先列影像判讀重點", "{{OTHERS}}": '<a href="neuro.html">神經</a><a href="hn.html">頭頸</a><b aria-current="page">骨骼肌肉</b>', "{{HINT}}": "meniscus", "{{TC}}": "#f0d9c5"},
 }
 USED = set()
 def make(key0, P):

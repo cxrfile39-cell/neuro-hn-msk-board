@@ -92,7 +92,15 @@ html[data-org=msk]:not(.dk){--bg:#f7eadf;--panel:#fcf5ed;--head:#f0d9c5;--line:#
 html[data-org=msk].dk{--acc:#f0a878;--soft:#38230f}
 html .top,html.dk .top{background:var(--head,var(--panel));color:var(--ink);border-top:4px solid var(--acc)}
 html .top p,html.dk .top p{color:var(--mut)}html .top a,html.dk .top a{color:var(--acc)}
-.top p a+a{margin-left:18px}
+.top .meta{margin:3px 0 0;font-size:14px;font-variant-numeric:tabular-nums}
+.sw{display:flex;gap:8px;margin:14px 0 0;max-width:560px}
+.seg{flex:1;display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:3px;padding:3px;border-radius:11px;background:color-mix(in srgb,var(--acc) 13%,transparent)}
+html .top .seg>*,html .top .mr{display:flex;align-items:center;justify-content:center;min-height:40px;padding:4px 6px;border-radius:9px;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
+html .top .seg a{color:var(--ink)}html .top .seg b{background:var(--acc);color:var(--panel)}
+html .top .mr{padding:4px 12px;border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);border-radius:11px;background:var(--panel)}
+.about{margin:10px 0 0;font-size:14px;color:var(--mut);max-width:68ch}.about summary{cursor:pointer;padding:4px 0;width:fit-content}.about ul{margin:4px 0 0;padding-left:20px;list-style:disc}.about li{list-style:disc}.ch h2{text-wrap:balance}.about li{margin:3px 0}
+.top a:focus-visible,.about summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media print{.sw,.about summary{display:none}}
 </style>
 <script>try{if(localStorage.getItem("nm_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <style>/* 回放射重點筆記：寬螢幕放在工具列；手機（≤860px）改放頁首與目錄最上方，避免擠壓「目錄」鍵 */
@@ -106,11 +114,16 @@ html .top p,html.dk .top p{color:var(--mut)}html .top a,html.dk .top a{color:var
 </head>
 <body>
 <div class="top"><a class="radtop" data-radback href="https://cxrfile39-cell.github.io/radiology-board/handbook/">‹ 回放射重點筆記</a><br class="radtop"><h1>{{TITLE}}</h1>
-<p>個人整理，僅供參考，非任何學會或醫院的官方文件。內容分{{PARTS}}，共 {{NI}} 條重點、{{NR}} 筆來源。醫學內容以英文書寫並沿用原文獻術語。點條文後的數字即可看出處。藥物與處置建議以國外指引為主，未核對台灣適應症或健保給付。</p>
-<p>{{OTHERS}}<a href="https://cxrfile39-cell.github.io/mri-board/">MRI 原理互動教室 →</a></p></div>
+<p class="meta">{{NI}} 條重點 · {{NR}} 筆來源 · 更新 {{UPD}}</p>
+<div class="sw"><div class="seg" role="group" aria-label="切換筆記">{{OTHERS}}</div><a class="mr" href="https://cxrfile39-cell.github.io/mri-board/">MRI 原理</a></div>
+<details class="about"><summary>個人整理，僅供參考。使用說明</summary><ul>
+<li>內容分{{PARTS}}。醫學內容以英文書寫並沿用原文獻術語。</li>
+<li>點條文後的數字可看出處。</li>
+<li>讀熟了就勾選條目前的方框；開啟「隱藏已熟悉」，只留下還要複習的。目錄右側數字是「已熟悉／總數」。勾選紀錄只存在這台裝置，不會上傳。</li>
+<li>非任何學會或醫院的官方文件。藥物與處置建議以國外指引為主，未核對台灣適應症或健保給付。</li></ul></details></div>
 <div class="bar"><a class="home" href="../" title="回神經頭頸骨肌面板首頁">‹ 回首頁</a><a class="home rad" data-radback href="https://cxrfile39-cell.github.io/radiology-board/handbook/" title="回放射重點筆記">‹ 放射筆記</a><button id="toc" type="button" aria-expanded="false" aria-controls="nav"><b>☰ 目錄</b><span id="here"></span></button><button id="share" type="button" title="分享這一節的連結" aria-label="分享這一節的連結"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3.5"/><path d="M7.5 7.5 12 3l4.5 4.5"/><path d="M7 11H5.5v9.5h13V11H17"/></svg><span>分享</span></button><label title="隱藏已勾選（已熟悉）的條目"><input type="checkbox" id="todo">隱藏已熟悉</label><input type="search" id="q" placeholder="搜尋，例如 {{HINT}}" aria-label="搜尋筆記"></div>
 <div class="wrap"><nav id="nav" aria-label="目錄"><a class="radnav" data-radback href="https://cxrfile39-cell.github.io/radiology-board/handbook/"><span>‹ 回放射重點筆記</span></a>{{NAV}}<a href="#refs"><span>參考文獻</span><i>{{NR}}</i></a></nav>
-<main><p class="hint"><input type="checkbox" checked disabled aria-hidden="true"><span><b>條目前的方框：讀熟了就打勾。</b>開啟上方「隱藏已熟悉」，就只留下還要複習的條目。目錄右側數字是「已熟悉／總數」。勾選紀錄只存在這台裝置的瀏覽器，不會上傳。</span></p>{{BODY}}<p id="none" class="hide">找不到符合的條目，換個關鍵字或取消「隱藏已熟悉」。</p>
+<main>{{BODY}}<p id="none" class="hide">找不到符合的條目，換個關鍵字或取消「隱藏已熟悉」。</p>
 <section class="ch" id="refs"><header><h2>參考文獻</h2><p class="ex">「核對依據」表示撰寫時實際讀到的範圍：全文、全文節錄（只讀相關段落）、摘要或網頁。只讀到摘要的條目，引用前請自行查閱原文。</p></header><ol class="refs">{{REFS}}</ol></section></main></div>
 <div id="toast" role="status"></div>
 <footer>更新：{{UPD}}。個人整理，僅供參考；非任何學會或醫院的官方文件，不能取代院內規範或原始文獻；藥物劑量與處置請以現行指引為準。文獻資料取自 PubMed。製作：JHC，以 Claude 協助整理。</footer>
