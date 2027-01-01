@@ -1,4 +1,9 @@
 const REFS={
+"10589174": {
+"t": "Imaging of the parapharyngeal space",
+"s": "Farina D et al. JBR-BTR 1999;82:234-9",
+"lv": "摘要"
+},
 "12223380": {
 "t": "Brain abscess and necrotic brain tumor: discrimination with proton MR spectroscopy and diffusion-weighted imaging",
 "s": "Lai et al. AJNR Am J Neuroradiol 2002;23:1369-77",
@@ -19,6 +24,16 @@ const REFS={
 "s": "Thoeny Cancer Imaging 2007;7:52-62",
 "lv": "全文"
 },
+"18261527": {
+"t": "Imaging of the parapharyngeal space",
+"s": "Stambuk HE et al. Otolaryngol Clin North Am 2008;41:77-101, vi",
+"lv": "摘要"
+},
+"19119337": {
+"t": "Nonvestibular schwannoma tumors in the cerebellopontine angle: a structured approach and management guidelines",
+"s": "Springborg JB et al. Skull Base 2008;18:217-27",
+"lv": "全文節錄"
+},
 "21161030": {
 "t": "Magnetic resonance imaging staging of nasopharyngeal carcinoma in the head and neck",
 "s": "King et al. World J Radiol 2010;2:159-65",
@@ -28,6 +43,11 @@ const REFS={
 "t": "Guidelines for imaging retinoblastoma: imaging principles and MRI standardization",
 "s": "de Graaf et al. Pediatr Radiol 2012;42:2-14",
 "lv": "全文"
+},
+"22695992": {
+"t": "ESR guidelines for the communication of urgent and unexpected findings",
+"s": "European Society of Radiology (ESR). Insights Imaging 2012;3:1-3",
+"lv": "全文節錄"
 },
 "23479129": {
 "t": "MRI characteristics of cysts and \"cyst-like\" lesions in and around the knee: what the radiologist needs to know",
@@ -169,6 +189,11 @@ const REFS={
 "s": "Freire V et al. Insights Imaging 2018;9:477-492",
 "lv": "全文節錄"
 },
+"29915937": {
+"t": "Diagnostic accuracy of an abbreviated MRI protocol for detecting radiographically occult hip and pelvis fractures in the elderly",
+"s": "Ross AB et al. Skeletal Radiol 2019;48:103-108",
+"lv": "摘要"
+},
 "29934921": {
 "t": "Magnetic resonance imaging of arterial stroke mimics: a pictorial review",
 "s": "Adam G et al. Insights Imaging 2018;9:815-831",
@@ -253,6 +278,11 @@ const REFS={
 "t": "Multiparametric MRI: practical approach and pictorial review of a useful tool in the evaluation of brain tumours and tumour-like lesions",
 "s": "Sawlani V et al. Insights Imaging 2020;11:84",
 "lv": "全文節錄"
+},
+"32755182": {
+"t": "Diagnostic Accuracy of Limited MRI Protocols for Detecting Radiographically Occult Hip Fractures: A Systematic Review and Meta-Analysis",
+"s": "Wilson MP et al. AJR Am J Roentgenol 2020;215:559-567",
+"lv": "摘要"
 },
 "32804284": {
 "t": "Traumatic and non-traumatic bone marrow edema in ankle MRI: a pictorial essay",
@@ -709,9 +739,91 @@ const REFS={
 "s": "Miao J et al. Quant Imaging Med Surg 2026;16:975",
 "lv": "全文節錄"
 },
+"W_bali": {
+"t": "Diffusion weighted imaging: Technique and applications",
+"s": "Baliyan 等 World J Radiol 2016;8:785-798",
+"u": "https://doi.org/10.4329/wjr.v8.i9.785",
+"lv": "全文節錄"
+},
+"W_chav": {
+"t": "Diffusion-weighted imaging in pediatric body MR imaging: principles, technique, and emerging applications",
+"s": "Chavhan 等 Radiographics 2014;34:E73-88",
+"u": "https://doi.org/10.1148/rg.343135047",
+"lv": "摘要"
+},
+"W_ferr": {
+"t": "Cardiovascular magnetic resonance artefacts",
+"s": "Ferreira 等 J Cardiovasc Magn Reson 2013;15:41",
+"u": "https://doi.org/10.1186/1532-429X-15-41",
+"lv": "全文節錄"
+},
+"W_grande": {
+"t": "Fat-suppression techniques for 3-T MR imaging of the musculoskeletal system",
+"s": "Del Grande 等 Radiographics 2014;34:217-33",
+"u": "https://doi.org/10.1148/rg.341135130",
+"lv": "全文節錄"
+},
+"W_harg": {
+"t": "Metal-induced artifacts in MRI",
+"s": "Hargreaves 等 AJR Am J Roentgenol 2011;197:547-55",
+"u": "https://doi.org/10.2214/AJR.11.7364",
+"lv": "全文節錄"
+},
+"W_huang": {
+"t": "Body MR Imaging: Artifacts, k-Space, and Solutions",
+"s": "Huang 等 Radiographics 2015;35:1439-60",
+"u": "https://doi.org/10.1148/rg.2015140289",
+"lv": "全文節錄"
+},
+"W_krup": {
+"t": "Artifacts in magnetic resonance imaging",
+"s": "Krupa 等 Pol J Radiol 2015;80:93-106",
+"u": "https://doi.org/10.12659/PJR.892628",
+"lv": "全文節錄"
+},
+"W_lebi": {
+"t": "Artifacts and pitfalls in diffusion MRI",
+"s": "Le Bihan 等 J Magn Reson Imaging 2006;24:478-88",
+"u": "https://doi.org/10.1002/jmri.20683",
+"lv": "摘要"
+},
+"W_neck": {
+"t": "Approach to Masses in Head and Neck Spaces",
+"s": "In: Diseases of the Brain, Head and Neck, Spine 2024–2027. IDKD Springer Series, 2024:237-249",
+"u": "https://link.springer.com/chapter/10.1007/978-3-031-50675-8_16",
+"lv": "網頁節錄"
+},
+"W_pedi": {
+"t": "MRI Questions：Choosing phase- and frequency-encode directions",
+"s": "MRI 問答教學網站（Elster AD）",
+"u": "https://mriquestions.com/pefe-direction-choice.html",
+"lv": "網頁"
+},
+"W_stuck": {
+"t": "Hyperintensity in the subarachnoid space on FLAIR MRI",
+"s": "Stuckey 等 AJR Am J Roentgenol 2007;189:913-21",
+"u": "https://doi.org/10.2214/AJR.07.2424",
+"lv": "摘要"
+},
 "W_t9lar": {
 "t": "UICC TNM 9th edition staging sheet: Larynx",
 "s": "NHS England NDRS, 2026",
 "u": "https://digital.nhs.uk/ndrs/data/cancer-data-training-materials/staging-sheets-v9/larynx"
+},
+"W_xu": {
+"t": "Can diffusion-weighted imaging be used to differentiate brain abscess from other ring-enhancing brain lesions? A meta-analysis",
+"s": "Xu 等 Clin Radiol 2014;69:909-15",
+"u": "https://doi.org/10.1016/j.crad.2014.04.012",
+"lv": "摘要"
+},
+"22347937": {
+"t": "Good practice for radiological reporting. Guidelines from the European Society of Radiology (ESR)",
+"s": "European Society of Radiology (ESR). Insights Imaging 2011;2:93-96",
+"lv": "全文節錄"
+},
+"32082462": {
+"t": "Imaging spectrum of meningiomas: a review of uncommon imaging appearances and their histopathological and prognostic significance",
+"s": "Krishnan V et al. Pol J Radiol 2019;84:e630-e653",
+"lv": "全文節錄"
 }
 };

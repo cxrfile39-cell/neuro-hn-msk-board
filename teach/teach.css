@@ -88,3 +88,13 @@ table.cd td:first-child{background:var(--soft);padding:8px 12px;margin-bottom:5p
 table.cd td[data-h]:first-child:not([data-h=""])::before{content:attr(data-h);display:block;font-size:13.5px;font-weight:600;color:var(--mut)}
 table.cd td[data-h]:not(:first-child)::before{font-size:14.5px;font-weight:700;color:var(--acc);margin-top:3px}
 table.cd td[data-h]:not(:first-child)+td{border-top:1px solid var(--line);padding-top:4px}}
+
+/* 解剖標示 */
+.av{position:relative;background:#000;border-radius:8px;overflow:hidden}.av canvas{display:block;width:100%;height:auto}.av svg{display:none;position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.av.on canvas{width:75.95%;margin-left:24.05%;border-radius:0}.av.on svg{display:block}
+.av line{stroke:#ffe27a;stroke-width:1}.av circle{fill:#ffe27a;stroke:#000;stroke-width:.6}.av rect{fill:#10151a;stroke:#ffe27a;stroke-width:.6}.av text{font:600 11.5px "IBM Plex Sans",system-ui,sans-serif;fill:#ffe9a3}
+.vw>.av{max-width:520px;margin:0 auto}.tg{display:block;margin:6px auto 0;border:1px solid var(--line);background:var(--in);border-radius:8px;padding:6px 12px;font-size:14.5px;cursor:pointer}.tg[aria-pressed=true]{border-color:var(--acc);color:var(--acc);font-weight:600}
+.tip{margin:6px 0 0;font-size:14px;color:var(--mut);text-align:center}.lab .im canvas,.q canvas{cursor:zoom-in}
+.ana{display:grid;gap:14px;margin:14px 0}.ana figure{margin:0;max-width:560px}.ana figcaption{font-size:14.5px;color:var(--mut);margin-top:4px}
+#zm{width:min(680px,calc(100vw - 16px));max-width:none;border:1px solid var(--acc);border-radius:12px;background:var(--panel);color:var(--ink);padding:10px}#zm::backdrop{background:rgb(0 0 0/.6)}#zm p{margin:8px 4px;font-size:15px}.zb{display:flex;gap:8px;flex-wrap:wrap}
+@media (max-width:900px){.vw>.av{max-width:min(100%,58vh)}.vw>canvas{max-width:none}}
