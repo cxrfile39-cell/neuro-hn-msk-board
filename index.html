@@ -13,7 +13,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="神經頭頸骨肌">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <style>
 :root{
   --bg:#0f1316; --panel:#161b1f; --line:#262d33; --ink:#e6e9eb; --mut:#8a959e; --dim:#5d6870;
@@ -336,6 +336,7 @@ header:not(.ctl) .ctrl{display:none}
 .tch a{flex:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 10px;min-height:46px;padding:6px 8px;border:1px solid var(--gc);border-radius:11px;background:var(--panel);color:var(--gc);text-decoration:none;text-align:center;line-height:1.35}
 .tch b{font-size:16px;font-weight:600}.tch span{font-size:14px;color:var(--mut)}.tch a:hover b{text-decoration:underline}
 </style>
+<style>#add,.custom button{white-space:nowrap;flex:none}.parts button{white-space:nowrap}@media (max-width:375px){.parts button{font-size:12.5px!important;padding-inline:0!important;letter-spacing:-.03em}}</style>
 <script>try{if(localStorage.getItem("nm_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -450,10 +451,12 @@ const PM = t => "https://pubmed.ncbi.nlm.nih.gov/?term=" + encodeURIComponent(t)
 const GUIDE = '(guideline[pt] OR practice guideline[pt] OR consensus[ti] OR "appropriateness criteria"[ti] OR recommendation*[ti] OR "reporting and data system"[ti] OR statement[ti])';
 const IMG = '(imaging[tiab] OR radiolog*[tiab] OR CT[tiab] OR MRI[tiab] OR MR[ti] OR PET[tiab] OR "magnetic resonance"[tiab] OR "computed tomography"[tiab] OR ultrasound[tiab] OR ultrasonograph*[tiab] OR radiograph*[tiab] OR scintigraph*[tiab] OR DXA[tiab] OR neurography[tiab] OR "image-guided"[tiab] OR thrombectomy[tiab] OR endovascular[tiab] OR embolization[tiab] OR embolisation[tiab] OR ablation[tiab] OR vertebroplasty[tiab])';   // 影像限定詞
 const EU = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/";
-let AB = null;   // abstracts.json：PMID → 摘要（首頁顯示後才在背景載入）
-const absHTML = id => { const t = AB && AB[id]; if(!t) return "";
-  const ps = t.split("\n").map(l => { const m = l.match(/^([A-Z][A-Z &\/,-]{2,40}):\s+(.*)$/); return m ? `<p><b>${esc(m[1])}</b> ${esc(m[2])}</p>` : `<p>${esc(l)}</p>`; }).join("");
-  return `<details class="ab"><summary>摘要</summary><div class="abx">${ps}</div></details>`; };
+let AB = null;   // abstracts.json：PMID → 摘要（點「摘要」才載入）
+const absBody = id => { const t = AB && AB[id]; if(!t) return "<p>PubMed 未提供摘要，內容請看原文。</p>";
+  return t.split("\n").map(l => { const m = l.match(/^([A-Z][A-Z &\/,-]{2,40}):\s+(.*)$/); return m ? `<p><b>${esc(m[1])}</b> ${esc(m[2])}</p>` : `<p>${esc(l)}</p>`; }).join(""); };
+const absHTML = id => id ? `<details class="ab" data-ab="${esc(id)}"><summary>摘要</summary><div class="abx">${AB?absBody(id):""}</div></details>` : "";
+let abP = null; const loadAB = () => abP ??= fetch("abstracts.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(a=>AB=a).catch(e=>{abP=null;throw e});   /* 摘要檔很大，點「摘要」才下載 */
+document.addEventListener("toggle", e => { const d=e.target; if(!d.matches?.("details[data-ab]")||!d.open) return; const x=d.querySelector(".abx"); if(AB){x.innerHTML=absBody(d.dataset.ab);return} x.textContent="讀取摘要中…"; loadAB().then(()=>{x.innerHTML=absBody(d.dataset.ab)}).catch(()=>{x.textContent="讀取失敗，請收合後再點一次。"}); }, true);
 let FEED = null; // feed.json：GitHub Actions 每天用 NCBI API key 查好的結果（網頁本身不帶 key）
 let D = {latest:"",groups:[],gen:[],panels:[]};
 const LS = {get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}, set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
@@ -664,7 +667,7 @@ const LINKS=(()=>{
 const MRIB="https://cxrfile39-cell.github.io/mri-board/", MRIN={"contrast": "影像對比 TR／TE／TI", "fat": "脂肪抑制與 Dixon", "diffusion": "擴散 DWI／ADC", "flow": "血流與 MRA", "perfusion": "灌流 Perfusion", "swi": "SWI", "mrs": "MRS", "artifact": "假影 Artifacts", "safety": "MRI 安全"},
   MRIP={"stroke":["diffusion","perfusion","flow","swi"],"hem":["swi","diffusion"],"tumor":["diffusion","perfusion"],"dem":["swi","diffusion"],"ms":["contrast","swi"],"epi":["contrast","swi"],"inf":["diffusion","perfusion"],"tbi":["swi","diffusion"],"degen":["artifact"],"strauma":["fat"],"cord":["diffusion"],"spinf":["diffusion"],"smet":["fat"],"evt":["diffusion","perfusion"],"aneu":["flow","artifact"],"npc":["diffusion","fat"],"opc":["diffusion"],"sal":["diffusion"],"tbone":["diffusion","safety"],"sinus":["diffusion"],"orbit":["diffusion"],"jaw":["diffusion"],"hninf":["diffusion"],"rheum":["fat"],"ank":["artifact"],"bone":["fat","diffusion"],"soft":["diffusion"],"marrow":["fat","diffusion"],"mskinf":["fat"],"osteop":["fat"],"arthro":["artifact","fat"],"pedm":["diffusion"]};
 /* MRI 教學頁：首頁按鈕，以及各主題「查詢連結」直接到對應章節 */
-const TV="4", TEACH={n:["neuro","神經 MRI 教學"],h:["hn","頭頸 MRI 教學"],m:["msk","骨骼肌肉 MRI 教學"]},
+const TV="5", TEACH={n:["neuro","神經 MRI 教學"],h:["hn","頭頸 MRI 教學"],m:["msk","骨骼肌肉 MRI 教學"]},
   TCH={"stroke": "neuro#stroke", "evt": "neuro#stroke", "hem": "neuro#blood", "tumor": "neuro#tumor", "dem": "neuro#dem", "ms": "neuro#ms", "epi": "neuro#epi", "inf": "neuro#inf", "csf": "neuro#csf", "tbi": "neuro#blood", "degen": "neuro#degen", "cord": "neuro#cord", "spinf": "neuro#spinf", "smet": "neuro#spinf", "npc": "hn#npc", "opc": "hn#oral", "lar": "hn#lar", "sal": "hn#sal", "tbone": "hn#tb", "sinus": "hn#sino", "orbit": "hn#orb", "jaw": "hn#jaw", "hninf": "hn#vas", "shl": "msk#shl", "elw": "msk#elw", "hip": "msk#hip", "knee": "msk#men", "ank": "msk#ank", "rheum": "msk#rhe", "bone": "msk#bone", "soft": "msk#soft", "marrow": "msk#mar", "mskinf": "msk#inf", "arthro": "msk#metal", "musc": "msk#mus", "oral": "hn#oral", "node": "hn#node", "nirads": "hn#post", "sbase": "hn#pns", "hear": "hn#cpa", "cart": "msk#lig"};
 const teachA=(f,c,t)=>`<a href="teach/${f}.html?v=${TV}${c?"#"+c:""}">${t}</a>`;
 function linksHTML(s){
@@ -808,8 +811,8 @@ addEventListener("pointerdown",()=>{mriY=null},{once:true,passive:true});
 function mriBack(){ if(mriY!==null) scrollTo(0,+mriY); }
 addEventListener("click",e=>{const a=e.target.closest("a"); if(a&&a.href.includes("/mri-board/")) try{sessionStorage.setItem("nm_mriy",Math.round(scrollY))}catch(x){}});
 readHash();
-Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; if(!state.sel){ state.part="n"; state.sel=D.panels.filter(s=>s.grp[0]==="n").map(s=>s.id); } /* 第一次打開先顯示神經，之後記住上次選擇 */ render();
-  mriBack(); fetch("abstracts.json?v="+Date.now()).then(r=>r.ok?r.json():null).then(a=>{ if(a){ AB=a; render(); mriBack(); } }).catch(()=>{});}).catch(()=>{document.getElementById("grid").innerHTML='<div class="empty">資料載入失敗，請重新整理。</div>';});
+Promise.all([fetch("data.json").then(r=>r.json()), fetch("feed.json").then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; if(!state.sel){ state.part="n"; state.sel=D.panels.filter(s=>s.grp[0]==="n").map(s=>s.id); } /* 第一次打開先顯示神經，之後記住上次選擇 */ render();
+  mriBack(); }).catch(()=>{document.getElementById("grid").innerHTML='<div class="empty">資料載入失敗，請重新整理。</div>';});
 </script>
 <!-- 重新整理按鈕：只在「加到主畫面」打開時出現（瀏覽器有自己的重新整理；在整合入口頁 iframe 中也不顯示） -->
 <style>
@@ -831,8 +834,8 @@ Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.jso
   const b=document.getElementById("pwaReload");
   let framed=true; try{framed=window.self!==window.top}catch(e){}
   const standalone=window.navigator.standalone===true||(window.matchMedia&&matchMedia("(display-mode: standalone)").matches);
-  if(b&&standalone&&!framed){b.classList.add("show");const sh=document.getElementById("pwaShare"); if(sh) sh.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");location.reload()})}
+  if(b&&standalone&&!framed){b.classList.add("show");const sh=document.getElementById("pwaShare"); if(sh) sh.classList.add("show");b.addEventListener("click",()=>{b.classList.add("spin");window.hardReload?hardReload():location.reload()})}
 }
 </script>
-</body>
+<script>document.addEventListener("click",e=>{const a=e.target.closest(".big a,.tch a");if(a)a.classList.add("go")});addEventListener("pageshow",()=>document.querySelectorAll("a.go").forEach(a=>a.classList.remove("go")))</script><script src="nowrap.js?v=1"></script><script src="reload.js?v=1"></script></body>
 </html>

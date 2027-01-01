@@ -98,3 +98,4 @@ table.cd td[data-h]:not(:first-child)+td{border-top:1px solid var(--line);paddin
 .ana{display:grid;gap:14px;margin:14px 0}.ana figure{margin:0;max-width:560px}.ana figcaption{font-size:14.5px;color:var(--mut);margin-top:4px}
 #zm{width:min(680px,calc(100vw - 16px));max-width:none;border:1px solid var(--acc);border-radius:12px;background:var(--panel);color:var(--ink);padding:10px}#zm::backdrop{background:rgb(0 0 0/.6)}#zm p{margin:8px 4px;font-size:15px}.zb{display:flex;gap:8px;flex-wrap:wrap}
 @media (max-width:900px){.vw>.av{max-width:min(100%,58vh)}.vw>canvas{max-width:none}}
+#cp{z-index:50}#cp .btn{display:flex;width:max-content;margin-left:auto}body:has(#cp:not([hidden])) #appRl,body:has(#cp:not([hidden])) #upd{display:none!important}sup:not(.x){white-space:nowrap}

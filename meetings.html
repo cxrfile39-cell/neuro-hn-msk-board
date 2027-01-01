@@ -51,4 +51,4 @@ function draw(){
 $("#f").onclick=e=>{const b=e.target.closest("button");if(!b)return;k=b.dataset.k;history.replaceState(null,"",k?"?a="+k:location.pathname);draw()};
 $("#o").onclick=e=>{const b=e.target.closest(".cal");if(b)ics(D.items[b.dataset.i])};
 fetch("meetings.json?v="+Date.now()).then(r=>r.json()).then(d=>{D=d;$("#up").textContent="神經、頭頸、骨骼肌肉與綜合放射，更新 "+d.updated;draw()}).catch(()=>$("#o").innerHTML="<p>資料載入失敗，請重新整理。</p>");
-</script></body></html>
+</script><script src="nowrap.js?v=1"></script><script src="reload.js?v=1"></script></body></html>

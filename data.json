@@ -208,7 +208,7 @@
      "o": "AJNR Am J Neuroradiol",
      "t": "Volumetric Postcontrast T1 Turbo Spin-Echo vs Gradient-Recalled Echo MR Sequences for Detecting Brain Metastases: A Systematic Review and Meta-Analysis",
      "u": "https://pubmed.ncbi.nlm.nih.gov/41819794/",
-     "p": "偵測腦轉移：顯影後 3D T1 TSE 的敏感度高於 GRE，小病灶差異最大，但偽陽性略多。"
+     "p": "偵測腦轉移：post-contrast 3D TSE T1WI 的敏感度高於 GRE，小病灶差異最大，但偽陽性略多。"
     },
     {
      "w": "2026-12-31",
@@ -728,7 +728,7 @@
      "o": "AO Spine · Global Spine J",
      "t": "AO Spine Clinical Practice Recommendations for Diagnosis and Management of Degenerative Cervical Myelopathy: Evidence Based Decision Making - A Review of Cutting Edge Recent Literature Related to Degenerative Cervical Myelopathy",
      "u": "https://pubmed.ncbi.nlm.nih.gov/40257837/",
-     "p": "退化性頸髓病變：有條件建議用擴散 MRI 訊號變化評估術後預後；前路與後路都適用時，預後相當。"
+     "p": "退化性頸髓病變：有條件建議用 diffusion MRI 訊號變化評估術後預後；前路與後路都適用時，預後相當。"
     }
    ]
   },
@@ -1261,7 +1261,7 @@
      "o": "Radiol Med",
      "t": "Interrater reliability of MRI Neck Imaging Reporting and Data System (NI-RADS) in the follow-up of nasopharyngeal carcinoma after radiation therapy",
      "u": "https://pubmed.ncbi.nlm.nih.gov/40167934/",
-     "p": "MRI NI-RADS 用於鼻咽癌放療後追蹤：整體判讀一致性中等（κ 0.41），擴散影像的一致性最高。"
+     "p": "MRI NI-RADS 用於鼻咽癌放療後追蹤：整體判讀一致性中等（κ 0.41），DWI 的一致性最高。"
     }
    ]
   },
@@ -1635,7 +1635,7 @@
      "o": "ESHNR · ESR Essentials · Eur Radiol",
      "t": "ESR Essentials: imaging of middle ear cholesteatoma-practice recommendations by the European Society of Head and Neck Radiology",
      "u": "https://pubmed.ncbi.nlm.nih.gov/39186104/",
-     "p": "中耳膽脂瘤：術前以 CT 為主；殘存病灶以非 EPI 擴散 MRI 偵測，術後追蹤至少 5 年。"
+     "p": "中耳膽脂瘤：術前以 CT 為主；殘存病灶以non-EPI DWI 偵測，術後追蹤至少 5 年。"
     }
    ]
   },
@@ -2411,7 +2411,7 @@
      "o": "ESSR · ESR Essentials · Eur Radiol",
      "t": "ESR essentials: MRI of the knee-practice recommendations by ESSR",
      "u": "https://pubmed.ncbi.nlm.nih.gov/38536461/",
-     "p": "膝關節 MRI 實務建議：三個正交平面，至少包含 T2 加權液體敏感與 T1 加權影像。"
+     "p": "膝關節 MRI 實務建議：三個正交平面，至少包含 對水敏感的 T2WI 與 T1WI。"
     },
     {
      "w": "2026-12-31",
@@ -2631,7 +2631,7 @@
      "o": "ESSR · ESR Essentials · Eur Radiol",
      "t": "ESR Essentials: bone marrow MRI in oncology-practice recommendations by the European Society of Musculoskeletal Radiology",
      "u": "https://pubmed.ncbi.nlm.nih.gov/41663831/",
-     "p": "腫瘤骨髓 MRI：疑似骨轉移或骨髓瘤時優先於 X 光、骨掃描與 CT；以 T2 Dixon 與擴散影像為核心序列。"
+     "p": "腫瘤骨髓 MRI：疑似骨轉移或骨髓瘤時優先於 X 光、骨掃描與 CT；以 T2 Dixon 與 DWI 為核心序列。"
     },
     {
      "w": "2026-12-31",
