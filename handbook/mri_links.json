@@ -1,0 +1,133 @@
+{
+ "base": "https://cxrfile39-cell.github.io/mri-board/",
+ "names": {
+  "contrast": "影像對比 TR／TE／TI",
+  "fat": "脂肪抑制與 Dixon",
+  "diffusion": "擴散 DWI／ADC",
+  "flow": "血流與 MRA",
+  "perfusion": "灌流 Perfusion",
+  "swi": "SWI",
+  "mrs": "MRS",
+  "artifact": "假影 Artifacts",
+  "safety": "MRI 安全"
+ },
+ "chapters": {
+  "nb-stroke": [
+   "diffusion",
+   "perfusion",
+   "flow",
+   "swi"
+  ],
+  "nb-hem": [
+   "swi",
+   "diffusion"
+  ],
+  "nb-tumor": [
+   "diffusion",
+   "perfusion"
+  ],
+  "nb-dem": [
+   "swi",
+   "diffusion"
+  ],
+  "nb-ms": [
+   "contrast",
+   "swi"
+  ],
+  "nb-epi": [
+   "contrast",
+   "swi"
+  ],
+  "nb-ped": [
+   "diffusion",
+   "mrs"
+  ],
+  "nb-inf": [
+   "diffusion",
+   "perfusion"
+  ],
+  "nb-tbi": [
+   "swi",
+   "diffusion"
+  ],
+  "ns-trauma": [
+   "fat"
+  ],
+  "ns-degen": [
+   "artifact"
+  ],
+  "ns-cord": [
+   "diffusion"
+  ],
+  "ns-inf": [
+   "diffusion"
+  ],
+  "ns-met": [
+   "fat"
+  ],
+  "ni-evt": [
+   "diffusion",
+   "perfusion"
+  ],
+  "ni-aneu": [
+   "flow",
+   "artifact"
+  ],
+  "hc-npc": [
+   "diffusion",
+   "fat"
+  ],
+  "hc-opc": [
+   "diffusion"
+  ],
+  "hc-sal": [
+   "diffusion"
+  ],
+  "ht-tb": [
+   "diffusion",
+   "safety"
+  ],
+  "ht-sinus": [
+   "diffusion"
+  ],
+  "ht-orbit": [
+   "diffusion"
+  ],
+  "ht-jaw": [
+   "diffusion"
+  ],
+  "ht-inf": [
+   "diffusion"
+  ],
+  "mj-rheum": [
+   "fat"
+  ],
+  "mj-ank": [
+   "artifact"
+  ],
+  "mb-bone": [
+   "fat",
+   "diffusion"
+  ],
+  "mb-soft": [
+   "diffusion"
+  ],
+  "mb-marrow": [
+   "fat",
+   "diffusion"
+  ],
+  "mb-inf": [
+   "fat"
+  ],
+  "mb-met": [
+   "fat"
+  ],
+  "mt-arth": [
+   "artifact",
+   "fat"
+  ],
+  "mt-ped": [
+   "diffusion"
+  ]
+ }
+}

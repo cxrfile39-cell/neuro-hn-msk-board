@@ -656,6 +656,9 @@ const LINKS=(()=>{
   mtb:[["SSR","https://skeletalrad.org/"],["ESSR","https://www.essr.org/"],["ISCD","https://iscd.org/"],ho,rb],
   mtr:[["ESSR","https://www.essr.org/"],["SIR","https://www.sirweb.org/"],["急診期刊","https://cxrfile39-cell.github.io/ER_board/"],rb]};
 })();
+/* MRI 原理網站的對應章節；筆記的對照表在 handbook/mri_links.json */
+const MRIB="https://cxrfile39-cell.github.io/mri-board/", MRIN={"contrast": "影像對比 TR／TE／TI", "fat": "脂肪抑制與 Dixon", "diffusion": "擴散 DWI／ADC", "flow": "血流與 MRA", "perfusion": "灌流 Perfusion", "swi": "SWI", "mrs": "MRS", "artifact": "假影 Artifacts", "safety": "MRI 安全"},
+  MRIP={"stroke":["diffusion","perfusion","flow","swi"],"hem":["swi","diffusion"],"tumor":["diffusion","perfusion"],"dem":["swi","diffusion"],"ms":["contrast","swi"],"epi":["contrast","swi"],"inf":["diffusion","perfusion"],"tbi":["swi","diffusion"],"degen":["artifact"],"strauma":["fat"],"cord":["diffusion"],"spinf":["diffusion"],"smet":["fat"],"evt":["diffusion","perfusion"],"aneu":["flow","artifact"],"npc":["diffusion","fat"],"opc":["diffusion"],"sal":["diffusion"],"tbone":["diffusion","safety"],"sinus":["diffusion"],"orbit":["diffusion"],"jaw":["diffusion"],"hninf":["diffusion"],"rheum":["fat"],"ank":["artifact"],"bone":["fat","diffusion"],"soft":["diffusion"],"marrow":["fat","diffusion"],"mskinf":["fat"],"osteop":["fat"],"arthro":["artifact","fat"],"pedm":["diffusion"]};
 function linksHTML(s){
   const latest = PM(`${s.q} AND ${IMG} AND ${jq(allJ(s))}${winQ()}`), guide = PM(`${s.q} AND ${IMG} AND ${GUIDE}${winQ()}`), rev = PM(`${s.q} AND ${IMG} AND ${jq(allJ(s))} AND review[pt]${winQ()}`);
   const w = state.win ? `近 ${state.win} 天` : "不限期間";
@@ -665,8 +668,9 @@ function linksHTML(s){
     <a class="btn" href="${rev}" target="_blank" rel="noopener"><b>PubMed：最新 review →</b><span>${w}</span></a>
     <div class="lbl">單一期刊最新</div>
     <div class="jl">${[...(s.j||[]),...D.gen.slice(0,4)].map(j=>`<a href="${PM(`"${j}"[ta]`)}" target="_blank" rel="noopener">${esc(j)}</a>`).join("")}</div>
+    ${MRIP[s.id]?`<div class="lbl">MRI 原理（互動教學）</div><div class="jl">${MRIP[s.id].map(k=>`<a href="${MRIB}#${k}" target="_blank" rel="noopener">${esc(MRIN[k])}</a>`).join("")}</div>`:""}
     ${LINKS[s.grp]?`<div class="lbl">相關網站</div>`:""}
-    <div class="jl">${(LINKS[s.grp]||[]).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}</div></div>`;
+    <div class="jl">${[...(LINKS[s.grp]||[]),["MRI 原理互動教室",MRIB]].map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}</div></div>`;
 }
 
 /* ---------- layout ---------- */

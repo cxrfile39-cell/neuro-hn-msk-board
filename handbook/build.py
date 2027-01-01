@@ -33,6 +33,7 @@ for f in ("rad_refs.json", "rad_web_refs.json"):   # 放射重點筆記補充用
     if (D / f).exists():
         for k, v in json.loads((D / f).read_text("utf-8")).items():
             R.setdefault(k, dict(v, lv="網頁") if k.startswith("W_") else v)
+MRI = json.loads((D / "mri_links.json").read_text("utf-8"))
 UPDATED = "2026-12-31"
 PAGES = {
  "neuro": {"{{TITLE}}": "神經放射重點筆記", "{{ORG}}": "neuro", "{{PARTS}}": "腦部、脊椎與周邊神經、神經介入，各主題章先列影像判讀重點", "{{OTHERS}}": '<a href="hn.html">看頭頸放射重點筆記 →</a><a href="msk.html">看骨骼肌肉放射重點筆記 →</a>', "{{HINT}}": "ARIA、RANO", "{{TC}}": "#d9d4f1"},
@@ -74,11 +75,15 @@ def make(key0, P):
     def chips(refs):
         return '<span class="rf">' + "".join(f'<button type="button" class="c" data-r="{num[r]}" aria-label="來源 {num[r]}">{num[r]}</button>' for r in refs) + "</span>"
     nav, body = [], []
+    def mri(cid):
+        """章名下方連到 MRI 原理網站的對應章節（mri_links.json）。"""
+        ks = MRI["chapters"].get(cid, [])
+        return f'<div class="mri"><b>MRI 原理</b>' + "".join(f'<a href="{MRI["base"]}#{k}" target="_blank" rel="noopener">{e(MRI["names"][k])}</a>' for k in ks) + "</div>" if ks else ""
     for c in CH:
         subs = "".join(f'<a href="#{c["id"]}-s{k}">{e(x[0])}</a>' for k, x in enumerate(c["secs"], 1))
         nav.append(f'<details data-c="{c["id"]}"><summary><span>{e(c["name"])}</span><i data-p="{c["id"]}"></i></summary>{subs}</details>')
         sn = 0
-        b = [f'<section class="ch" id="{c["id"]}"><header><h2>{e(c["name"])}</h2>' + (f'<div class="ex tx">{e(c["note"])}</div>' if c["note"] else "") + "</header>"]
+        b = [f'<section class="ch" id="{c["id"]}"><header><h2>{e(c["name"])}</h2>' + (f'<div class="ex tx">{e(c["note"])}</div>' if c["note"] else "") + mri(c["id"]) + "</header>"]
         k = 0
         for title, items in c["secs"]:
             sn += 1
