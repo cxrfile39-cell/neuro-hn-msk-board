@@ -668,9 +668,9 @@ function linksHTML(s){
     <a class="btn" href="${rev}" target="_blank" rel="noopener"><b>PubMed：最新 review →</b><span>${w}</span></a>
     <div class="lbl">單一期刊最新</div>
     <div class="jl">${[...(s.j||[]),...D.gen.slice(0,4)].map(j=>`<a href="${PM(`"${j}"[ta]`)}" target="_blank" rel="noopener">${esc(j)}</a>`).join("")}</div>
-    ${MRIP[s.id]?`<div class="lbl">MRI 原理（互動教學）</div><div class="jl">${MRIP[s.id].map(k=>`<a href="${MRIB}#${k}" target="_blank" rel="noopener">${esc(MRIN[k])}</a>`).join("")}</div>`:""}
+    ${MRIP[s.id]?`<div class="lbl">MRI 原理（互動教學）</div><div class="jl">${MRIP[s.id].map(k=>`<a href="${MRIB}#${k}">${esc(MRIN[k])}</a>`).join("")}</div>`:""}
     ${LINKS[s.grp]?`<div class="lbl">相關網站</div>`:""}
-    <div class="jl">${[...(LINKS[s.grp]||[]),["MRI 原理互動教室",MRIB]].map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join("")}</div></div>`;
+    <div class="jl">${[...(LINKS[s.grp]||[]),["MRI 原理互動教室",MRIB]].map(([n,u])=>`<a href="${esc(u)}"${u===MRIB?"":' target="_blank" rel="noopener"'}>${esc(n)}</a>`).join("")}</div></div>`;
 }
 
 /* ---------- layout ---------- */
@@ -789,9 +789,16 @@ try{if(localStorage.getItem("nm_hdr2")==="0")document.querySelector("header").cl
 {const h=document.documentElement,b=document.getElementById("themeBtn"),m=document.querySelector('meta[name="theme-color"]'),
   f=()=>{const d=h.classList.contains("dk"); b.innerHTML=d?"☀️<span> 淺色</span>":"🌙<span> 深色</span>"; b.setAttribute("aria-label",d?"切換為淺色":"切換為深色"); m.content=d?"#161b1f":"#d3e0ef";};
   b.onclick=()=>{h.classList.toggle("dk"); try{localStorage.setItem("nm_theme",h.classList.contains("dk")?"dark":"light")}catch(e){} f();}; f();}
+/* 從 MRI 原理網站按返回時，回到原本的捲動位置 */
+let mriY=null; try{mriY=sessionStorage.getItem("nm_mriy");sessionStorage.removeItem("nm_mriy")}catch(e){}
+if((performance.getEntriesByType("navigation")[0]||{}).type!=="back_forward") mriY=null;
+if(mriY!==null) history.scrollRestoration="manual";
+addEventListener("pointerdown",()=>{mriY=null},{once:true,passive:true});
+function mriBack(){ if(mriY!==null) scrollTo(0,+mriY); }
+addEventListener("click",e=>{const a=e.target.closest("a"); if(a&&a.href.includes("/mri-board/")) try{sessionStorage.setItem("nm_mriy",Math.round(scrollY))}catch(x){}});
 readHash();
 Promise.all([fetch("data.json?v="+Date.now()).then(r=>r.json()), fetch("feed.json?v="+Date.now()).then(r=>r.ok?r.json():null).catch(()=>null)]).then(([d,f])=>{D=d; FEED=f; if(!state.sel){ state.part="n"; state.sel=D.panels.filter(s=>s.grp[0]==="n").map(s=>s.id); } /* 第一次打開先顯示神經，之後記住上次選擇 */ render();
-  fetch("abstracts.json?v="+Date.now()).then(r=>r.ok?r.json():null).then(a=>{ if(a){ AB=a; render(); } }).catch(()=>{});}).catch(()=>{document.getElementById("grid").innerHTML='<div class="empty">資料載入失敗，請重新整理。</div>';});
+  mriBack(); fetch("abstracts.json?v="+Date.now()).then(r=>r.ok?r.json():null).then(a=>{ if(a){ AB=a; render(); mriBack(); } }).catch(()=>{});}).catch(()=>{document.getElementById("grid").innerHTML='<div class="empty">資料載入失敗，請重新整理。</div>';});
 </script>
 <!-- 重新整理按鈕：只在「加到主畫面」打開時出現（瀏覽器有自己的重新整理；在整合入口頁 iframe 中也不顯示） -->
 <style>

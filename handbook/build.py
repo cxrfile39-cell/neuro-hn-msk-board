@@ -78,7 +78,7 @@ def make(key0, P):
     def mri(cid):
         """章名下方連到 MRI 原理網站的對應章節（mri_links.json）。"""
         ks = MRI["chapters"].get(cid, [])
-        return f'<div class="mri"><b>MRI 原理</b>' + "".join(f'<a href="{MRI["base"]}#{k}" target="_blank" rel="noopener">{e(MRI["names"][k])}</a>' for k in ks) + "</div>" if ks else ""
+        return f'<div class="mri"><b>MRI 原理</b>' + "".join(f'<a href="{MRI["base"]}#{k}">{e(MRI["names"][k])}</a>' for k in ks) + "</div>" if ks else ""
     for c in CH:
         subs = "".join(f'<a href="#{c["id"]}-s{k}">{e(x[0])}</a>' for k, x in enumerate(c["secs"], 1))
         nav.append(f'<details data-c="{c["id"]}"><summary><span>{e(c["name"])}</span><i data-p="{c["id"]}"></i></summary>{subs}</details>')
