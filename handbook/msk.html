@@ -93,7 +93,7 @@ html[data-org=msk].dk{--acc:#f0a878;--soft:#38230f}
 html .top,html.dk .top{background:var(--head,var(--panel));color:var(--ink);border-top:4px solid var(--acc)}
 html .top p,html.dk .top p{color:var(--mut)}html .top a,html.dk .top a{color:var(--acc)}
 .top .meta{margin:3px 0 0;font-size:14px;font-variant-numeric:tabular-nums}
-.sw{display:flex;gap:8px;margin:14px 0 0;max-width:560px}
+.sw{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;max-width:620px}.sw .mr{flex:1 1 auto}@media (max-width:560px){.sw .seg{flex-basis:100%}}
 .seg{flex:1;display:grid;grid-template-columns:1fr 1fr 1.35fr;gap:3px;padding:3px;border-radius:11px;background:color-mix(in srgb,var(--acc) 13%,transparent)}
 html .top .seg>*,html .top .mr{display:flex;align-items:center;justify-content:center;min-height:40px;padding:4px 6px;border-radius:9px;font-size:15px;font-weight:600;text-decoration:none;white-space:nowrap}
 html .top .seg a{color:var(--ink)}html .top .seg b{background:var(--acc);color:var(--panel)}
@@ -115,7 +115,7 @@ html .top .mr{padding:4px 12px;border:1px solid color-mix(in srgb,var(--acc) 45%
 <body>
 <div class="top"><a class="radtop" data-radback href="https://cxrfile39-cell.github.io/radiology-board/handbook/">‹ 回放射重點筆記</a><br class="radtop"><h1>骨骼肌肉放射重點筆記</h1>
 <p class="meta">310 條重點 · 171 筆來源 · 更新 2026-12-31</p>
-<div class="sw"><div class="seg" role="group" aria-label="切換筆記"><a href="neuro.html">神經</a><a href="hn.html">頭頸</a><b aria-current="page">骨骼肌肉</b></div><a class="mr" href="https://cxrfile39-cell.github.io/mri-board/">MRI 原理</a></div>
+<div class="sw"><div class="seg" role="group" aria-label="切換筆記"><a href="neuro.html">神經</a><a href="hn.html">頭頸</a><b aria-current="page">骨骼肌肉</b></div><a class="mr" href="../teach/msk.html?v=1">MRI 教學</a><a class="mr" href="https://cxrfile39-cell.github.io/mri-board/">MRI 原理</a></div>
 <details class="about"><summary>個人整理，僅供參考。使用說明</summary><ul>
 <li>內容分關節與肌肉、腫瘤感染代謝、外傷術後介入，各主題章先列影像判讀重點。醫學內容以英文書寫並沿用原文獻術語。</li>
 <li>點條文後的數字可看出處。</li>

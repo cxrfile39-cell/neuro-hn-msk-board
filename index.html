@@ -332,6 +332,9 @@ header:not(.ctl) .ctrl{display:none}
 .big{grid-template-columns:repeat(4,1fr);gap:6px}.big a.mt,html.dk .big a.mt{background:var(--panel);color:var(--ink);border:1px solid var(--line)}
 @media (max-width:700px){.big a svg{display:none}.big a{font-size:15px;padding:6px 2px}}
 @media (min-width:1100px){.big a{font-size:13px!important;padding:6px 2px}}
+.tch{display:flex;gap:6px;margin-top:8px}
+.tch a{flex:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:2px 10px;min-height:46px;padding:6px 8px;border:1px solid var(--gc);border-radius:11px;background:var(--panel);color:var(--gc);text-decoration:none;text-align:center;line-height:1.35}
+.tch b{font-size:16px;font-weight:600}.tch span{font-size:14px;color:var(--mut)}.tch a:hover b{text-decoration:underline}
 </style>
 <script>try{if(localStorage.getItem("nm_theme")==="dark")document.documentElement.classList.add("dk")}catch(e){}</script>
 <script data-goatcounter="https://cxrfile2.goatcounter.com/count" data-goatcounter-settings='{"allow_frame":true}' async src="//gc.zgo.at/count.js"></script>
@@ -342,6 +345,7 @@ header:not(.ctl) .ctrl{display:none}
   <nav class="big" aria-label="重點筆記與會議"><a href="handbook/neuro.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>神經筆記</span></a><a href="handbook/hn.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>頭頸筆記</span></a><a href="handbook/msk.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6.5C10 5 7 4.5 3.5 4.5v13.5c3.500 0 6.500.5 8.500 2 2-1.500 5-2 8.500-2V4.500C17 4.500 14 5 12 6.500zM12 6.500V20"/></svg><span>骨肌筆記</span></a><a class="mt" href="meetings.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3.500v4M16 3.500v4"/></svg><span>國際會議</span></a></nav>
   <nav class="orgs" id="orgs" aria-label="領域"></nav>
   <nav class="parts" id="parts" aria-label="科別"></nav>
+  <nav class="tch" id="tch" aria-label="MRI 教學"></nav>
   <div class="tgl"><button id="chipToggle" type="button"></button><button id="ctlBtn" type="button" aria-expanded="true" aria-controls="ctl">收起篩選 ▴</button></div>
   <div class="bar" id="chips"></div>
   <div class="ctrl" id="ctl">
@@ -659,6 +663,10 @@ const LINKS=(()=>{
 /* MRI 原理網站的對應章節；筆記的對照表在 handbook/mri_links.json */
 const MRIB="https://cxrfile39-cell.github.io/mri-board/", MRIN={"contrast": "影像對比 TR／TE／TI", "fat": "脂肪抑制與 Dixon", "diffusion": "擴散 DWI／ADC", "flow": "血流與 MRA", "perfusion": "灌流 Perfusion", "swi": "SWI", "mrs": "MRS", "artifact": "假影 Artifacts", "safety": "MRI 安全"},
   MRIP={"stroke":["diffusion","perfusion","flow","swi"],"hem":["swi","diffusion"],"tumor":["diffusion","perfusion"],"dem":["swi","diffusion"],"ms":["contrast","swi"],"epi":["contrast","swi"],"inf":["diffusion","perfusion"],"tbi":["swi","diffusion"],"degen":["artifact"],"strauma":["fat"],"cord":["diffusion"],"spinf":["diffusion"],"smet":["fat"],"evt":["diffusion","perfusion"],"aneu":["flow","artifact"],"npc":["diffusion","fat"],"opc":["diffusion"],"sal":["diffusion"],"tbone":["diffusion","safety"],"sinus":["diffusion"],"orbit":["diffusion"],"jaw":["diffusion"],"hninf":["diffusion"],"rheum":["fat"],"ank":["artifact"],"bone":["fat","diffusion"],"soft":["diffusion"],"marrow":["fat","diffusion"],"mskinf":["fat"],"osteop":["fat"],"arthro":["artifact","fat"],"pedm":["diffusion"]};
+/* MRI 教學頁：首頁按鈕，以及各主題「查詢連結」直接到對應章節 */
+const TV="1", TEACH={n:["neuro","神經 MRI 教學"],h:["hn","頭頸 MRI 教學"],m:["msk","骨骼肌肉 MRI 教學"]},
+  TCH={"stroke": "neuro#stroke", "evt": "neuro#stroke", "hem": "neuro#blood", "tumor": "neuro#tumor", "dem": "neuro#dem", "ms": "neuro#ms", "epi": "neuro#epi", "inf": "neuro#inf", "csf": "neuro#csf", "tbi": "neuro#blood", "degen": "neuro#degen", "cord": "neuro#cord", "spinf": "neuro#spinf", "smet": "neuro#spinf", "npc": "hn#npc", "opc": "hn#oral", "lar": "hn#lar", "sal": "hn#sal", "tbone": "hn#tb", "sinus": "hn#sino", "orbit": "hn#orb", "jaw": "hn#jaw", "hninf": "hn#vas", "shl": "msk#shl", "elw": "msk#elw", "hip": "msk#hip", "knee": "msk#men", "ank": "msk#ank", "rheum": "msk#rhe", "bone": "msk#bone", "soft": "msk#soft", "marrow": "msk#mar", "mskinf": "msk#inf", "arthro": "msk#metal", "musc": "msk#mus", "oral": "hn#oral", "node": "hn#node", "nirads": "hn#post", "sbase": "hn#pns", "hear": "hn#cpa", "cart": "msk#lig"};
+const teachA=(f,c,t)=>`<a href="teach/${f}.html?v=${TV}${c?"#"+c:""}">${t}</a>`;
 function linksHTML(s){
   const latest = PM(`${s.q} AND ${IMG} AND ${jq(allJ(s))}${winQ()}`), guide = PM(`${s.q} AND ${IMG} AND ${GUIDE}${winQ()}`), rev = PM(`${s.q} AND ${IMG} AND ${jq(allJ(s))} AND review[pt]${winQ()}`);
   const w = state.win ? `近 ${state.win} 天` : "不限期間";
@@ -668,6 +676,7 @@ function linksHTML(s){
     <a class="btn" href="${rev}" target="_blank" rel="noopener"><b>PubMed：最新 review →</b><span>${w}</span></a>
     <div class="lbl">單一期刊最新</div>
     <div class="jl">${[...(s.j||[]),...D.gen.slice(0,4)].map(j=>`<a href="${PM(`"${j}"[ta]`)}" target="_blank" rel="noopener">${esc(j)}</a>`).join("")}</div>
+    ${TCH[s.id]?`<div class="lbl">MRI 教學（判讀與互動示意圖）</div><div class="jl">${(([f,c])=>teachA(f,c,Object.values(TEACH).find(x=>x[0]===f)[1]+"：這個主題"))(TCH[s.id].split("#"))}</div>`:""}
     ${MRIP[s.id]?`<div class="lbl">MRI 原理（互動教學）</div><div class="jl">${MRIP[s.id].map(k=>`<a href="${MRIB}#${k}">${esc(MRIN[k])}</a>`).join("")}</div>`:""}
     ${LINKS[s.grp]?`<div class="lbl">相關網站</div>`:""}
     <div class="jl">${[...(LINKS[s.grp]||[]),["MRI 原理互動教室",MRIB]].map(([n,u])=>`<a href="${esc(u)}"${u===MRIB?"":' target="_blank" rel="noopener"'}>${esc(n)}</a>`).join("")}</div></div>`;
@@ -696,6 +705,8 @@ function render(){
   const part=state.part=curPart();
   const org=orgOf(part), gs=D.groups.filter(([k])=>org==="all"||k[0]===org), cnt=p=>D.panels.filter(s=>inPart(s.grp,p)).length;
   document.getElementById("orgs").innerHTML=[...Object.entries(ORG),["all","全部"]].map(([k,l])=>`<button class="${k==="all"?"":"g-"+k}${org===k?" on":""}" data-part="${k}" aria-pressed="${org===k}">${l}</button>`).join("");
+  {const ks=org==="all"?["n","h","m"]:[org]; document.getElementById("tch").innerHTML=ks.map(k=>`<a class="g-${k}" href="teach/${TEACH[k][0]}.html?v=${TV}"><b>${ks.length>1?TEACH[k][1].replace(" MRI","<br>MRI"):TEACH[k][1]}</b>${ks.length>1?"":"<span>協定、判讀、互動示意圖</span>"}</a>`).join("");
+   if(org!=="all"&&!(window.__tp||={})[org]){ __tp[org]=1; const k=TEACH[org][0]; setTimeout(()=>[k+".html",k+".js","teach.css","teach.js","terms.js","sim.js","refs.js"].forEach(f=>{const l=document.createElement("link"); l.rel="prefetch"; l.href="teach/"+f+"?v="+TV; document.head.append(l);}),2500); }}
   {const el=document.getElementById("parts"); el.classList.toggle("six",org==="all");
    el.innerHTML=[...gs.map(([k,l])=>[k,l.split(" ")[0],cnt(k)]),...(org==="all"?[]:[[org,"三類全部",cnt(org)]])].map(([k,l,n])=>`<button class="g-${k}${part===k?" on":""}" data-part="${k}" aria-pressed="${part===k}">${esc(l)}<small>${n} 個主題</small></button>`).join("");}
   document.getElementById("chips").innerHTML = (part==="all"?`<div class="mt"><span>已開 ${state.sel.length+state.custom.length} 個面板</span><button class="ma" id="selNone">全部清除</button></div>`:"") + D.groups.filter(([k])=>inPart(k,part)).map(([k,l])=>menuFor(k,l)).join("")
