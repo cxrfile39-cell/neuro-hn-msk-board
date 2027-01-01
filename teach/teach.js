@@ -13,7 +13,7 @@ const an=(h,seen=new Set(),ab)=>{let dep=0;return String(h).split(/(<[^>]+>|\s*\
 /* 縮寫的已出現紀錄：基本內文不能靠進階段落（可能被隱藏）裡補過的 */
 const AB=()=>{const b=new Set(),x=new Set();return{base:{has:k=>b.has(k),add:k=>b.add(k)},deep:{has:k=>b.has(k)||x.has(k),add:k=>x.add(k)}}};let ab=AB();
 const LV={f:"Fellow 進階",v:"年輕 VS 臨床決策"};
-const block=b=>{ if(typeof b==="string")return cite(b.includes('class="mp"')?b:an(b,undefined,ab.base));
+const block=b=>{ if(typeof b==="string")return cite(/class="(mp|rep)"/.test(b)?b:an(b,undefined,ab.base));
  if(b.f||b.v){const k=b.f?"f":"v";return`<div class="L ${k}"><em>${LV[k]}</em>${cite(an(b[k],undefined,ab.deep))}</div>`}
  if(b.th){const sn=new Set(),th=b.th.map(x=>an(x,sn,ab.base)),tr=b.tr.map(r=>r.map((c,i)=>an(c,sn,ab.base)+(b.c&&i===r.length-1&&!r.join("").includes("[[")?" [["+b.c+"]]":"")));b={th,tr};return`<div class="tw"><table class="cd"><thead><tr>${b.th.map(x=>`<th>${cite(x)}</th>`).join("")}</tr></thead><tbody>${b.tr.map(r=>`<tr>${r.map((c,i)=>`<td data-h="${E(b.th[i])}">${cite(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`}
  if(b.lab)return`<div class="lab" data-lab="${b.lab}"></div>`;
@@ -58,7 +58,7 @@ const anEach=h=>h.split(/(<[^>]+>)/).map((t,i)=>i%2?t:an(t)).join("");
 const UI={sel:(k,l,o,v)=>`<label>${l}<select data-k="${k}">${o.map(([a,b])=>`<option value="${a}"${a===v?" selected":""}>${b}</option>`).join("")}</select></label>`,rng:(k,l,a,b,s,v)=>`<label><span>${l} <output data-o="${k}"></output></span><input type="range" data-k="${k}" min="${a}" max="${b}" step="${s}" value="${v}"></label>`,chk:(k,l,v)=>`<label class="ck"><input type="checkbox" data-k="${k}"${v?" checked":""}>${l}</label>`};
 document.querySelectorAll("[data-lab]").forEach(el=>{const L=PAGE.labs[el.dataset.lab];el.innerHTML=`<h3>${an(L.t)}</h3><p>${an(L.d)}</p>${L.pre?`<div class="pre">${L.pre.map((p,i)=>`<button type="button" data-p="${i}">${an(p[0])}</button>`).join("")}</div>`:""}<div class="lg"><div class="vw">${anEach(L.view)}</div><div class="ct">${anEach(L.ct(UI))}</div></div><div class="out" aria-live="polite"></div>`;
  el.querySelectorAll("canvas").forEach(c=>{c.width=300;c.height=260});const rd=()=>{const s={};el.querySelectorAll("[data-k]").forEach(i=>s[i.dataset.k]=i.type==="checkbox"?i.checked:i.type==="range"?+i.value:i.value);return s};let f=0;
- const go=()=>{f=0;const s=rd();const r=L.run(el,s)||{};el.querySelectorAll("[data-o]").forEach(o=>o.textContent=(L.fmt?.[o.dataset.o]||(v=>v))(s[o.dataset.o],s));el.querySelector(".out").innerHTML=cite(an(r.out||"",undefined,new Set()))};
+ const go=()=>{f=0;const s=rd();const r=L.run(el,s)||{};el.querySelectorAll("figcaption").forEach(c=>c.textContent=an(c.textContent));el.querySelectorAll("[data-o]").forEach(o=>o.textContent=(L.fmt?.[o.dataset.o]||(v=>v))(s[o.dataset.o],s));el.querySelector(".out").innerHTML=cite(an(r.out||"",undefined,new Set()))};
  const q=()=>{if(!f)f=requestAnimationFrame(go)};el.querySelector(".ct").addEventListener("input",q);
  el.querySelector(".pre")?.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const p=L.pre[+b.dataset.p][1];for(const k in p){const i=el.querySelector(`[data-k="${k}"]`);if(i)i.type==="checkbox"?i.checked=p[k]:i.value=p[k]}go()});lazy(el,go)});
 if(location.hash)setTimeout(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView(),60);

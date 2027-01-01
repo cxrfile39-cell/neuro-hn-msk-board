@@ -74,7 +74,7 @@ MP("mskmri_hip","fat","contrast","relax"),
 ["Segond 骨折","脛骨外側小撕脫，95% 合併 ACL 斷裂 [[38536461]]"],
 ["Arcuate 撕脫","腓骨頭撕脫，合併 ACL 斷裂；T1 較清楚 [[38536461]]"],
 ["軟骨","以深度分：<50% 或 >50%；MRI 會低估 [[38536461]]"]]},
-{f:`<ul><li>黏液樣退化（mucoid degeneration）：ACL 或 PCL 中間變亮，但纖維還在。 [[38536461 x]]</li><li>骨軟骨病灶（osteochondral lesion）：成人的骨片和母骨之間有一條高訊號線，鬆脫風險高。 [[38536461]]</li><li>Hoffa 脂肪墊外上角水腫，提示夾擠；但也可以沒有症狀。 [[27000624]]</li></ul>`},
+{f:`<ul><li>黏液樣退化：ACL 或 PCL 中間變亮，但纖維還在。 [[38536461 x]]</li><li>骨軟骨病灶（osteochondral lesion）：成人的骨片和母骨之間有一條高訊號線，鬆脫風險高。 [[38536461]]</li><li>Hoffa 脂肪墊外上角水腫，提示夾擠；但也可以沒有症狀。 [[27000624]]</li></ul>`},
 {v:`<p>半月板旁囊腫、腓骨近端關節囊腫各有固定位置。位置奇怪的「囊腫」要打藥：滑膜肉瘤與黏液樣腫瘤也可以在 T2 全亮。 [[23479129]]</p>`}]},
 {id:"ank",t:"踝與足",b:[
 {c:"30662202",th:["韌帶","正常","重點"],tr:[["前距腓韌帶（ATFL）","2–3 mm","最弱，內翻最先斷"],["跟腓韌帶（CFL）","2 mm","接著斷；一起看腓骨肌腱"],["深層三角韌帶","6–11 mm，有條紋","外翻；條紋消失就是受傷"],["脛腓凹陷積液","高 5–7 mm","＞12 mm 提示韌帶聯合受傷"]]},
@@ -117,9 +117,21 @@ MP("mskmri_inf","contrast","fat"),
 {v:`<p>MRI 沒有骨髓炎的徵象，陰性預測值 98%。 [[31385060]] 反過來，只有 T2 水腫而 T1 脂肪還在，可能只是反應性骨炎。[[x]]</p>`}]},
 {g:"報告",id:"rep",t:"報告怎麼寫",b:[
 `<ol><li>先回答申請單的問題。[[x]]</li><li>撕裂：位置、形狀、大小、回縮、肌肉品質。[[x]]</li><li>會改變手術的事放在結論第一行。[[x]]</li><li>正常變異寫出名字，避免下一位讀者誤會。[[x]]</li><li>腫塊：大小、深度、和筋膜、骨、神經血管束的距離。[[x]]</li><li>退化性變化用一句話帶過，不要蓋過重點。[[x]]</li></ol>`,
-`<div class="rep">範例（虛構）　[[x]]
-ACL 近端完全斷裂，脛骨前移。外側半月板後根撕裂，冠狀面與矢狀面都看到空缺。外側股骨髁與後外側脛骨平台骨挫傷，沒有 T1 骨折線。內側半月板、PCL、側韌帶完整。
-結論：ACL 完全斷裂合併外側半月板後根撕裂。請配合 X 光，確認沒有 Segond 骨折。</div>`,
+`<div class="rep" lang="en">Example (fictional) [[x]]
+
+TECHNIQUE: Non-contrast MRI of the right knee with T1 and fluid-sensitive sequences in three planes.
+
+FINDINGS:
+Ligaments: Complete proximal ACL tear with anterior tibial translation. PCL, MCL and LCL are intact.
+Menisci: Posterior root tear of the lateral meniscus, seen on coronal and sagittal images (ghost sign). The medial meniscus is intact.
+Bone: Contusions of the lateral femoral condyle and posterolateral tibial plateau, without a T1 fracture line.
+Cartilage: No focal defect. Moderate joint effusion.
+
+IMPRESSION:
+1. Complete ACL tear.
+2. Lateral meniscus posterior root tear.
+3. Pivot-shift pattern of bone contusion.
+Recommend correlation with radiographs to exclude a Segond fracture.</div>`,
 {v:`<p>ESSR 不建議膝 MRI 報告用「osteoarthritis」這個詞，因為它和臨床不相關；描述軟骨、骨贅與骨髓即可。 [[38536461]]</p>`}]},
 {id:"quiz",t:"小測驗",b:[`<p>影像都是程式算出來的示意圖。[[x]]</p>`,{quiz:[
 {h:"45 歲肩痛",s:"同一位置：TE 15 亮，TE 80 變暗。最可能是？",im:[{c:"PD，TE 15",fn:"shoulder",TE:15},{c:"T2，TE 80",fn:"shoulder",TE:80}],o:["全層撕裂","Magic angle","鈣化性肌腱炎"],a:1,x:"長 TE 就消失，是 magic angle。撕裂裡的水在長 TE 仍然很亮。 [[26379323]]"},

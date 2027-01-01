@@ -120,9 +120,17 @@ MP("hnmri_post","diffusion","contrast"),
 {v:`<p>第一次治療後 MRI 最難讀。口咽癌的研究中，MRI NI-RADS 一致性只有中等（κ = 0.53）。 [[41910910]] 鼻咽癌的研究中，第一次追蹤的 DWI 一致性比顯影好（κ = 0.79）。 [[40167934]] 先看 DWI 再看顯影。[[x]]</p>`}]},
 {g:"報告",id:"rep",t:"報告怎麼寫",b:[
 `<ol><li>原發部位與三軸大小；口腔癌加 DOI。[[x]]</li><li>逐一寫「有」或「沒有」侵犯會改變 T 的構造。[[x]]</li><li>神經周圍擴散：有沒有，最近端到哪裡。[[x]]</li><li>淋巴結：側別、level、短軸、壞死、ENE 的確定程度。[[x]]</li><li>寫明用哪一版分期。[[x]]</li><li>會影響手術的變異：頸動脈走向、氣道。[[x]]</li></ol>`,
-`<div class="rep">範例（虛構）　[[x]]
-左腮腺深葉 28 × 24 × 26 mm 腫塊，T2 中等偏低、邊界不清，ADC 1.0 × 10⁻³ mm²/s。左側莖乳孔脂肪消失，面神經乳突段顯影增加。咽旁脂肪被推向內側。左側 level IIa 淋巴結短軸 13 mm，中央壞死。
-結論：高度懷疑腮腺惡性腫瘤，合併面神經周圍擴散至少到乳突段，及同側頸部淋巴結轉移。建議超音波導引切片，並於多專科會議討論。</div>`,
+`<div class="rep" lang="en">Example (fictional) [[x]]
+
+TECHNIQUE: MRI of the neck and skull base, including pre-contrast T1 without fat suppression, fat-suppressed T2, DWI/ADC and fat-suppressed post-contrast T1.
+
+FINDINGS: 28 × 24 × 26 mm ill-defined mass in the deep lobe of the left parotid gland, with intermediate-to-low T2 signal and an ADC of 1.0 × 10⁻³ mm²/s. The left parapharyngeal fat is displaced medially. Fat in the left stylomastoid foramen is effaced, with abnormal enhancement along the mastoid segment of the left facial nerve. The left level IIA lymph node measures 13 mm in short axis, with central necrosis. The cavernous sinuses and Meckel caves are normal.
+
+IMPRESSION:
+1. Left deep-lobe parotid mass, highly suspicious for malignancy.
+2. Perineural spread along the left facial nerve, extending proximally at least to the mastoid segment.
+3. Metastatic left level IIA lymph node.
+Recommend ultrasound-guided biopsy and multidisciplinary discussion.</div>`,
 {v:`<p>當天要通知：氣道受壓、頸動脈假性動脈瘤、膿瘍或壞死性筋膜炎、侵襲性黴菌、海綿竇血栓。[[x]]</p>`}]},
 {id:"quiz",t:"小測驗",b:[`<p>影像都是程式算出來的示意圖。影像右邊是病人左側。[[x]]</p>`,{quiz:[
 {h:"左側無痛腫塊",s:"T1 不加脂肪抑制。咽旁脂肪被推向內側，腫塊最可能來自？",im:[{c:"T1",seq:"t1",les:"parotid",r:20}],o:["頸動脈間隙","腮腺","咽黏膜間隙"],a:1,x:"腮腺（特別是深葉）的腫塊把咽旁脂肪推向內側。[[x]]"},

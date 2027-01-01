@@ -79,3 +79,12 @@ table.cd,table.cd tbody,table.cd tr,table.cd td{display:block}table.cd thead{dis
 .sw{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--panel)}.sw a{padding:5px 11px;min-height:36px;display:inline-flex;align-items:center;font-size:15px;color:var(--mut);text-decoration:none}.sw a[aria-current]{background:var(--acc);color:var(--panel);font-weight:600}
 .q .two.no{grid-template-columns:1fr;gap:0}.sv svg.dg{margin:10px 0 0}.vw>canvas{max-width:420px;margin:0 auto}
 @media (max-width:900px){.bar>div{flex-wrap:wrap}#jump{order:5;flex-basis:100%}.sp{flex:1}html{scroll-padding-top:108px}.vw{top:97px}.vw>canvas{max-width:min(100%,46vh)}.vw .im{max-width:min(100%,54vh);margin:0 auto}}
+
+/* 表格抬頭：桌機為有底色的表頭；手機每張卡第一欄做成標題列，其餘欄名用主色粗體 */
+th{background:var(--soft);color:var(--acc);font-size:15px;font-weight:700}
+@media (max-width:560px){table.cd tr{padding:0 0 8px;overflow:hidden}
+table.cd td{padding:3px 12px}
+table.cd td:first-child{background:var(--soft);padding:8px 12px;margin-bottom:5px;font-size:16px;font-weight:700}
+table.cd td[data-h]:first-child:not([data-h=""])::before{content:attr(data-h);display:block;font-size:13.5px;font-weight:600;color:var(--mut)}
+table.cd td[data-h]:not(:first-child)::before{font-size:14.5px;font-weight:700;color:var(--acc);margin-top:3px}
+table.cd td[data-h]:not(:first-child)+td{border-top:1px solid var(--line);padding-top:4px}}

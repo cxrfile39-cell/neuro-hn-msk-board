@@ -135,9 +135,16 @@ MP("neuromri_spinf","fat","diffusion","contrast"),
 {v:`<p>長段水腫加表面流空，要想到硬脊膜動靜脈瘻管；這是可以治療、又常被當成脊髓炎的病。 [[29949034 x]]</p>`}]},
 {g:"報告",id:"rep",t:"報告怎麼寫",b:[
 `<ol><li><b>技術</b>：哪些序列、有沒有顯影、品質限制。[[x]]</li><li><b>發現</b>：先寫回答臨床問題的那一句，再寫其他。[[x]]</li><li><b>腫塊</b>：位置、三軸大小、T1／T2／DWI／ADC／SWI／顯影／灌流、占位效應。[[x]]</li><li><b>比較</b>：和「最好的那一次」比，不只和上一次比。[[x]]</li><li><b>結論</b>：最可能的診斷與把握程度，再給一個具體下一步。[[x]]</li></ol>`,
-`<div class="rep">範例（虛構）　[[x]]
-左額葉 32 × 28 × 30 mm 環狀顯影腫塊，中央 DWI 高訊號、ADC 低，環的 rCBV 不高，周圍血管性水腫，中線往右偏 4 mm。
-結論：細菌性膿瘍優先考慮。建議今日會診神經外科，討論抽吸取樣。已於 ＿＿ 時電話通知 ＿＿ 醫師。</div>`,
+`<div class="rep" lang="en">Example (fictional) [[x]]
+
+TECHNIQUE: MRI of the brain without and with IV gadolinium, including DWI/ADC, SWI and DSC perfusion. No significant motion artifact.
+
+FINDINGS: 32 × 28 × 30 mm ring-enhancing mass in the left frontal lobe. The center shows high DWI signal with low ADC. The wall is thin and smooth, without elevated rCBV. Surrounding vasogenic edema with 4 mm rightward midline shift. No intraventricular debris or ependymal enhancement. No hydrocephalus.
+
+IMPRESSION:
+1. Left frontal ring-enhancing mass with central restricted diffusion, most consistent with a pyogenic abscess.
+2. Mass effect with 4 mm rightward midline shift.
+Recommend same-day neurosurgical consultation for aspiration. Findings were discussed with Dr. ___ by telephone at ___.</div>`,
 {v:`<p>要當場通知的：急性梗塞或血管阻塞、出血、靜脈竇血栓、膿瘍、腦疝（herniation）、急性水腦、脊髓或馬尾壓迫、脊椎感染合併硬膜外膿瘍。[[x]]</p>`}]},
 {id:"quiz",t:"小測驗",b:[`<p>影像都是程式算出來的示意圖。[[x]]</p>`,{quiz:[
 {h:"突發右側無力 3 小時",s:"DWI 與 ADC 如下。下一個最該先看的序列？",im:[{c:"DWI",seq:"dwi",les:"infarct"},{c:"ADC map",seq:"adc",les:"infarct"}],o:["T2*-GRE 或 SWI，先排除出血","顯影後 T1","MRS"],a:0,x:"超急性出血的 DWI 也會亮，要先看 T2* 有沒有黑邊。 [[29934921]]"},

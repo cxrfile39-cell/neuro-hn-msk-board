@@ -21,6 +21,7 @@
 ## MRI 教學（`teach/`）
 - 內容：`neuro.js`、`hn.js`、`msk.js`。共用：`teach.js` 介面、`sim.js` 模擬影像、`terms.js` 中英名詞與 MRI 原理連結、`refs.js` 文獻、`teach.css`。
 - 每一句、每一列都要標 `[[PMID]]` 或 `[[x]]`（顯示「編」）；只有一筆來源的表格用 `c:"PMID"`。新名詞補進 `terms.js`。
+- 報告範例用全英文（TECHNIQUE、FINDINGS、IMPRESSION）。
 - 影像全部由 `sim.js` 依組織 T1、T2、ADC、脂肪比例用訊號公式計算，不放病人影像或論文圖。
 - 改版時更新三個 html、`index.html`（`TV`）、`handbook/template.html` 的 `?v=`，以及 `sw.js` 版本。
 - `mri-board/app.js` 的 `FROM`、`SITE` 有這三頁的返回設定（neuromri、hnmri、mskmri）。
