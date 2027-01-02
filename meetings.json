@@ -1,6 +1,21 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "items": [
+  {
+   "n": "ABC-WIN Seminar 2027",
+   "s": "WFITN 認可會議",
+   "a": [
+    "n",
+    "i"
+   ],
+   "b": "2027-01-17",
+   "e": "2027-01-22",
+   "c": "法國瓦勒迪澤爾 Val d'Isère",
+   "v": "",
+   "u": "https://www.wfitn.org/events/",
+   "ok": 0,
+   "note": "日期依 WFITN 活動頁"
+  },
   {
    "n": "ASPNR 2027",
    "s": "American Society of Pediatric Neuroradiology",
@@ -12,6 +27,63 @@
    "c": "美國邁阿密海灘 Miami Beach",
    "v": "Fontainebleau Miami Beach",
    "u": "https://aspnr.org/meetings/aspnr-annual-meeting/aspnr2027/",
+   "ok": 1
+  },
+  {
+   "n": "ASSR 2027",
+   "s": "American Society of Spine Radiology",
+   "a": [
+    "n",
+    "m"
+   ],
+   "b": "2027-02-10",
+   "e": "2027-02-13",
+   "c": "美國舊金山 San Francisco",
+   "v": "The Ritz-Carlton",
+   "u": "https://www.theassr.org/meeting-overview",
+   "ok": 1,
+   "note": "2/10 為實作工作坊，大會 2/11–13；摘要投稿已截止"
+  },
+  {
+   "n": "APSCVIR 2027",
+   "s": "Asia Pacific Society of Cardiovascular and Interventional Radiology",
+   "a": [
+    "g",
+    "i"
+   ],
+   "b": "2027-02-21",
+   "e": "2027-02-23",
+   "c": "印度加爾各答 Kolkata",
+   "v": "Biswa Bangla Mela Prangan",
+   "u": "https://www.showsbee.com/fairs/64096-APSCVIR-ASM-2027.html",
+   "ok": 0
+  },
+  {
+   "n": "LINNC Seminar 2027 – Americas Edition",
+   "s": "LINNC（Live Interventional Neuroradiology & Neurosurgery Course）",
+   "a": [
+    "n",
+    "i"
+   ],
+   "b": "2027-02-26",
+   "e": "2027-02-27",
+   "c": "美國邁阿密 Miami",
+   "v": "",
+   "u": "https://www.linnc.com/LINNC-Events",
+   "ok": 1
+  },
+  {
+   "n": "SNIS Cerebral Venous and CSF Disorders Summit 2027",
+   "s": "Society of NeuroInterventional Surgery",
+   "a": [
+    "n",
+    "i"
+   ],
+   "b": "2027-03-03",
+   "e": "2027-03-05",
+   "c": "美國檀香山 Honolulu",
+   "v": "Prince Waikiki Hotel",
+   "u": "https://snisonline.org/meetings/",
    "ok": 1
   },
   {
@@ -34,17 +106,17 @@
    ]
   },
   {
-   "n": "SNIS Cerebral Venous and CSF Disorders Summit 2027",
-   "s": "Society of NeuroInterventional Surgery",
+   "n": "SIR 2027",
+   "s": "Society of Interventional Radiology",
    "a": [
-    "n",
+    "g",
     "i"
    ],
-   "b": "2027-03-03",
-   "e": "2027-03-05",
-   "c": "美國檀香山 Honolulu",
-   "v": "Prince Waikiki Hotel",
-   "u": "https://snisonline.org/meetings/",
+   "b": "2027-03-20",
+   "e": "2027-03-24",
+   "c": "美國洛杉磯 Los Angeles",
+   "v": "Los Angeles Convention Center",
+   "u": "https://www.sirweb.org/education/events/sir-2027-annual-scientific-meeting/",
    "ok": 1
   },
   {
@@ -59,7 +131,13 @@
    "v": "Charleston Gaillard Center",
    "u": "https://skeletalrad.org/ssr-2027-annual-meeting/",
    "ok": 1,
-   "note": "50 週年"
+   "note": "50 週年；官網橫幅寫 4/10–14，內文寫 4/11–14",
+   "dl": [
+    [
+     "早鳥報名截止",
+     "2027-03-09"
+    ]
+   ]
   },
   {
    "n": "JRC 2027",
@@ -70,9 +148,10 @@
    "b": "2027-04-15",
    "e": "2027-04-18",
    "c": "日本橫濱 Yokohama",
-   "v": "",
-   "u": "https://congressagenda.com/medical-congresses/radiology",
-   "ok": 0
+   "v": "PACIFICO Yokohama",
+   "u": "https://site2.convention.co.jp/jrs86/english/",
+   "ok": 1,
+   "note": "JRS 第 86 屆年會；摘要投稿已截止"
   },
   {
    "n": "ESNRise NextGen Conference",
@@ -98,7 +177,8 @@
    "c": "烏茲別克塔什干 Tashkent",
    "v": "AZIMUT Grand Hotel Tashkent",
    "u": "https://aocr2027.uz/en",
-   "ok": 1
+   "ok": 1,
+   "note": "摘要與 Late Breaking 投稿已截止"
   },
   {
    "n": "ARRS 2027",
@@ -143,6 +223,21 @@
    "note": "神經與頭頸兩學會合辦"
   },
   {
+   "n": "LINNC Paris 2027",
+   "s": "LINNC（Live Interventional Neuroradiology & Neurosurgery Course）",
+   "a": [
+    "n",
+    "i"
+   ],
+   "b": "2027-06-02",
+   "e": "2027-06-04",
+   "c": "法國巴黎 Paris",
+   "v": "",
+   "u": "https://www.linnc.com/LINNC-Events",
+   "ok": 1,
+   "note": "30 週年"
+  },
+  {
    "n": "ESSR 2027",
    "s": "European Society of Musculoskeletal Radiology",
    "a": [
@@ -155,6 +250,21 @@
    "u": "https://www.essr.org/congress/",
    "ok": 1,
    "note": "主題 The Soft Tissues"
+  },
+  {
+   "n": "SNVIS Annual Scientific Meeting 2027",
+   "s": "SNVIS",
+   "a": [
+    "n",
+    "i"
+   ],
+   "b": "2027-07-01",
+   "e": "2027-07-03",
+   "c": "新加坡 Singapore",
+   "v": "",
+   "u": "https://www.wfitn.org/events/snvis-annual-scientific-meeting-2027/",
+   "ok": 0,
+   "note": "日期依 WFITN 活動頁"
   },
   {
    "n": "SNIS 24th Annual Meeting",
@@ -194,8 +304,8 @@
    "e": "2027-09-11",
    "c": "奧地利因斯布魯克 Innsbruck",
    "v": "",
-   "u": "https://www.emedevents.com/c/medical-conferences-2027/european-society-of-head-and-neck-radiology-eshnr-39th-annual-meeting-and-refresher-course",
-   "ok": 0
+   "u": "https://eshnr.eu/meetings/future-meetings/",
+   "ok": 1
   },
   {
    "n": "ISS 2027",
@@ -284,10 +394,10 @@
    "b": "2027-11-04",
    "e": "2027-11-07",
    "c": "台灣台北 Taipei",
-   "v": "",
+   "v": "Hilton Taipei Sinban（新北市板橋）",
    "u": "https://aosnhnr.org/meeting.html",
    "ok": 1,
-   "note": "在台北舉辦"
+   "note": "在台灣舉辦；場地依主辦方會議網頁"
   },
   {
    "n": "RSNA 2027",
@@ -317,6 +427,19 @@
    "ok": 1
   },
   {
+   "n": "ARRS 2028",
+   "s": "American Roentgen Ray Society",
+   "a": [
+    "g"
+   ],
+   "b": "2028-04-30",
+   "e": "2028-05-03",
+   "c": "美國奧斯汀 Austin",
+   "v": "Hilton Austin",
+   "u": "https://arrs.org/events",
+   "ok": 1
+  },
+  {
    "n": "ESSR 2028",
    "s": "European Society of Musculoskeletal Radiology",
    "a": [
@@ -329,6 +452,19 @@
    "u": "https://www.essr.org/congress/",
    "ok": 1,
    "note": "主題 Shoulder & Elbow"
+  },
+  {
+   "n": "ESHNR 2028",
+   "s": "European Society of Head and Neck Radiology",
+   "a": [
+    "h"
+   ],
+   "b": "2028-10-12",
+   "e": "2028-10-14",
+   "c": "西班牙瓦倫西亞 Valencia",
+   "v": "",
+   "u": "https://eshnr.eu/meetings/future-meetings/",
+   "ok": 1
   },
   {
    "n": "RSNA 2028",
