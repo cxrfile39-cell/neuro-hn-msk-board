@@ -1,5 +1,5 @@
 // 讓網站可「安裝」成 App。頁面：先開上次的備份，同時在背景更新；內容有變就通知頁面顯示「有新版」。資料檔：先上網抓，失敗才用備份。
-const CACHE = "neurohnmsk-v11", PRE = ["./", "meetings.html", "meetings.json", "nowrap.js?v=1", "reload.js?v=1", "handbook/", "handbook/neuro.html", "handbook/hn.html", "handbook/msk.html", ...["neuro.html", "hn.html", "msk.html", "neuro.js", "hn.js", "msk.js", "teach.css", "teach.js", "terms.js", "sim.js", "refs.js"].map(f => "teach/" + f + "?v=5")];
+const CACHE = "neurohnmsk-v12", PRE = ["./", "meetings.html", "meetings.json", "nowrap.js?v=1", "reload.js?v=1", "handbook/", "handbook/neuro.html", "handbook/hn.html", "handbook/msk.html", ...["neuro.html", "hn.html", "msk.html", "neuro.js", "hn.js", "msk.js", "teach.css", "teach.js", "terms.js", "sim.js", "refs.js"].map(f => "teach/" + f + "?v=6")];
 const key = u => { const x = new URL(u, self.location); if (!/\.(js|css|png)$/.test(x.pathname)) x.search = ""; x.hash = ""; return x.href; };   // 資料與頁面去掉 ?，只存一份；程式檔保留 ?v=，改版就換新
 const chg = new Map();   // 剛換新的頁面；頁面開好後會來問一次
 const put = (k, res) => { const c = res.clone(); return caches.open(CACHE).then(x => x.put(k, c)).catch(() => {}); };
